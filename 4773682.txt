@@ -1,0 +1,34 @@
+Nexternal: Purchase Endicia Postage
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4773682-nexternal-purchase-endicia-postage
+
+You may follow the steps in this article or you may use the Guided Tutorial right in your OMS called "Purchase Endicia Postage for Nexternal" for the steps to purchase Endicia postage. (Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+This article assumes you have already integrated USPS and Endicia, and now wish to purchase either your initial postage amount, or additional postage, for use with your USPS shipping labels.
+
+Tip:
+
+If you have not yet integrated USPS and Endicia, please first take the guided tutorials called
+
+Integrate USPS
+
+and
+
+Integrate Endicia
+
+. (Again, Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+If you have already integrated USPS and Endicia, then you were able to purchase an initial Endicia postage amount during the Integrate Endicia tutorial. If you did not purchase postage then, or if you did but have used it for shipping and now need to purchase more, then navigate to Settings / Edit Compatible Software, and click Manage, under Endicia label Server.
+
+On the next page, under Buy Postage, use the pulldown to select the amount of postage you want to purchase.
+
+Click Next to purchase the postage, and you are finished.
+
+rev: 1/12/21
+

@@ -1,0 +1,50 @@
+Product Manager: Prepare the system for your products
+
+Products Source
+
+>
+
+Prepare the System
+
+>
+
+Prepare Subscriptions
+
+>
+
+Prepare Publications
+
+Now that your product data is ready, you need to prepare the system to receive those products.  Use this list below to ensure the system is ready.  We've included links to more information about some topics.
+
+Configure
+
+attributes
+
+with correct data types and/or any set values (custom source).
+
+Configure
+
+description
+
+types
+
+Configure product variants and their values (only if you have a 1:many product relationship - e.g. products that come in multiple colors, sizes, etc.)
+
+Configure product
+
+categories
+
+Once the system is ready, click
+
+here
+
+to go to the next step, Prepare Subscriptions.
+
+To return to the beginning of the quick start, click
+
+here
+
+.
+
+rev: 1/11/22
+

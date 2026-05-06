@@ -1,0 +1,92 @@
+TrueCommerce Webinar Series: Winter 2024
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager, Integrations, self-service tools
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/8874514-truecommerce-webinar-series-winter-2024
+
+The TrueCommerce Winter Webinar Series offers insights into EDI Document Rejections, Raw EDI Common Issues (Part 2), Trading Partner Setup in Transaction Manager, and more! Links are provided to the recordings of each webinar, along with associated self-service resources. To register to view any of these webinars, click the corresponding registration link, below.
+
+Episode and Date
+
+Title
+
+Links
+
+Additional Content
+
+Episode 1
+
+Feb. 1, 2024 @ 1 PM EST
+
+EDI Document Rejections: Why Transactions get rejected, types of rejections, corrections, and more!
+
+Webinar Recording
+
+EDI Document Rejections webinar slide deck
+
+EDI Document Rejections Q&A
+
+Episode 2
+
+February 15, 2024 @ 1 PM EST
+
+Transaction Manager: The Trading Partner - Setting up Auto-Create Transactions (Purchase Order Acknowledgement/EDI 850)
+
+Webinar Recording
+
+Trading Partner Auto-Create Transactions Setup Q&A
+
+Episode 3
+
+February 29, 2024 @ 1 PM EST
+
+Transaction Manager: The Trading Partner - Importing Items for a Trading Partner
+
+Webinar Recording
+
+Trading Partner Import Items Q&A
+
+Episode 4
+
+March 14, 2024
+
+@ 1 PM EST
+
+EDI Document Rejections: Common Issues, Part 2!
+
+Webinar Recording
+
+Transaction Manager: Transaction Rejections article
+
+EDI Document Rejections Pt. 2 Q&A
+
+Episode 5
+
+March 28, 2024
+
+@ 1 PM EST
+
+Defining Trading Partner Setup in Transaction Manager
+
+Webinar Recording
+
+Defining Trading Partner Setup in Transaction Manager Q&A
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev. 1/25/26
+

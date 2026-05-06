@@ -1,0 +1,76 @@
+TrueCommerce Webinar Series: Summer 2023
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/8129226-truecommerce-webinar-series-summer-2023
+
+The Summer Webinar Series offers insights into Transaction Manager, Labeling, Advance Shipping Notices (ASNs), demos, and other TrueCommerce product features and functionality. Links are provided to the recordings of each webinar, along with associated self-service resources. To watch any of these webinars, click the corresponding registration link, below.
+
+Episode and Date
+
+Title
+
+Links
+
+Related Content
+
+Episode 1: July 27 @ 1 PM EST
+
+Reading Raw EDI data, Part 3: XML
+
+Webinar Recording
+
+Episode 2: August 10 @ 1 PM EST
+
+Transaction Manager: Labeling - Creating UCC labels and more
+
+Webinar Recording
+
+Transaction Manager ASN Training: Generating the UCC-128#
+
+Generating UCC-128 Numbers for Labeling
+
+Labeling Setups and Controls
+
+Episode 2 Q&A
+
+Episode 3: August 24 @ 1 PM EST
+
+EDI/Supply Chain Management: High-level Overview
+
+Webinar Recording
+
+EDI Basics: What is EDI?
+
+Episode 4: September 7 @ 1 PM EST
+
+Transaction Manager: Entering, Adding, Confirming, and Deleting Orders
+
+Webinar Recording
+
+Deleting and Restoring Transactions
+
+Episode 5: September 21 @ 1 PM EST
+
+Transaction Manager: Common Advance Shipping Notice (ASN) Errors and how to fix them
+
+Webinar Recording
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev: 1/25/26
+

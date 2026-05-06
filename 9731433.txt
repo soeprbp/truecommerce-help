@@ -1,0 +1,54 @@
+Transaction Manager: Displaying Company Name in your Inbox or Outbox
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/9731433-transaction-manager-displaying-company-name-in-your-inbox-or-outbox
+
+If you are utilizing multiple companies within Transaction Manager, you may wish to know which EDI Transaction is associated with which Company. You can easily add your
+
+Company Name
+
+within your Inbox or your Outbox to be displayed making it easier to identify the various transactions.
+
+Displaying the Company Name
+
+Navigate:
+
+Inbox/Received/Outbox/Sent Folder
+
+Select:
+
+Any Column's 3-Dots
+
+Select:
+
+Columns → Company
+
+Saving the Layout
+
+If you would like this column to appear every time you log in this way - you will want to make sure to
+
+Save your Configuration
+
+after adding the column.
+
+Selects:
+
+Options → Configuration
+
+Select:
+
+Save Configuration
+
+Additional Resources
+
+Changing your Company Name
+
+rev 8/12/2024
+
+​
+

@@ -1,0 +1,74 @@
+Walmart Integration: Provide an Export of Your Products
+
+For more advanced filtering and sorting, or to download your entire catalog, you can download your items into a Microsoft Excel file.
+
+Click
+
+Download
+
+from the
+
+Action b
+
+ar. You can export selected rows (only applicable if you check off rows in the grid), export the page you are looking at, or download your entire catalogue.
+
+Also, you can download the full catalogue report by going to the
+
+Manage Reports
+
+page.
+
+2. Click the
+
+Download Report
+
+button to download your
+
+Item Report
+
+as a
+
+Zip
+
+file.
+
+Do not follow the steps below if your catalogue has more than 1 million items. You should not download the Item Report from Seller Center because of limitations within Excel.
+
+Instead, you may obtain your Item Report using the get report call described in the
+
+API documentation.
+
+You must open the .CSV file in a program other than Excel.
+
+3. Click on the downloaded
+
+Zip
+
+file to access and extract the
+
+CSV
+
+file.
+
+4. Open
+
+Excel
+
+.
+
+5. From
+
+Excel
+
+, open the
+
+CSV
+
+file.
+
+See Also
+
+Walmart articles
+
+Rev: 08/08/25
+

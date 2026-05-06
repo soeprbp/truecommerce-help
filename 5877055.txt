@@ -1,0 +1,22 @@
+Mapping Manager Overview
+
+Product:
+
+Mapping Manager
+
+Article link:
+
+http://help.truecommerce.com/en/articles/5877055-mapping-manager-overview
+
+The TrueCommerce Mapping Manager tool provides you with the ability to modify integrated transaction maps used by Transaction Manager with drag-and-drop simplicity in a user-friendly, streamlined environment. It can be opened from within Transaction Manager to access the mapping information used in importing into, and exporting from, Transaction Manager.
+
+See Also
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide
+
+rev 2/20/2025
+
+​
+

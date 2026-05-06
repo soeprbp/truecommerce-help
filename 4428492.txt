@@ -1,0 +1,42 @@
+Rithum (FKA Channel Advisor) Integration Quick Start
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/4428492-rithum-fka-channel-advisor-integration-quick-start
+
+Congratulations on purchasing your Rithum integration with TrueCommerce! We can get you up and running in these easy steps:
+
+1. Create your Rithum credentials
+
+If you don't know or don't have a Rithum developer account, click
+
+here
+
+first.
+
+Once you have obtained Rithum developer credentials, you can log into the developer console. Click the button, below, to learn how!
+
+How do I do that?
+
+2. Send us the credentials.
+
+Click to fill out form
+
+3. Prepare your products for synchronization.
+
+Validate Products
+
+4. Give us an export of your products.
+
+How do I do that?
+
+5. Participate in testing.
+
+Testing Scenarios
+
+🚀 Launch!
+
+Coordinate with your TrueCommerce representative and go live!
+

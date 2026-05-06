@@ -1,0 +1,34 @@
+Mapping Manager: Adding Trading Partner Relationships to Maps
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/5878385-mapping-manager-adding-trading-partner-relationships-to-maps
+
+To add one or more partner relationships to your Project's Partner Maps:
+
+Under the Partner Maps tab on the Maps page, click
+
+Options > Add Trading Partner Relationship
+
+.
+
+On the Trading Partner Selection pop-up window, click the desired partner, then click the
+
+Add
+
+button.
+
+The new partner will be added to your list of partners for mapping.
+
+See Also
+
+Mapping Manager Index of Help Topics
+
+rev: 2/11/22
+

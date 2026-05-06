@@ -1,0 +1,36 @@
+Webinar: Transaction Manager, Full Transaction Cycle
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14434432-webinar-transaction-manager-full-transaction-cycle
+
+About this Webinar
+
+This session provides a step‑by‑step overview of the
+
+Full Transaction Cycle
+
+in Transaction Manager, demonstrating how users receive, view, export, and send transactions within the system. It explains the folders (Inbox, Received, Outbox, Sent), how to perform turnarounds, resolve required‑field issues, manage test vs. production documents, and proceed with troubleshooting. Users are also shown how to adjust trading‑partner settings, select available document types, and use templates to speed up data entry.
+
+Attendee Q&A addresses common customer questions about errors, acknowledgements, browser issues, sending corrections, printing raw EDI, and other workflow scenarios. See Q&A handout below.
+
+Additional Content
+
+Handout: Full Transaction Cycle Q&A
+
+Webinar: All About the Transactions Page, and More
+
+Webinar: Navigating Transaction Manager Transactions
+
+Transaction Manager User Guide > Working with Transactions
+
+Session: Fall 2022
+
+rev: 4/02/26
+

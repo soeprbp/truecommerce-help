@@ -1,0 +1,16 @@
+Nexternal: Delete Endicia Shipping Label and Request Refund
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5209074-nexternal-delete-endicia-shipping-label-and-request-refund
+
+You may delete an Endicia label and request a refund of the postage for that label within 48 hours of creation via the "Shipping Labels" button at the bottom of the Order Detail screen in your Nexternal Order Management System.
+
+Moreover, if a label is not scanned by USPS within 14 days, the appropriate postage is automatically refunded.
+
+rev: 5/14/21
+

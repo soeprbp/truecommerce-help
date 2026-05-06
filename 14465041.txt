@@ -1,0 +1,40 @@
+Webinar: Advance Ship Notices Part 1
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14465041-webinar-advance-ship-notices-part-1
+
+About this Webinar
+
+ASNs Part 1 explains the basics of
+
+Advanced Ship Notices
+
+in TrueCommerce, what they are, why they’re used, and how they work. An ASN is sent before a shipment arrives to help trading partners prepare for receiving, reduce errors, and improve visibility. This webinar highlights ASN benefits, common use cases (including drop ship), and the main ASN types: Pick & Pack (most common and flexible), Standard/Pure, Pallet Pick & Pack, and No-Pack.
+
+It also addresses labeling (UCC-128), error handling, and 3PL scenarios. See Q&A handout below.
+
+Additional Content
+
+Handout: ASNs Part 1 Q&A
+
+Webinar: Advance Ship Notices Part 2
+
+Webinar: ASN Structure & Usage
+
+Webinar: Common ASN Errors and How to Fix Them
+
+ASN Articles
+
+Transaction Manager User Guide > Creating an Advance Ship Notice
+
+Session: Winter 2023
+
+rev: 4/06/26
+

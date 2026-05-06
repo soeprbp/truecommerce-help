@@ -1,0 +1,36 @@
+Webinar: EDI Document Rejections Part 2
+
+Product
+
+: Transaction Manager, EDI
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14548236-webinar-edi-document-rejections-part-2
+
+About this Webinar
+
+Part 2 in this series expands on how to identify, analyze, and correct rejected EDI transactions in Transaction Manager, emphasizing practical, end‑to‑end resolution of common issues. It reviews what causes rejections, how they are communicated, and how to locate them using control numbers and custom columns. Through live demonstrations, attendees learn how pinpoint and correct errors, resend transactions, and implement preventive measures—such as required fields and template updates—to reduce future rejections and maintain reliable EDI processing.
+
+The webinar highlights best practices for troubleshooting when rejection details are limited, and addresses common scenarios, current limitations, and clarifications around transaction updates, reprocessing behavior, and system indicators.
+
+Additional Content
+
+Handout: EDI Document Rejections Part 2 Q&A
+
+Webinar: EDI Document Rejections Part 1
+
+Webinar: Understanding Raw X12 EDI Data
+
+Webinar: EDI Documents and Flow
+
+X12 EDI and Raw Data
+
+Session: Winter 2024
+
+rev: 4/10/26
+
+​
+

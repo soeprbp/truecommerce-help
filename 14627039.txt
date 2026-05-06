@@ -1,0 +1,36 @@
+Webinar: EDI Documents and Flow
+
+Product
+
+: Transaction Manager, EDI
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14627039-webinar-edi-documents-and-flow
+
+About this Webinar
+
+This presentation focuses on the basics of EDI (Electronic Data Interchange) and the most common document workflows used by organizations operating in the TrueCommerce network. It clearly defines what EDI does—digitizes business document exchanges to improve speed, accuracy, and trading‑partner compliance—and how it supports standardized communication between buyers, vendors, and warehouses. Emphasis is placed on six core transaction types (850, 997, 855, 940, 856, and 810) highlighting each document’s purpose and timing.
+
+A live demonstration walks through how to receive and manage purchase orders, verify trading partner configurations, create outbound documents using the turnaround function, distinguish test versus production modes, track acknowledgements, and correct and resend documents when needed. See handouts below.
+
+Additional Content
+
+Handout: EDI Documents and Flow Q&A
+
+Handout: EDI Documents and Flow Slide Deck
+
+Handout: EDI Document Definitions
+
+Webinar: EDI Document Rejections
+
+Webinar: Understanding Raw X12 EDI Data
+
+X12 EDI and Raw Data
+
+Session: Winter 2025
+
+rev: 4/14/26
+

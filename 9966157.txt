@@ -1,0 +1,22 @@
+[RESOLVED] 10/7/2024 - [AMP] Cannot Submit Support Ticket - This site can't be reached
+
+Product:
+
+Account Management Portal (AMP)
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/9966157-10-7-2024-amp-cannot-submit-support-ticket-this-site-can-t-be-reached
+
+Issue:
+
+When attempting to Submit or Review Cases within the Account Management Portal (AMP) you may receive an error indicating the site could not be reached.
+
+This has been resolved
+
+Some Customers may experience interruptions - it is recommended to clear your browser DNS/cache or wait for the browser to refresh itself (~30-60 minutes).
+
+For Immediate Assistance please contact support via phone
+
+rev 10/7/2024
+

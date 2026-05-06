@@ -1,0 +1,14 @@
+Nexternal: Run a Report on Number of Products Shipped During a Specific Time Period
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4534480-nexternal-run-a-report-on-number-of-products-shipped-during-a-specific-time-period
+
+Both the Order Product Report (Orders / Report) in the Order Management System (OMS) and the Vendor Product Report (Vendors / Report) show aggregate product order totals. To see only Shipped items, choose Shipped as the report basis.
+
+rev: 10/13/20
+

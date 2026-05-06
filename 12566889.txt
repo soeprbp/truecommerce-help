@@ -1,0 +1,130 @@
+TrueCommerce Accounts Receivable: INDEX OF HELP TOPICS
+
+Product
+
+: All TrueCommerce applications
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/12566889-truecommerce-accounts-receivable-index-of-help-topics
+
+This article serves as a comprehensive index for you to quickly navigate through several topics related to TrueCommerce Accounts Receivable (AR) Frequently Asked Questions (FAQs). Whether you need help with invoices, managing your accounts, or requesting official documents, you can find relevant topics and read more by clicking the links, below.
+
+SEARCH BY TOPIC
+
+Invoice Management
+
+These resources address inquiries related to invoices and payments.
+
+Making Invoice Requests
+
+Definitions of an invoice and its essential components
+
+Steps to make an invoice request
+
+Understanding Statement Requests
+
+Information included in an account statement
+
+Instructions on how to get account statements, including transaction histories and outstanding balances
+
+Adding Purchase Orders to Invoices
+
+The necessity of attaching purchase orders to invoices
+
+Steps to take if your invoice is rejected and if you want to include purchase orders in future invoices
+
+Processing Payment on Your Account
+
+Guidance on when to contact TrueCommerce for payment processing
+
+Step-by-step guides on how to initiate the payment processing assistance
+
+Receiving Payment Receipt
+
+Definitions and importance of a payment receipt
+
+Guidelines for the details required to process your payment receipts
+
+Document Requests
+
+Check out these articles if you are requesting the official documents listed below:
+
+W-9 PDF Documents
+
+The importance of W-9 forms for businesses
+
+Steps to request a W-9 form for tax purposes
+
+TrueCommerce Remittance
+
+DiCentral Remittance
+
+Information on available payment methods within TrueCommerce and DiCentral
+
+Instructions for obtaining Remittance PDF files
+
+Bank Letter for TrueCommerce Account
+
+Bank Letter for DiCentral Account
+
+Definition of a bank letter and its purpose
+
+Steps for requesting a bank letter for TrueCommerce and DiCentral accounts
+
+Certificate of Insurance
+
+Information on Certificate of Insurance and the insurance renewal process
+
+Instructions for requesting a Certificate of Insurance
+
+EFT Authorization Form
+
+Overview of the Electronic Funds Transfer (EFT) Authorization Form and the benefits of automatic withdrawals
+
+Instructions on how to fill out and submit the form
+
+Account Management
+
+The following resources are available for managing your accounts and keep them up-to-date:
+
+Link to Update Your Credit Card Information
+
+Step-by-step process for securely updating your credit card details
+
+Information on what to do if you encounter issues during the update process
+
+Updating Your Account Name
+
+How to formally request a change to your account name
+
+Tips on what information to include to expedite the process
+
+Updating Contact Information/Email Address
+
+Steps to add or remove an email address from your account
+
+Best practices for maintaining accurate contact information
+
+Updating Ship-To or Bill-To Address
+
+Guidance for updating your shipping or billing addresses
+
+Tips to prevent disruptions to future invoices or deliveries
+
+Closing Customers’ Accounts
+
+Process to formally close your account
+
+Tips on responsibilities or outstanding balances that must be settled before closure
+
+This index aims to help you quickly find answers to questions you might have for the TrueCommerce Accounts Receivable team. For further assistance, reach out to
+
+[email protected]
+
+.
+
+rev: 10/14/2025
+

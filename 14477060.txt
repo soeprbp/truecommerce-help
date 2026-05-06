@@ -1,0 +1,38 @@
+Webinar: Warehouse Shipping Orders & Warehouse Shipping Advice (940s & 945s) Part 1
+
+Product
+
+: Transaction Manager, EDI
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14477060-webinar-warehouse-shipping-orders-warehouse-shipping-advice-940s-945s-part-1
+
+About this Webinar
+
+The first part of this series explains the purpose and workflow of EDI 940 (Warehouse Shipping Order) and EDI 945 (Warehouse Shipping Advice) transactions for managing warehouse‑fulfilled shipping via Transaction Manager. It shows how the seller sends a 940 to request shipment from a warehouse, receives a 945 confirming what shipped, and then uses that data to generate an
+
+EDI 856 ASN
+
+.
+
+The session highlights benefits such as improved accuracy, automation, and better visibility and addresses common setup and integration questions. See Q&A handout below.
+
+Additional Content
+
+Handout: Warehouse Shipping Orders & Advice Part 1 Q&A
+
+Handout: About 940s & 945s
+
+Webinar: Warehouse Shipping Orders & Advice Part 2
+
+940 - Warehouse Shipping Order
+
+945 - Warehouse Shipping Advice
+
+Session: Spring 2023
+
+rev: 4/07/26
+

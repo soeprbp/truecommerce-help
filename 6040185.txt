@@ -1,0 +1,117 @@
+Shopify: Generate the API Token based on Support Custom App
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/6040185-shopify-generate-api-token-based-on-support-custom-app
+
+Shopify install app steps
+
+1. Log in to the Shopify Admin site.
+
+2. Navigate to
+
+Apps
+
+in the left panel.
+
+3. In Apps, click
+
+Develop apps
+
+.
+
+4. On the App development page, click
+
+Create an App
+
+.
+
+5. In the Create an app pop-up, enter an
+
+App name
+
+, then click the
+
+Create app
+
+button.
+
+6. Within the recently created app, click the
+
+API credentials
+
+tab.
+
+7. Use the Configure Admin API scopes button to view a list of all scopes.
+
+8. Inside the Admin API access scopes, API Access should be:
+
+Orders
+
+– read/write
+
+Products
+
+– read only
+
+Inventory
+
+– read/write
+
+Locations
+
+– read only
+
+Assigned Fulfillment Orders
+
+– read/write
+
+Merchant-Managed Fulfillment Orders
+
+– read/write
+
+Third Party Fulfillment Orders
+
+– read/write
+
+9. Click the
+
+Save
+
+button.
+
+Once saved, the
+
+Install app
+
+button will become available.
+
+10. Click the
+
+Install App
+
+button.
+
+11. On the Install Shopify Custom App pop-up, click
+
+Install
+
+to confirm the installation.
+
+The Admin API access token will be generated.
+
+12. Reveal the token value. It will be used inside the Integration credentials.
+
+NOTE
+
+: The API access token generated can be revealed only once for security reasons. Therefore, ensure that you copy the value displayed and store it in a secure place.
+
+Return to
+
+Shopify Integration Quick Start Guide
+
+rev. 8/7/25
+
+​

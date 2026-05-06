@@ -1,0 +1,98 @@
+Account Management > Buy Add-Ons: Add-On Portal Trading Partner Selection Details
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager, Add-On Portal
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/12589936-account-management-buy-add-ons-add-on-portal-trading-partner-selection-details
+
+Wondering where you can view the
+
+ID
+
+s and
+
+Available Documents
+
+that your trading partner uses within the TrueCommerce Add-On Portal?
+
+​
+
+Start by navigating to the Add-On Portal via the
+
+Foundry
+
+platform
+
+Menu > Account Management > Buy Add-Ons
+
+, then use the search bar function to perform your search (See also the
+
+Add-On Portal Search
+
+and
+
+Add-On Portal Search Results
+
+Knowledge Articles to read about how to get to your preferred product details page).
+
+On the product details page, you will see details about the trading partner, including, but not limited to Trading Partner Qualifiers/
+
+ID
+
+s used to trade with the specific partner (within the grey box under
+
+Setup Fee
+
+). You should have been given specific IDs to use by your trading partner ahead of establishing your EDI connectivity.
+
+NOTE
+
+:
+
+Confirm that you can match the
+
+ID
+
+provided with your trading partner to the
+
+ID
+
+s on the trading partner page
+
+.
+
+Under the
+
+Trading Partner Information
+
+tab, the details of shipping labels and packing slips, if applicable, are available for the trading partner you selected.
+
+Under the
+
+Available Documents
+
+tab, the details of all documents currently mapped and readily supported in your TrueCommerce solution are available.
+
+The
+
+Add To Cart
+
+button provides you with the ability to add the selected trading partner to your shopping cart. Once selected, if any additional details are needed to onboard the trading partner, a
+
+Trading Partner Information
+
+form will display for you to enter the necessary information to allow your new Add-On project to be initiated without delay.
+
+To access your cart, click the cart icon found in the upper-right corner of the page.
+
+rev. 11/07/2025
+

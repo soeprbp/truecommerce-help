@@ -1,0 +1,38 @@
+eBay Integration: Provide an Export of Your Products
+
+How do I save my listings to a file?
+
+If you need an offline catalog of what you're selling, or a quick checklist of your inventory, follow these steps to export your listings to a spreadsheet or PDF.
+
+Go to My eBay, Selling Manager, or Selling Manager Pro, and then go to your
+
+Active
+
+,
+
+Sold
+
+, or
+
+Unsold listings
+
+view.
+
+Select the listings you want to export to a file.
+
+Click the
+
+Action
+
+drop-down and then select
+
+Export to file
+
+.
+
+Select a file format (CSV or PDF) and then click the
+
+Export
+
+button.
+

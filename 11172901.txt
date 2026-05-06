@@ -1,0 +1,82 @@
+Sample File - XML - Advance Ship Notice (SOI)
+
+Product:
+
+Integrations
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/11172901-file-sample-xml-advance-ship-notice-soi
+
+The below
+
+Sample File
+
+is a basic
+
+XML
+
+styled
+
+Advance Ship Notice
+
+in a
+
+Shipment → Order → Item (SOI)
+
+format that includes basic
+
+Header, Shipment, Order,
+
+and
+
+Item
+
+structuring.
+
+Download File
+
+<ASN>
+
+<Header>
+
+<TradingPartner>Target</TradingPartner>
+
+<ShipmentNumber>SHP-14920</ShipmentNumber>
+
+<ShipmentDate>05/21/2099</ShipmentDate>
+
+<DeliveryDate>05/24/2099</DeliveryDate>
+
+</Header>
+
+<Shipment>
+
+<Order>
+
+<PurchaseOrderNumber>PO-9871</PurchaseOrderNumber>
+
+<Item>
+
+<ItemNo>MNT-DW 12PK</ItemNo>
+
+<Decription>Mountain Dew - 12 Pack</Decription>
+
+<Quantity>1</Quantity>
+
+<UnitOfMeasure>Case</UnitOfMeasure>
+
+</Item>
+
+</Order>
+
+</Shipment>
+
+</ASN>
+
+rev 4/30/2025
+
+Attachment icon
+
+ASN_SOI.xml
+

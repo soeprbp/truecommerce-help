@@ -1,0 +1,40 @@
+Webinar: Advance Ship Notices Part 2
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14465297-webinar-advance-ship-notices-part-2
+
+About this Webinar
+
+ASNs Part 2 provides further information on how to work with
+
+Advanced Ship Notices
+
+, focusing on manual ASN creation, turnaround processes, and partner-to-partner conversions. It demonstrates how to create ASNs from purchase orders, consolidate multiple orders, manage labeling (UCC-128), use templates, and correct or resend ASNs.
+
+The webinar also addresses consolidation rules, labeling options, templates, and common ASN scenarios. See Q&A handout below.
+
+Additional Content
+
+Handout: ASNs Part 2 Q&A
+
+Webinar: Advance Ship Notices Part 1
+
+Webinar: ASN Structure & Usage
+
+Webinar: Common ASN Errors and How to Fix Them
+
+ASN Articles
+
+Transaction Manager User Guide > Creating an Advance Ship Notice
+
+Session: Winter 2023
+
+rev: 4/06/26
+

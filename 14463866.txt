@@ -1,0 +1,38 @@
+Webinar: Mapping Manager Part 2, Lookup Table Creation
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14463866-webinar-mapping-manager-part-2-lookup-table-creation
+
+About this Webinar
+
+This session explains what lookup tables are, how they transform incoming or outgoing EDI data, and how to build them inside Mapping Manager. It walks through selecting fields, setting translation parameters, mapping lookup tables into ERP fields, deploying changes, and populating lookup values in Transaction Manager. The webinar also covers how to use lookup tables across partners, create default lookup tables, and apply lookup logic in both inbound and outbound document flows.
+
+Attendee Q&A for this session addresses common use‑cases, item code conversions, deleting lookup tables, and the differences between lookup tables and the item catalog. See Q&A handout below.
+
+Additional Content
+
+Handout: Mapping Manager Part 2 Q&A
+
+Webinar: Mapping Manager Part 1
+
+Webinar: Mapping Manager Part 3
+
+Webinar: Mapping Manager Basics
+
+Mapping Manager Lookups
+
+Mapping Manager User Guide
+
+Session: Fall 2022
+
+rev: 4/06/26
+
+​
+

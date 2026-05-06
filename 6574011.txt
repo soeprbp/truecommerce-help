@@ -1,0 +1,32 @@
+Gentran Server - Updating Outbound Interchange
+
+Product:
+
+Gentran Server
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6574011-gentran-server-updating-outbound-interchange
+
+Need to modify your ISA header information for an Outbound document for your Trading Partner? You can do some from within the
+
+Outbound Interchange Envelope
+
+options within your Partner setup.
+
+Navigation
+
+Navigate:
+
+Partners → (Select Partner) → Outbound → (Select Transaction) → Interchange → Envelope
+
+Partners
+
+Partner Selection → Outbound
+
+Transaction Selection → Interchange
+
+Select Interchange → Edit → Envelope
+
+rev 9/21/22
+

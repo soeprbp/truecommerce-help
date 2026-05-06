@@ -1,0 +1,14 @@
+Network Issues or Outages
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5581244-network-issues-or-outages
+
+Network issues and outages can happen from time to time. While TrueCommerce will communicate status updates to our customer base, you have the option to subscribe to our Status Page to make sure you get the latest updates. Check out the following link for more information:
+
+https://status.truecommerce.com
+
+.
+
+rev: 9/17/21
+

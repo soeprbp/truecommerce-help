@@ -1,0 +1,52 @@
+Webinar: Spaces, Customization, Icons, and More
+
+Product:
+
+Foundry, Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14627349-webinar-spaces-customization-icons-and-more
+
+About this Webinar
+
+This webinar highlights key time‑saving navigation and customization capabilities that help users work more efficiently in
+
+Foundry
+
+and
+
+Transaction Manager.
+
+It explains how
+
+Quick Links
+
+,
+
+Favorites
+
+, and
+
+Spaces
+
+allow users to move quickly between application pages in Foundry. These features support common operational scenarios—such as comparing transactions, reviewing configuration data, and responding to issues—without losing context or workflow continuity. Customization options for saving inbox, outbox, and received folder column layouts, enable individuals to tailor the Transaction Manager workspace to their roles and priorities.
+
+Live examples and Q&A discussions emphasize various ways to streamline daily workflows, improve efficiency, and personalize the user experience.
+
+Additional Content
+
+Foundry Platform Features
+
+Foundry Platform User Guide > Using Spaces, Favorites and Quick links
+
+Transaction Manager User Guide > Modifying Columns, Save Configuration
+
+Session: Winter 2025
+
+rev: 4/14/26
+
+​
+

@@ -1,0 +1,82 @@
+QuickBooks Enterprise - Documents Integrated with Transaction Manager
+
+Product:
+
+QuickBooks Enterprise
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/9974416-quickbooks-enterprise-documents-integrated-with-transaction-manager
+
+Below is a list of all the currently integrated Transactions between
+
+Transaction Manager
+
+and the TrueCommerce
+
+QuickBooks Enterprise
+
+solution.
+
+For EDI Transactions not listed below - you can always use a Custom Flat-File solution.
+
+If you do not see your desired integration listed - please contact your Account Manager to discuss upcoming integrations, alternative solutions, and prospects.
+
+Sales Order Integration
+
+EDI Transaction
+
+QuickBooks Document
+
+Inbound Purchase Order (850)
+
+Creates Invoice or Sales Orders or Estimate
+
+Outbound Invoices (810)
+
+Invoices/Credit Memos
+
+Purchase Order Integration
+
+EDI Transaction
+
+QuickBooks Document
+
+Outbound Purchase Order (850)
+
+Outbound Purchase Order
+
+Inbound Invoice (810)
+
+Creates Bill
+
+Warehouse Order Integration
+
+EDI Transaction
+
+QuickBooks Document
+
+Outbound Warehouse Order (940)
+
+Pulls Sales Order
+
+Inbound Warehouse Shipping Advice (945)
+
+Creates Invoice
+
+Inventory & Catalog Integration
+
+EDI Transaction
+
+QuickBooks Document
+
+Inventory Advice (846)
+
+Pulls Inventory details from QuickBooks
+
+Item Catalog (832)
+
+Pulls Inventory details from QuickBooks
+
+rev 10/9/2024
+

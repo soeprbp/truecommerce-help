@@ -1,0 +1,142 @@
+TrueCommerce: Alligacom AS2 Certificate Expiration
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/11800318-truecommerce-alligacom-as2-certificate-expiration
+
+Applicability Statement 2
+
+(
+
+AS2
+
+) is a communication protocol used for securely transmitting Electronic Data Interchange (EDI) messages over the internet. It is one of the most popular methods for exchanging EDI data between businesses due to its reliability, security features, and ability to support real-time document exchange.
+
+Each end of the communication exchanges AS2 Certificates that provide a verified handshake between networks to ensure that data can be passed back and forth to a verified destination. These certificates have expirations built into them that ensure that a connection does not remain open indefinitely.
+
+Why do AS2 Certificates Expire?
+
+The TrueCommerce AS2 Certificate is expiring on July 22
+
+,
+
+2025
+
+.
+
+AS2 certificates expire because they have a limited validity period for security reasons, and to reduce the risk of misuse if a private key is compromised. Expiring certificates can disrupt EDI/AS2 communication between trading partners, leading to potential downtime and data breaches if not addressed proactively. Businesses need to manage and renew certificates regularly to ensure secure and uninterrupted data exchange. It is very important to import the new certificate so that you can continue to exchange EDI documents with your trading partners without disruption.
+
+How do I import the certificate to Net-Transfer?
+
+Net-Transfer
+
+is a software solution for secure, reliable AS2 data exchange. It allows businesses to send and receive data securely over the internet, ensuring data integrity and confidentiality.
+
+To import the certificate to
+
+Net-Transfer
+
+, perform the following steps:
+
+1. Obtain the new certificate by copying and pasting it to Notepad and saving the file as a
+
+.cer
+
+file type.
+
+-----BEGIN CERTIFICATE-----MIIDQjCCAiqgAwIBAgIEHSUoXzANBgkqhkiG9w0BAQsFADBjMQswCQYDVQQGEwJVUzELMAkGA1UECBMCUEExFjAUBgNVBAcTDUNyYW5iZXJyeSBUd3AxFTATBgNVBAoTDFRydWVDb21tZXJjZTEYMBYGA1UEAxMPVHJ1ZUNvbW1lcmNlQVMyMB4XDTI1MDYzMDE4MTM1MVoXDTI3MDcxMDE4MTM1MVowYzELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAlBBMRYwFAYDVQQHEw1DcmFuYmVycnkgVHdwMRUwEwYDVQQKEwxUcnVlQ29tbWVyY2UxGDAWBgNVBAMTD1RydWVDb21tZXJjZUFTMjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAKPIhx7M8yx+466cyDJyEVYe9QAk4O3MSokFm+zU2KEsvVzVLc7zpNXpKdUWa0abEexVHluL6TBIabc5o8m4Va05g5Q/vvcaHjV4A2V+O2A4Wg4zqwijf3fFUXFzXNnaMCucTaRah9wLl+fmVt5Lsl3M/S1gde7aE18549iCs3FIdoEn8ISElfhygfcRLrvDIkZtBB6u55OmZraYTx7gHGTZY4sjkExKtTOXWR11iK2bTja4NdbfBlptOGTIITXk7YcXZkT1PigjGX3F8UP98K5JXxyH14IRj3C5NuW3m+CIJRvZftW2l7a6Aebzo0HWFpdUYIfw5aQvm5Pg40Lpj1MCAwEAATANBgkqhkiG9w0BAQsFAAOCAQEADDE+PUXhwz8G1LjezORW9GU83w0nN2sVb21u1JQTElvrTO30IpACrksG8tLg3hMKhebYSUazxVd2z2q4LhomM4nbCuamO2pLtBK+cYDN58cDufg9xxXR+9wfz6trRSDHt9pkhd5v2ibzNA2YRILMWgTZu0NKl9sfwuwvYgMzDV9ERAT4+XcjussZtTMCqtFAqEYImJNiJEXBwZ9KC+qJqpdR/SQJMQs+FWmUBYwyPXhu3gXs2YtOtHbXlkXIzzlCL5JDY+XRgdTn9rLXbuEV7VAgfKYaPF3ysm2p1nb0ZAszwZAbppnbmXJ4KLn0N4kiI84w8fYDMum9aXG25a01eg==
+
+-----END CERTIFICATE-----
+
+2. Open a connection to the Net-Transfer application via your web browser by navigating to:
+
+http://IP_ADDRESS:7777
+
+...or...
+
+https://IP_ADDRESS:7777
+
+3. Navigate to
+
+Configuration > AS1/AS2 > View partners
+
+.
+
+4. Click on
+
+TrueCommerce
+
+.
+
+5. Navigate to the
+
+Signature Certificate
+
+, then click
+
+Add
+
+.
+
+6. Browse to find the new certificate (.cer).
+
+7. Click
+
+Accept
+
+.
+
+8. Validate the information, then click
+
+Accept
+
+.
+
+9. Navigate to the
+
+Encryption Certificate
+
+, then click the arrow and select the new certificate.
+
+10. Click
+
+Save
+
+.
+
+The Net-Transfer Certificate is now installed and current.
+
+NOTE:
+
+For these instructions in French
+
+,
+
+click
+
+here
+
+.
+
+Pour ces instructions en français
+
+,
+
+cliquez
+
+ici
+
+.
+
+rev. 7/22/2025
+

@@ -1,0 +1,22 @@
+Nexternal: Connecting a Thermal Printer to your Order Management System
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4478411-nexternal-connecting-a-thermal-printer-to-your-order-management-system
+
+To set up a thermal label printer we recommend using JNLP. Please watch the following 7-minute video for instructions. Please follow the instructions carefully, as any missed step could prevent the connection.
+
+NOTE: to set up a thermal printer you must have Administrator access to your Nexternal Order Management System (OMS), you must use a PC on which the print drivers have previously been installed, and the printer must be turned on and connected to a computer on your network with a USB cable.
+
+If you are having trouble with your thermal printer connection, please review the information in this
+
+THERMAL PRINTING TROUBLESHOOTING GUIDE
+
+.
+
+rev: 1/07/21
+

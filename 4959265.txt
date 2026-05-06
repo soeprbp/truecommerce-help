@@ -1,0 +1,46 @@
+AMP: Downloads Section
+
+Product:
+
+Account Management Portal/Foundry
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4959265-amp-downloads-section
+
+The Downloads section can now be accessed via the Account Management Portal. This section contains the software and documentation downloads formally found in the Customer Center. To access the Downloads section:
+
+Click the
+
+Navigation Menu
+
+icon in the upper left hand corner of Foundry.
+
+In the flyout window, click
+
+Account Management Portal
+
+(if it's not already expanded).
+
+Select
+
+Downloads
+
+.
+
+NOTE:
+
+The downloads section also contains
+
+Release Notes
+
+for products that you own!
+
+Don't see Account Management? Check out
+
+this article
+
+.
+
+rev: 4/26/22
+

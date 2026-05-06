@@ -1,0 +1,28 @@
+[RESOLVED] Active Alert [10/4/2024] - Unable to load application [Account Management]
+
+Product:
+
+Account Management Portal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/9956855-active-alert-10-4-2024-unable-to-load-application-account-management
+
+Issue:
+
+When logging into Foundry - you may receive the following error: '
+
+Unable to load application [Account Management] Unable to initialize application'
+
+Impact:
+
+This appears to be affecting ability to operate portions of the Account Management Portal, such as Viewing/Creating Cases and Insights
+
+This has been resolved
+
+You can subscribe for updates inside of
+
+status.truecommerce.com
+
+rev 10/4/2024
+

@@ -1,0 +1,26 @@
+Escalations
+
+Article link:
+
+https://help.truecommerce.com/en/articles/6191193-escalations
+
+How to Escalate
+
+TrueCommerce is dedicated to the quality of our service to your organization during your Implementation. In the event that you need to escalate to one of the TrueCommerce Delivery team leaders, we encourage you to reach out so we can address this appropriately. You may do so by emailing
+
+[email protected]
+
+.
+
+The TrueCommerce Client Delivery team is focused on New Customer Implementations, as well as customers migrating to new Business Systems or adding on new partner connections.
+
+All Production issues should be escalated to the TrueCommerce Support Management team.
+
+Related articles:
+
+Who is my Account Manager?
+
+Submit and Manage Support Tickets
+
+rev. 3/13/24
+

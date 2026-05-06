@@ -1,0 +1,84 @@
+Shipping Module - [ERROR] FindTransactionMap Could not locate required map
+
+Product:
+
+Shipping Module
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6909024-shipping-module-error-findtransactionmap-could-not-locate-required-map
+
+Error:
+
+FindTransactionMap Could not locate required map
+
+Issue:
+
+When attempting to perform a
+
+Ship Import
+
+into your
+
+Outbox
+
+you receive the error: '
+
+FindTransactionMap Could not locate required map'
+
+Reason:
+
+One or more of your
+
+Transactions
+
+within your
+
+Outbox
+
+needs to be
+
+upgraded
+
+and the
+
+Ship Import
+
+functionality is not able to open the transaction in order to update the fields.
+
+Solution
+
+You'll need to upgrade any Transactions sitting within your Outbox.
+
+Outbox - Transactions Needing Upgraded
+
+Navigate:
+
+Transactions → Outbox
+
+Select:
+
+Any Transaction marked with the
+
+Yellow Exclamation
+
+symbol.
+
+Select:
+
+Options → Upgrade → Standard/Async
+
+Options → Upgrade
+
+Once all Transactions are upgraded (regardless of partner/type) you can now try to import your
+
+Note:
+
+Please ensure any Transactions within your subfolders (of the Outbox) are also upgraded.
+
+Additional Resources
+
+Icon Meanings
+
+rev 1/19/2023
+

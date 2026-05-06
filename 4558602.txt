@@ -1,0 +1,28 @@
+Nexternal: New Order Import Guide to Import Orders in Bulk
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4558602-nexternal-new-order-import-guide-to-import-orders-in-bulk
+
+Your Nexternal Order Management System (OMS) provides you with an internal ordering system (back office) through which you can manually place orders you’ve received via phone, fax, email, or another channel, or through which you may import new orders in bulk.
+
+You may import new orders in bulk with a spreadsheet.
+
+This functionality comes in handy when, for example, you need to upload multiple holiday gift orders from a corporate client.
+
+For detailed instructions, download this Guide
+
+.
+
+There are also three ways to manually place an order in your OMS through the internal ordering system. For details, please reference
+
+this article
+
+.
+
+rev: 6/29/21
+

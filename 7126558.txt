@@ -1,0 +1,36 @@
+Foundry Platform: Force Boot a User to Free up Licenses
+
+Product: Foundry Platform
+
+If you are limited to how many users can be logged into Foundry at the same time, and you need to remove someone to free up a license, you can do so if you are logged in as a Security Admin. This may be helpful if someone is logged into Foundry and has stepped away from their desk.
+
+To force boot a user in Foundry, follow these steps:
+
+1.      After signing into Foundry, click your account name in the top right of the platform:
+
+2.      From the
+
+Settings
+
+drop-down menu, click
+
+Security:
+
+​
+
+3.      Click
+
+Sessions
+
+:
+
+​
+
+4.      On the Sessions page, enter or select the User for whom the session needs to be ended, then click
+
+End Session
+
+:
+
+​
+

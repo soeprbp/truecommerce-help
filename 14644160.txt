@@ -1,0 +1,40 @@
+Webinar: Mapping Manager Advanced Functionality
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14644160-webinar-mapping-manager-advanced-functionality
+
+About this Webinar
+
+This session expands on the previous Mapping Manager webinar, focusing on how maps can be used to resolve data inconsistencies between
+
+Transaction Manager
+
+and ERP systems. It demonstrates how to identify missing or mismatched data—such as dates, item identifiers, and carrier codes—by comparing EDI transactions with exported ERP flat files. Users are then shown how to correct them through mappings, lookup tables, formulas, and link‑back functionality.
+
+Other topics include deployment, testing, scheduling automation, and best practices to improve data accuracy and reduce integration errors.
+
+Additional Content
+
+Webinar: Mapping Manager Basics
+
+Webinar: Mapping Manager Part 1
+
+Webinar: Mapping Manager Part 2
+
+Webinar: Mapping Manager Part 3
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide
+
+Session: Winter 2025
+
+rev: 4/15/26
+

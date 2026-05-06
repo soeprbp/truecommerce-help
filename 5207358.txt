@@ -1,0 +1,40 @@
+Foundry Platform: Change Password
+
+Product:
+
+All
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5207358-foundry-platform-change-password
+
+For more details about our minimum password policy, click
+
+here
+
+.
+
+Click your name.
+
+Click My Profile.
+
+Click Change Password.
+
+Enter your Old Password.
+
+Enter a New Password.
+
+Enter the new password again in the Confirm Password field.
+
+Click Change.
+
+8. Coming with Foundry Platform release 2.5, at this point you will go through the
+
+Multi-Factor Authentication
+
+process.
+
+9.  Once you click Change, your new password takes effect.
+
+rev: 5/3/22
+

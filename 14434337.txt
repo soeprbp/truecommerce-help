@@ -1,0 +1,32 @@
+Webinar: Troubleshooting Import/Export Errors
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14434337-webinar-troubleshooting-import-export-errors
+
+About this Webinar
+
+This session discusses common
+
+import and export errors
+
+in Transaction Manager. It explains how translation works between trading partner data and an ERP, then focuses on three frequent issues: item translation errors, partner translation errors, and import document type errors. The webinar walks users through how to identify each error type, how to navigate Foundry to correct item catalogs, partner lists, and document type settings, and how to review error logs.
+
+Examples, troubleshooting steps, and attendee Q&A help clarify best practices for resolving translation mismatches and ensuring smooth integration workflows. See Q&A handout below.
+
+Additional Content
+
+Handout: Troubleshooting Import/Export Errors Q&A
+
+Common Import/Export Errors
+
+Session: Fall 2022
+
+rev: 4/02/26
+

@@ -1,0 +1,34 @@
+Webinar: Users, Roles, & Permissions
+
+Product
+
+: Foundry, Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14600751-webinar-users-roles-permissions
+
+About this Webinar
+
+This session provides a clear overview of how user access is managed within the TrueCommerce Foundry platform and why a disciplined, self‑service approach in this area is critical to security and operational efficiency. It explains how administrators can create, update, and remove users; assign appropriate roles; and control permissions within Transaction Manager to align system access with job responsibilities. The webinar emphasizes best practices such as copying existing user profiles for consistency, enforcing password standards, and limiting high‑risk actions like deleting transactions or modifying system data.
+
+During the Q&A segment, available support options, including help articles, training resources, and support contacts, underscore the emphasis on self‑service options in security and user management.
+
+Additional Content
+
+Handout: Users, Roles, & Permissions Q&A
+
+Administrator Tasks
+
+Passwords and Security
+
+Platform User Guide > User Settings
+
+Foundry Platform Administrator Guide
+
+Session: Spring 2024
+
+rev: 4/13/26
+

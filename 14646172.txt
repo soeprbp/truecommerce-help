@@ -1,0 +1,34 @@
+Webinar: The New Trading Partner Portal
+
+Product
+
+: Foundry, Account Management Portal
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14646172-webinar-the-new-trading-partner-portal
+
+About this Webinar
+
+This presentation launches the enhanced
+
+Buy Add‑Ons
+
+portal, showing how TrueCommerce customers can quickly self‑serve the purchase of new trading partners directly within Foundry. It demonstrates the new streamlined shopping‑cart experience, supported by a searchable trading partner catalog organized by partner type. It covers searching by partner name or EDI ID, browsing a categorized partner catalog, completing required onboarding details, and checking out, with projects created automatically after purchase.
+
+The session also explains support options for bulk partner adds, partners not listed, logistics and marketplace connections, and when to involve a client manager.
+
+Additional Content
+
+Handout: Trading Partner Portal Slide Deck
+
+Webinar: Account Management Portal
+
+Webinar: Account Management Portal Revisited
+
+Session: Spring 2025
+
+rev: 4/15/26
+

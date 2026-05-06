@@ -1,0 +1,28 @@
+Transaction Manager: Error 0: error while performing TxnShippingExport
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/4510835-transaction-manager-error-0-error-while-performing-txnshippingexport
+
+If you're attempting the ship export function to FedEx or UPS, and get an "error while performing TxnShippingExport" error, this is fairly common.
+
+This error typically means the browser has lost connection to the
+
+Integration Service
+
+. This error can almost always be fixed by restarting the browser.
+
+If the error continues, contact
+
+TrueCommerce Support
+
+.
+
+rev: 7/30/21
+

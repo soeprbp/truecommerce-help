@@ -1,0 +1,28 @@
+Nexternal: Create A Report That Shows How Frequently A Customer Ordered Products And How Much Revenue Was Generated From Their Orders
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4537742-nexternal-create-a-report-that-shows-how-frequently-a-customer-ordered-products-and-how-much-revenue-was-generated-from-their-orders
+
+Navigate to the Customers section in your Order Management System (OMS).
+
+Click Advanced Search in the upper right.
+
+Select Order History Search and then use the following search criteria:
+
+-Customers who have placed at least X orders
+
+and
+
+-Customers who have ordered since [enter date], with Order Status [select: Shipped or Picked Up*], and Billing Status [select: Paid].
+
+(*Note - you will have to run separate reports for Shipped orders and Picked Up orders)
+
+Click Search, and after you get your results, then click the blue Report button at the top of the page.
+
+For the Report Range enter the same date range that was used in the Order History Search Criteria, Check the Results of the Current Search checkbox, Select the 'Product Report' and 'Filled' radio buttons, then click on "Create Report"  at the bottom of the page.
+
+rev: 12/29/20
+

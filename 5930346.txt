@@ -1,0 +1,52 @@
+Mapping Manager: Building, Validating, and Linearizing a Custom Formula
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/5930346-mapping-manager-building-validating-and-linearizing-a-custom-formula
+
+If desired, you can build a custom map formula for import and export Entitles in your Project by adding various tokens using Mapping Manager's
+
+Build Custom Formula
+
+function.
+
+For complete documentation on custom formulas, refer to the
+
+Mapping Manager User Guide
+
+.
+
+Validating a Custom Formula
+
+Once a custom formula is built, you can ensure there are no errors in the newly-created formula string before saving it in Mapping Manager.
+
+To do this, click
+
+Validate
+
+above the custom formula box.
+
+If there are no errors in the formula, the Validation Results pop-up will indicate Success. If errors exist, the Validation Results will indicate as such.
+
+Linearizing a Custom Formula
+
+To linearize a custom formula, click
+
+Linearize
+
+above the custom formula box.
+
+See Also
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide > Maps > Map Editing
+
+rev 2/21/2025
+

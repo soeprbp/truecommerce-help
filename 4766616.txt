@@ -1,0 +1,20 @@
+Nexternal: Add VAT Tax or Sales Tax to Foreign Shipments
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4766616-nexternal-add-vat-tax-or-sales-tax-to-foreign-shipments
+
+Some countries charge Value-Added Tax (VAT) tax and the merchant is required to charge it to the customer. If you need to add tax rates for this purpose for shipments to a foreign country or countries, you may do so in the sales tax section of your Order Management System (OMS).
+
+Navigate to Settings / Edit Sales Tax and check the box at the bottom left for "Charge Sales Tax in Other Countries". Click Next, and then click Next again.
+
+This will take you to a page on which you will see a list of all countries other than the USA, for which you can enter any tax rate you wish.
+
+Read the ? tooltip at the top of the page for an explanation of the columns "TS" and "OIP".
+
+Click Finish or Next after you enter the rate to save your work.
+
+rev: 1/4/21
+

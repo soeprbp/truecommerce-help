@@ -1,0 +1,4 @@
+Product Manager: Integrating with an ERP or Business System
+
+Maybe you have your product catalog in QuickBooks or another business system (SAP, Microsoft Dynamics, etc.) and you want to set up a schedule to sync your products over to Product Manager.
+

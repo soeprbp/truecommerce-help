@@ -1,0 +1,84 @@
+TrueCommerce Billing: How Do You Update the Email Address Where You Receive Invoices?
+
+Product
+
+: Foundry platform
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/13255528-truecommerce-billing-how-do-you-update-the-email-address-where-you-receive-invoices
+
+If you need to change the email address where you currently receive invoices in the TrueCommerce Foundry platform, the process is quick and simple. Updating this information ensures your billing communications are sent to the correct recipient and prevents delays in payment or account management.
+
+Why do you need to update the email address?
+
+Ensure you receive timely notifications
+
+: You need to receive important, secure billing information from the sender. If the email address is incorrect, you may sometimes miss notifications about payments, due dates, or account updates.
+
+Avoid payment issues
+
+: If the recipient's email address is incorrect, they may not receive the invoice, which can lead to non-payment and affect the company's liquidity.
+
+Prevent fraud
+
+: It is crucial to ensure the email address is legitimate to avoid invoice fraud. Attackers sometimes impersonate legitimate vendors to trick you into paying fake invoices. Keeping your billing information up-to-date helps to ensure that you receive invoices from the correct source.
+
+Maintain account security
+
+: For services like Google, verifying and updating your billing email address is a security step to protect your financial information and ensure only authorized individuals have access to it.
+
+How to Update Your Email Address?
+
+Updating the email address in the Foundry platform allows customers to modify the email address associated with their user account. To add, remove, or replace an email address, you can do the following steps:
+
+1. In the top-right of the platform, navigate to
+
+Settings
+
+>
+
+My Profile
+
+>
+
+General
+
+.
+
+2. In the ‘
+
+General
+
+’ section, update your contact information, including your email address.
+
+TIP:
+
+Always double-check the spelling of the email address before saving to avoid errors.
+
+3.     When you are finished, click
+
+Save
+
+.
+
+TIP:
+
+You can read the
+
+TrueCommerce Accounts Receivable: Adding or Removing an Email Address
+
+for more details.
+
+Need More Help?
+
+If you have questions about your invoices, payment history, account balance, or eventually access the Foundry platform, do not hesitate to reach out the
+
+Billing Support
+
+team.
+
+rev: 12/11
+

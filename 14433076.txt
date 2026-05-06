@@ -1,0 +1,28 @@
+Webinar: Account Management Portal
+
+Product
+
+: Account Management Portal (AMP)
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14433076-webinar-account-management-portal
+
+About this Webinar
+
+This session introduces customers to the TrueCommerce Account Management Portal (AMP). It walks through each section of AMP, explaining how users can view account information, access documentation, manage projects, request addons, configure notifications, review billing details, and submit or track support cases.
+
+The webinar demonstrates tools in AMP for searching transaction history and viewing usage data, as well as where to find agreements and statements of work. Filtering, emergency case handling, raw EDI viewing, and notification settings are also discussed.
+
+Additional Content
+
+AMP
+
+Webinar: Account Management Portal Revisited
+
+Session: Summer 2022
+
+rev: 4/02/26
+

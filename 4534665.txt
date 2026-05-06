@@ -1,0 +1,26 @@
+Nexternal: Microworks POS/Nexternal Integration Setup Guide
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4534665-nexternal-microworks-pos-nexternal-integration-setup-guide
+
+Microworks
+
+has been offering direct-to-consumer software solutions to the wine industry since 1994. As a pioneer in the wine industry, Microworks earned its reputation as experts in direct sales solutions for tasting rooms, wine club, CRM and compliance. Providing top-quality software backed by excellent customer support, Microworks enjoys servicing winery clients across the US.
+
+If you are a new or existing Nexternal winery customer and wish to integrate the Microworks Point of Sale System with Nexternal, please
+
+download
+
+the
+
+Microworks Integration Setup Requirements Checklist for the Nexternal platform
+
+and follow each step carefully.
+
+rev: 11/15/17
+

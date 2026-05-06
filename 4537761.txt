@@ -1,0 +1,24 @@
+Nexternal: Find Total Sales for a Specified Date Range
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4537761-nexternal-find-total-sales-for-a-specified-date-range
+
+From the Orders page in your OMS:
+
+1. Click the blue Reports button at the top.
+
+2. Input the Date Range you'd like
+
+3. Select Order Report
+
+4. Select the Report Basis you'd like
+
+5. Click Create Report
+
+rev: 10/21/20
+

@@ -1,0 +1,18 @@
+Nexternal: Automated Marketing with Nexternal & MailChimp
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4740707-nexternal-automated-marketing-with-nexternal-mailchimp
+
+Check out this video regarding Automated Marketing with Nexternal and Mailchimp. Although this functionality is no longer called eCommerce 360, it's still all there, it's powerful, and this presentation will give you some excellent ideas.
+
+To integrate Mailchimp into your Nexternal Order Management System, follow
+
+these instructions
+
+.
+
+rev: 2/18/21
+

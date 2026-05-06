@@ -1,0 +1,108 @@
+Foundry Platform Features
+
+Product:
+
+All
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4522753-foundry-platform-help
+
+Once you log into Foundry you can search, view, edit, delete, and process data in your TrueCommerce applications.
+
+While each application may have unique layouts and toolsets, the user interface is common to all applications that run in Foundry.
+
+We'll provide a brief overview of some key features below. Click
+
+here
+
+to search more features or browse the
+
+Foundry Online Help
+
+table of contents.
+
+Spaces
+
+Click this button to expand/collapse the
+
+Spaces
+
+menu in the navigation panel.
+
+Spaces are links to active pages that you can save to the background during your Foundry session. The pages you save to the
+
+Spaces
+
+menu remain in a ready state until you decide to open them again. Use
+
+Spaces
+
+(along with
+
+Favorites
+
+and
+
+Quick Links
+
+) as tools for
+
+quick access
+
+to the pages in Foundry that you work with the most.
+
+Favorites
+
+Click this button to expand/collapse the
+
+Favorites
+
+menu in the navigation panel.
+
+Favorites are menu items that you create to access application pages directly without having to navigate the main menu.  Use
+
+Favorites
+
+(along with
+
+Spaces
+
+and
+
+Quick Links
+
+) as tools for
+
+quick access
+
+to the pages in Foundry that you work with the most.
+
+Quick Links
+
+Quick links are buttons on the navigation panel that users can configure to open application pages or external web sites.  You can also assign one of your quick links to open as your Foundry Home Page.
+
+Use
+
+Quick Links
+
+(along with
+
+Favorites
+
+and
+
+Spaces
+
+) as tools for
+
+quick access
+
+to the pages in Foundry that you work with the most.
+
+Nexternal OMS customers: Please
+
+click here
+
+for instructions specific to your setup.
+

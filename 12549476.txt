@@ -1,0 +1,58 @@
+Account Management > Buy Add-Ons: Add-On Portal Search Results
+
+Product
+
+(
+
+s
+
+): Foundry platform, Account Management, Add-On Portal
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/12549476-add-on-portal-search-results
+
+After you have entered a search term into the Add-On Portal search bar (Navigation: TrueCommerce
+
+Foundry
+
+platform
+
+Menu > Account Management > Buy Add-Ons
+
+[See also the
+
+Add-On Portal Search
+
+Knowledge Article]) and clicked the magnifying glass button or the
+
+enter
+
+key on your computer keyboard, the search results will display. If only a single result matches your inquiry, you will be directly navigated to the matching product page.
+
+Searching for "Barnes"
+
+The results page provides you with both the
+
+Trading Partner Name
+
+and most commonly used
+
+ID
+
+for exchanging documents with the trading partner. You will also see the
+
+Setup Fee
+
+(price) on this page.
+
+To obtain more information about the trading partner and/or to purchase the trading partner, click the
+
+More Info/Buy
+
+button on the trading partner tile that matches your purchase requirement.
+
+rev. 11/7/2025
+

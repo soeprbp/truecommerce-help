@@ -1,0 +1,28 @@
+Webinar: Transaction Search and Management Overview
+
+Product
+
+: Transaction Manager, Account Management Portal
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14603544-webinar-transaction-search-and-management-overview
+
+About this Webinar
+
+This session demonstrates how to efficiently locate and manage EDI transactions in Transaction Manager using various built‑in search tools. It covers quick search, column filtering, and global search to find documents across inboxes and mailboxes, including related transactions such as POs, ASNs, invoices, and acknowledgements. Additional topics include in‑transaction searching (segment and data search), how to identify and troubleshoot rejected transactions, and how to restore archived transactions older than six months.
+
+Users are also shown how the Account Management Portal (AMP) can be used to search transaction history, view and download 997s, and resend or recreate acknowledgements, to quickly investigate issues and maintain transaction visibility.
+
+Additional Content
+
+Transaction Manager User Guide > Search/Filtering Transactions
+
+Webinar: Account Management Portal (AMP)
+
+Session: Summer 2024
+
+rev: 4/13/26
+

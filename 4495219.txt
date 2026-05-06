@@ -1,0 +1,36 @@
+Nexternal: Manage Product Images
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4495219-nexternal-product-images
+
+Nexternal offers a robust image management tool to make product image management easy. The tool allows you to display single or multiple images per product, and to create global image size settings for each image type, which apply to all images uploaded after the settings are created.
+
+Please watch this 17-minute instructional video on how to use the global product image management tool:
+
+After you've watched the video, if you have any additional questions please contact Customer Support as directed at the top of the Settings section in your Nexternal Order Management System.
+
+Please note that using the image management tool is now supported through the use of XML, so that if you import your images via XML, the previously designated settings in the image management tool will be honored. This is especially valuable for users of the TrueCommerce
+
+Product Manager
+
+(PIM) product, but also for all non-PIM Nexternal Platform users that import images via XML.
+
+For recommended image sizes, please refer to
+
+this article
+
+.
+
+For best practices regarding naming your image files, we recommend
+
+this article
+
+. These protocols make a difference in the ease of your catalog management, your customer experience, and search engine optimization!
+
+rev: 6/16/21
+

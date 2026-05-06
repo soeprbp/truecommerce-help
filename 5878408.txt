@@ -1,0 +1,30 @@
+Mapping Manager: Searching for a Partner or Map Name
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/5878408-mapping-manager-searching-for-a-partner-or-map-name
+
+To search for a particular partner or map name:
+
+Navigate to
+
+Maps > Partner Maps
+
+.
+
+You can begin to type either the Partner Name or Map Name filters (or both) and using type-ahead enabled functionality, Mapping Manager will begin to filter potential results based on the characters you enter.
+
+Entering content in both filters will further narrow down potential results.
+
+See Also
+
+Mapping Manager Index of Help Topics
+
+rev: 2/11/22
+

@@ -1,0 +1,50 @@
+Product Manager: Target+ Listings Guide
+
+Product:
+
+Product Manager, Target+ Listings
+
+Article Link:
+
+https://help.truecommerce.com/en/articles/5734835-product-manager-target-listings-guide
+
+Target will contact you as a prospective seller to list on their Target Plus marketplace. When you accept an invitation from Target and have met their initial channel requirements, you can begin the process of listing your products with Target Plus.
+
+Contact your TrueCommerce representative for assistance with setting up your new Target Plus account.
+
+Target+ Account Setup
+
+Ensure your products are properly loaded into Product Manager (PIM) in preparation for integration and channel setup.
+
+About Managing Your Products
+
+TrueCommerce prepares the integration using your Target Plus account credentials and then notifies you when the initial work is complete.
+
+Set up your Target+ channel along with your validations and catalogs.
+
+Target+ Channel Configuration
+
+TrueCommerce activates the integration, pulling down category information as per allowed items along with attributes required by Target Plus.
+
+​
+
+​
+
+Upon successful integration, complete the data fields required for listing products.
+
+Target+ Data Fields
+
+Determine each product's
+
+readiness
+
+for publishing based on the Target Plus validation rules, data fields and attributes you established earlier.
+
+About Validations and Product Readiness
+
+Manage listings once they're published to your Target Plus store.
+
+Publishing to Target+
+
+rev: 01/21/22
+

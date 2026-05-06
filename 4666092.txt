@@ -1,0 +1,22 @@
+Nexternal: Offer Discounted Gift Certificates
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4666092-nexternal-offer-discounted-gift-certificates
+
+The best way to keep generating revenue before each holiday even though your product shipping deadlines have passed, is to offer eGift Certificates. These can be delivered on time, regardless of product shipping deadlines. eGift Certificates also make it easy for shoppers to buy gifts on your site year-round, even if they are not sure exactly what the recipient would like.
+
+To encourage eGift Certificate sales, many merchants periodically offer the certificates at a discount, which can be accomplished easily in the Nexternal platform with a simple coupon.
+
+To see how this coupon is created, follow the simple steps in the
+
+Guided Tutorial called "Discount Gift Certificates"
+
+. (Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+Note that only one coupon code can be used on an order, so if you are running multiple overlapping coupon offers, be sure in your customer messaging to let folks know that if they want to take advantage of multiple coupons, they will have to place separate orders. That said, while gift certificate discounts require a coupon, most other product and shipping discounts do not – so you can run multiple discounts on other things while only requiring a coupon code for the gift certificates.
+
+rev. 01/06/21
+

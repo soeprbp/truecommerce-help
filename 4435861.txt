@@ -1,0 +1,46 @@
+Pack & Ship: Your Shipments at a Glance
+
+Check out all the things you can do with your shipment data.
+
+Review your
+
+Shipment History
+
+Track shipments
+
+Review cost details of shipments
+
+Make changes to pending or incomplete shipments
+
+Look up details of previous shipments
+
+Void or remove shipments
+
+Print a shipment summary
+
+Generate an end-of-day close
+
+Determine which carriers require an
+
+end-of-day Close process
+
+Print manifests
+
+Measure your results
+
+Click the Navigation menu button in Foundry
+
+Go to the Pulse menu
+
+Select Dashboards
+
+Check out your Pack & Ship dashboards
+
+Next:
+
+Step 5: Adding More Features
+
+Return to:
+
+Pack & Ship: Quick Start Overview
+

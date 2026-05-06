@@ -1,0 +1,40 @@
+Webinar: Understanding Raw X12 EDI Data
+
+Product
+
+: Transaction Manager, EDI
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14464704-webinar-understanding-raw-x12-edi-data
+
+About this Webinar
+
+This session explains how to understand and read
+
+raw X12 EDI data
+
+. It covers key EDI concepts, segments, elements, delimiters, envelopes, and transaction sets, and then demonstrates how these appear in real EDI messages. It walks users through how to access and view raw EDI within Foundry’s Transaction Manager and explains when to review inbound vs. outbound data.
+
+The webinar addresses questions about GS/ISA usage, reasons for viewing raw data, data correction, and reporting limitations. See Q&A handout below.
+
+Additional Content
+
+Handout: Understanding Raw X12 EDI Data Q&A
+
+Webinar: Reading Raw EDI Data, EDIFACT
+
+Webinar: Reading Raw EDI Data, XML
+
+Webinar: Common Issues Interpreting Raw EDI
+
+EDI Basics
+
+Transaction Manager User Guide > Viewing Transaction Details
+
+Session: Winter 2023
+
+rev: 4/06/26
+

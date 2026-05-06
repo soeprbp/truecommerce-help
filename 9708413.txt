@@ -1,0 +1,60 @@
+Mirakl: Mirakl Connector
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/9708413-mirakl-mirakl-connector
+
+CONGRATULATIONS
+
+on the purchase of your Mirakl integration with TrueCommerce! We can get you up and running with the following steps:
+
+First
+
+Set up your store.
+
+Before TrueCommerce can begin testing, ensure that products are set up correctly in your Mirakl account. We will need a test order to be placed in the account in order to bring it through once the connection to the Mirakl store has been created.
+
+Provide your implementation resource with the test order number once it has been created.
+
+To read about best practices for
+
+Stock Keeping Unit
+
+(
+
+SKU
+
+)
+
+Management
+
+in TrueCommerce Foundry, click
+
+here
+
+.
+
+Second
+
+Submit your questionnaire.
+
+Click the blue button, immediately below, to download the Mirakl Details Questionnaire. Make the applicable configuration task selection(s), indicate the status of orders to be pulled, and provide the appropriate credentials to establish your integration connection, then submit the completed form back to your TrueCommerce representative.
+
+Questionnaire
+
+Third
+
+Test!
+
+Work with your TrueCommerce representative to complete the testing phase of your Mirakl integration.
+
+Last
+
+Launch!
+
+Coordinate with your TrueCommerce representative and go live with your Mirakl integration!
+
+rev. 8/8/2024
+

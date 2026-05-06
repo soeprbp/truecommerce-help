@@ -1,0 +1,42 @@
+Webinar: Mapping Manager Part 1
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14433245-webinar-mapping-manager-part-1
+
+About this Webinar
+
+This session introduces customers to the TrueCommerce
+
+Mapping Manager
+
+application by demonstrating how to configure, modify, and deploy mappings for EDI documents within Foundry. It explains how this add-on tool connects Transaction Manager with your ERP system and shows users how to modify partner maps, map inbound and outbound fields, apply formulas and lookup tables, and manage versioning through deployment and rollback. The webinar covers topics such as filtering partner maps, applying tokens by drag‑and‑drop functionality, hard‑coding field values, and using the Foundry Spaces menu to switch between open transactions and their maps.
+
+Trading partner setup, rollback options, flat‑file compatibility, permissions, and other configuration scenarios are also discussed. See Q&A handout below.
+
+Additional Content
+
+Handout: Mapping Manager Part 1 Q&A
+
+Webinar: Mapping Manager Part 2
+
+Webinar Mapping Manager Part 3
+
+Webinar: Mapping Manager Basics
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide
+
+Session: Fall 2022
+
+rev: 4/14/26
+
+​
+

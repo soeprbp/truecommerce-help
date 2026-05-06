@@ -1,0 +1,106 @@
+TrueCommerce Webinar Series: Winter 2023
+
+Product
+
+(
+
+s
+
+): Transaction Manager, Mapping Manager, and more
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/6873264-truecommerce-webinar-series-winter-2023
+
+The TrueCommerce Winter Webinar Series offers insights into Mapping Manager features, Transaction Manager Scheduler, How-tos, and other product updates. Links  to the recordings of each webinar are available along with associated self-service resources. Click the links provided, below, to register to watch the corresponding sessions.
+
+Episode and Date
+
+Title
+
+Links
+
+Additional Content
+
+Episode 1
+
+January 12, 2023
+
+Transaction Manager: Scheduler Overview & How Tos
+
+NOTE
+
+:
+
+The comprehensive Transaction Manager Guide is located under Downloads in the Account Management portal (Foundry navigation menu).
+
+Additionally, it is available as online help under the question mark icon in the top-right of the Foundry screen.
+
+Webinar Recording
+
+Two Integration Services Guides are available under Downloads in the Account Management portal (Foundry navigation menu)
+
+Episode 1: Scheduler Overview and How Tos Q&A
+
+Episode 2
+
+January 26, 2023
+
+Transaction Manager: Raw EDI/data review & location in Transactions
+
+Webinar Recording
+
+Episode 2: Raw EDI Data X12 Q&A
+
+Episode 3
+
+February 9, 2023
+
+Transaction Manager: Advanced Ship Notices/ASNs, Part 1 – Definitions/ Types & Purpose (how they work)
+
+Webinar Recording
+
+Episode 3: ASNs, Part 1 - Q&A
+
+Episode 4
+
+February 23, 2023
+
+Transaction Manager: ASNs, Part 2 – Manual ASN Creation (including on Turn-Arounds) & the Trading Partner on ASNs
+
+Webinar Recording
+
+Episode 4: ASNs, Part 2 - Q&A
+
+Episode 5
+
+March 9, 2023
+
+Transaction Manager: The Trading Partner List, Item Catalog, Address List, Templating & more
+
+Webinar Recording
+
+Episode 5: Q&A
+
+Foundry icons and meanings
+
+Episode 6
+
+March 23, 2023
+
+Mapping Manager, Part 3: The Tools tab, Line Item Conversion Rules & Mysteries of Unprocessed Transactions related to Mapping…solved!
+
+Webinar Recording
+
+Episode 6: Mapping Manager, Part 3 - Q&A
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev: 1/25/26
+

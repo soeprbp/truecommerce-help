@@ -1,0 +1,76 @@
+Transaction Manager: Changing Your Company Name
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/9729623-transaction-manager-changing-your-company-name
+
+Your
+
+Company Name
+
+can be reflected within
+
+Transaction Manager
+
+either to help reflect your brand or to help organize your
+
+EDI Transactions
+
+in the event you are utilizing a
+
+Multi-Company
+
+instance of Transaction Manager
+
+Company Name
+
+Your
+
+Company Name
+
+within
+
+Transaction Manager
+
+is used to distinguish between multiple Companies (which will have their own settings, Business System Plugin, and Partners associated with it).
+
+You will see this name when being asked to select your Company during Import, changing Partner level settings, global settings, or in your EDI Inbox/Outbox (if enabled)
+
+The Company Name is used purely for organizational purposes within Transaction Manager, and will not be seen by your Trading Partners nor reflect within your Business System.
+
+Changing your Company Name
+
+You can modify your
+
+Company Name
+
+within the
+
+Business System Settings
+
+within Transaction Manager.
+
+Navigate:
+
+Business System
+
+Select:
+
+Your Business System Plugin (directly above your current company name)
+
+Adjust:
+
+Company Name from the right hand settings
+
+Save
+
+Additional Resources
+
+Displaying Company Name on Transactions
+
+rev 8/12/2024
+

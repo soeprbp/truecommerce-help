@@ -1,0 +1,20 @@
+WooCommerce Integration Testing
+
+We’ve established your connection, now let’s talk about what happens during the testing phase.
+
+Request a batch of orders be sent from WooCommerce to Transaction Manager.
+
+Work with your assigned Implementation Specialist to verify order data in Transaction Manager and prepare for export to the ERP.
+
+Verify order data is in the ERP following export.
+
+Communicate a go live date for production order flow.
+
+There is no shipment logic native to WooCommerce.  WooCommerce does offer several third-party extensions to meet different fulfillment use cases.  Right now, TrueCommerce fully supports the After Ship extension.
+
+For more information about After Ship, click
+
+here
+
+.
+

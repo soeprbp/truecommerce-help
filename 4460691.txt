@@ -1,0 +1,18 @@
+Channel Advisor Integration: Provide an Export of Your Products
+
+1. Navigate to your product catalog.
+
+2. Click the export button to expand the dropdown and select current columns.
+
+3. You will be redirected to the Imports/Exports screen.
+
+4. Click the Product Export.
+
+5. The export will be downloaded to a zip.
+
+6. Send the file to your TrueCommerce consultant.
+
+Return to
+
+Channel Advisor Integration Quick Start
+

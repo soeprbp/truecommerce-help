@@ -1,0 +1,60 @@
+Nexternal: Implement Google Adwords Conversion Code
+
+Platform:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4439562-nexternal-implement-google-adwords-conversion-code
+
+Conversion tracking code should be inserted into the Order Management System (OMS) in Settings / Edit Policies, Addenda, and Disclaimers / Order/Affiliate Addendum. We recommend using the dynamic version of the code which can take advantage of the ORDER_NET replacement keyword. Your code might look something like this:
+
+<!-- Google Code for Cart Purchases Conversion Page -->
+
+<script type="text/javascript">
+
+/* <![CDATA[ */
+
+var google_conversion_id = YOURGOOGLEADWORDSACCOUNTIDHERE;
+
+var google_conversion_language = "en";
+
+var google_conversion_format = "3";
+
+var google_conversion_color = "ffffff";
+
+var google_conversion_label = "dUskCP70sAQQisKM4AM";
+
+var google_conversion_value = ORDER_NET;
+
+/* ]]> */
+
+</script>
+
+<script type="text/javascript" src="//
+
+www.googleadservices.com/pagead/conversion.js
+
+">
+
+</script>
+
+<noscript>
+
+<div style="display:inline;">
+
+<img height="1" width="1" style="border-style:none;" alt="" src="//
+
+www.googleadservices.com/pagead/conversion/YOURGOOGLEADWORDSACCOUNTIDHERE/value=ORDER_NET&amp;label=dUskCP70sAQQisKM4AM&amp;guid=ON&amp;script=0
+
+"/>
+
+</noscript>
+
+​
+
+Where YOURGOOGLEADWORDSACCOUNTIDHERE is your unique Google AdWords ID.
+
+rev. 10/8/20
+

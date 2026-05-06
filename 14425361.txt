@@ -1,0 +1,36 @@
+Webinar: Navigating Transaction Manager Transactions
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14425361-webinar-navigating-transaction-manager-transactions
+
+About this Webinar
+
+This session walks users through the Transaction Manager
+
+Transactions
+
+workspace, focusing on how to navigate folders, organize transactions, use the turn‑around feature to create outbound documents, customize views, and search/filter transactions efficiently.
+
+Best practices, folder management, required fields, errors, and partner‑specific processes are also discussed.
+
+Additional Content
+
+Webinar: Transaction Manager, Full Transaction Cycle
+
+Webinar: All About the Transactions Page, and More
+
+Creating and Managing Transactions
+
+Transaction Manager User Guide > Working with Transactions
+
+Session: Summer 2022
+
+rev: 4/01/26
+

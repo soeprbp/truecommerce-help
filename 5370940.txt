@@ -1,0 +1,16 @@
+Nexternal: Find all Orders that Applied a Specific Coupon Code
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5370940-nexternal-find-all-orders-that-applied-a-specific-coupon-code
+
+To search in your Order Management System (OMS) for all orders which used a specific coupon code, go to Orders / Advanced Search. Enter your order criteria if any, and enter the code in the ‘Coupon Code’ field. Click Search.
+
+You can also determine coupon uses by navigating to the Coupons section of your OMS, then finding the coupon in question and clicking on the underlined hyperlink for the coupon code. You will see Coupon Uses at the bottom of the screen.
+
+​
+
+rev. 6/29/21
+

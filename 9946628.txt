@@ -1,0 +1,40 @@
+Starter Customer | Implementation Process for Non - Integrated Customers
+
+Product:
+
+Foundry platform, Transaction Manager.
+
+Article link:
+
+https://help.truecommerce.com/en/articles/9946628-starter-customer-implementation-process-for-non-integrated-customers
+
+This video is created especially for
+
+non-integrated
+
+customers.
+
+In this video, you will discover:
+
+The
+
+4 main phases
+
+of the Implementation Process: Initiate, Build, Test, Go - live.
+
+Key milestones
+
+for each phase.
+
+What actions to take
+
+if you have any questions post-hypercare.
+
+Definitions of
+
+scope changes
+
+and elements affected.
+
+Make sure to watch it closely to understand the full process and to be fully prepared for each phase.
+

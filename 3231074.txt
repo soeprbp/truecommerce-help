@@ -1,0 +1,48 @@
+Transaction Manager: Can I get a breakdown of the kilo-character usage on my bill?
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/3231074-transaction-manager-can-i-get-a-breakdown-of-the-kilo-character-usage-on-my-bill
+
+Account Management
+
+Contact Billing
+
+Account Management
+
+To access Account Management, click the
+
+Navigation Menu
+
+icon in the upper left hand corner of Foundry. Under
+
+Menu
+
+, select
+
+Account Management
+
+. Click
+
+Transactions
+
+, and select either
+
+Search or Usage
+
+, depending on what you need to find.
+
+Other Billing Questions?
+
+Contact our
+
+Billing Team directly
+
+.
+
+rev: 5/31/22
+

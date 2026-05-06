@@ -1,0 +1,126 @@
+TrueCommerce Webinar Series: 2025
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager, Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/10492913-truecommerce-webinar-series-winter-2025
+
+This TrueCommerce Winter Webinar Series offers insights into Basic EDI Document flow and functions, Advanced Mapping Manager functionality, and Transaction Manager Spaces, Customization, Icons, and more! Links are provided to the recordings of each webinar, along with associated self-service resources. To register for any of these recorded sessions, click the corresponding registration links in the table, below.
+
+IMPORTANT
+
+:
+
+If you register to watch the
+
+Mapping Manager: Advanced Functionality
+
+webinar, TrueCommerce strongly recommends that you first review the
+
+Mapping Manager: Basics
+
+webinar recording available here!
+
+Episode and Date
+
+Title
+
+Links
+
+Additional Content
+
+Feb. 6, 2025 @ 1 PM EST
+
+EDI
+
+:
+
+From Start to
+
+Finish
+
+-
+
+Basic EDI Documents Flow and Functions
+
+Webinar Recording
+
+Webinar Slide Deck
+
+Basic EDI Document Definitions
+
+Basic EDI Docs Flow and Functions webinar Q&A
+
+Feb. 27, 2025 @ 1 PM EST
+
+Mapping Manager
+
+:
+
+Advanced Functionality
+
+Webinar Recording
+
+Mapping Manager: Basics
+
+(webinar recording)
+
+March 27, 2025 @ 1 PM EST
+
+Transaction Manager
+
+:
+
+Spaces
+
+,
+
+Customization
+
+,
+
+Icons
+
+,
+
+and more
+
+Webinar Recording
+
+Transaction Manager Overview
+
+June 5, 2025 @ 1 PM EST
+
+Add
+
+-
+
+On Functionality
+
+:
+
+The Trading Partner Portal
+
+Webinar Recording
+
+Add-On: The Trading Partner Portal
+
+(slide deck)
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev. 3/26/26
+

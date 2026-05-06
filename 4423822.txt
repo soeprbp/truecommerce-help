@@ -1,0 +1,40 @@
+Pack & Ship: Add or Modify a Printer
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4423822-pack-ship-add-or-modify-a-printer
+
+1. Menu > Pack & Ship > Configuration > My Preferences
+
+Navigate to the User Preferences screen.
+
+2. After
+
+configuring printers
+
+, you may declare your user's default Print Station, Label Printer, Report Printer, and Label Orientation here at any time:
+
+3. You may download the print station service to any new print station by clicking the download link here:
+
+4. Printers may be registered to the print station service at any time by navigating to the .exe and opening the wizard. The default path for the registration form is ‘
+
+C:\Program Files (x86)\HighJump\Foundry Platform Print Station\Management\Accellos.Printing.PrintStationAdmin.exe
+
+’
+
+5. Only admins may register new printers. Make sure to navigate back to the user preferences screen to declare your new printer as default.
+
+See Also
+
+http://help.truecommerce.com/en/articles/3955222-pack-ship-configure-a-print-station
+
+http://help.truecommerce.com/en/articles/4248571-pack-ship-restart-print-station-service
+
+http://help.truecommerce.com/en/articles/4333091-pack-ship-how-to-configure-a-label-printer-for-correct-paper-size
+
+http://help.truecommerce.com/en/articles/4332995-pack-ship-label-printer-recommendations
+

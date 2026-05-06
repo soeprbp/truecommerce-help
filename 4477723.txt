@@ -1,0 +1,16 @@
+Nexternal: Create a Facebook Application ID
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4477723-nexternal-create-a-facebook-application-id
+
+Please watch this 3-minute video to learn why and how to create a Facebook Application ID and where to place it in your Nexternal Order Management System (OMS):
+
+In addition to allowing you to subscribe to a share event (which precludes shoppers in a Nexternal store utilizing a domain alias, from getting share discounts (if activated) unless they actually post the product on Facebook, creating and incorporating an Application ID into your OMS is often required to ensure that the correct product image shows up in Facebook when a shopper shares the product to Facebook.
+
+rev: 1/4/21
+

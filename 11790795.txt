@@ -1,0 +1,76 @@
+TrueCommerce Accounts Receivable: Requesting a Bank Letter for your TrueCommerce Account
+
+Product
+
+(
+
+s
+
+): All (Foundry platform, Transaction Manager, Mapping Manager, Pulse, Account Management)
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/11790795-requesting-a-bank-letter-for-truecommerce-account
+
+This article will answer questions you might have about what a Bank Letter is, why you would want to request it, and how it can be requested for your TrueCommerce Account.
+
+What is a Bank Letter?
+
+A Bank Letter, also referred to as bank verification letter, is an official document issued by a banking institution to confirm the legitimacy of a bank account.
+
+This letter serves as verification, detailing the following banking information:
+
+Bank’s official logo
+
+: The visual symbol that represents the bank's brand identity
+
+Account Number
+
+: The unique identifier for the bank account
+
+Account Title
+
+: The name of the individual/entity that holds the account
+
+Bank Name
+
+: The official name of the banking institution
+
+Bank Headquarters Address
+
+: The physical address of the bank's main office
+
+ABA Routing Number ACH/EFT
+
+: The 9-digit American Bankers Association (ABA) routing number used for Automated Clearing House (ACH) or Electronic Funds Transfer (EFT)
+
+ABA Routing Number Domestic Wire
+
+: The 9-digit ABA routing number applicable to domestic wire transfers
+
+International Wire SWIFT Code
+
+: The code used for international wire transfers through the SWIFT network
+
+Why Request a TrueCommerce Bank Letter?
+
+Customers are requesting an official Bank Letter that includes TrueCommerce banking details to facilitate their payments to us. This official document guarantees that funds are accurately transferred to the correct TrueCommerce account.
+
+How to Request a TrueCommerce Bank Letter
+
+To obtain the Bank Letter for the TrueCommerce account at Wells Fargo Bank, follow these steps:
+
+Compose your email request, starting with a good Subject line that says, “Remit Request”. In the body of the message, be sure to include your Customer Account name (and Subsidiary) to help expedite the processing of your request.
+
+Submit your request to
+
+[email protected]
+
+.
+
+By following the steps outlined above, you can ensure that your request is clear and effectively communicated, facilitating timely receipt of the required documentation.
+
+rev. 7/17/2025
+

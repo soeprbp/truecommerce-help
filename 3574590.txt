@@ -1,0 +1,26 @@
+Foundry: Clearing Browser Cache
+
+​
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/3574590-clearing-browser-cache
+
+Clearing your browser cache is a way to forcefully reset what the browser knows about the website you're visiting.
+
+This can occasionally be necessary when a browser is not acting properly or pages aren't loading right.
+
+It’s not an ideal answer as it requires clearing out the cache for other websites. Most will just reload the next time you visit, but some may ask you for your credentials or preferences again.
+
+Clearing cache is not a TrueCommerce function
+
+, but something your browser natively offers. Our recommendation is to follow the steps provided by the specific browsers. We listed some of the most common below. If your browser isn’t listed, just do a quick Google search on how to clear your cache.
+
+Clearing in Chrome
+
+Clearing in Edge
+
+Clearing in IE
+
+Clearing in Firefox
+

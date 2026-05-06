@@ -1,0 +1,14 @@
+Nexternal: Bing Universal Event Tracking (UET) Tag
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5243382-nexternal-bing-universal-event-tracking-uet-tag
+
+From Microsoft: "Track what your customers are doing after they click on your ad. Universal Event Tracking (UET) is a powerful tool that records what customers do on your website. By creating one UET tag and placing it across your website, Microsoft Advertising will collect data that allows you to track conversion goals and target audiences with remarketing lists."
+
+If you wish to install a Bing Universal Event Tracking (UET) Tag in your Nexternal store, place the code in Settings / Edit Policies Addenda and Disclaimers / Order/Affiliate Addendum.
+
+rev: 5/17/21
+

@@ -1,0 +1,16 @@
+Nexternal: Thermal Printers for Multiple Users or Multiple Locations
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5208911-nexternal-thermal-printers-for-multiple-users-or-multiple-locations
+
+If you need to print shipping labels in two different locations, you may define printer paths by user.
+
+If you are using a thermal printer, the main path you defined in the Settings section in your Order Management Sysytem (OMS) can be overridden on a user's account. To do so, edit the user account (Users Section), and define the new path in the Thermal Printer Port field. Use the question mark for exact syntax guidance.
+
+rev: 5/14/21
+

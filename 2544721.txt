@@ -1,0 +1,28 @@
+Foundry: The Logout Button
+
+Product:
+
+All
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/2544721-foundry-logging-out
+
+As simple as it may seem, it's important to know how to properly log out of Foundry. Clicking the X in the upper right hand corner of your browser doesn't ensure that you're properly logged out, and can potentially prevent others from being able to log in.
+
+To logout of any application within the
+
+Foundry Platform
+
+, click the user icon in the upper right hand corner and choose Logout at the bottom of the screen (
+
+lower right corner
+
+).
+
+Note:
+
+The Logout option will remain on the screen no matter which section of Settings you're in.
+
+rev: 4/25/22
+

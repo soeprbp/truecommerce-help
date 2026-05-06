@@ -1,0 +1,20 @@
+Avalanche Evererest - Installing SDK
+
+Product:
+
+Avalanche Everest
+
+Article Link:
+
+In order to connect with TrueCommerce every
+
+client
+
+must have the Everest Advanced SDK installed
+
+Note:
+
+Please contact your IT department to assist in installing the SDK - as TrueCommerce does not maintain your environment
+
+rev 9/26/22
+

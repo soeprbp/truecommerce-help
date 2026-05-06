@@ -1,0 +1,46 @@
+AMP: Client Manager
+
+Product:
+
+Account Management Portal/Foundry
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5269807-amp-account-manager
+
+Have a question regarding your account? Want to add a TrueCommerce product to your account? Have some general questions, and want to talk to your Client Manager? We get it! Sometime it's hard to remember who your Client Manager is. With the Account Management Portal, you're able to check who your Client Manager is right within Foundry.
+
+Click the
+
+Navigation Menu
+
+icon in the upper left hand corner.
+
+If you're in another application, click
+
+Menu
+
+in the flyout window.
+
+Click
+
+Account Management
+
+.
+
+Click
+
+Account Overview
+
+.
+
+Your Client Manager and their contact information will be listed in the main window to the right.
+
+Don't see Account Management?
+
+Check out this article
+
+for help.
+
+rev: 4/30/25
+

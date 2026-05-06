@@ -1,0 +1,176 @@
+Integration Service: Certificate Update
+
+Product
+
+(
+
+s
+
+):
+
+Transaction Manager, Integration Service
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/8307691-transaction-manager-update-the-integration-service-certificate-update
+
+The
+
+Legacy Integration Service (V1)
+
+requires a
+
+Certificate
+
+that expires
+
+yearly
+
+and must be updated in order to continue utilizing the
+
+Integration Service
+
+in order to pass data between
+
+Transaction Manager
+
+and your
+
+Enterprise Resource Planning (ERP)
+
+software.
+
+Your Integration Service Certificate HAS EXPIRED as of August 5, 2025.
+
+If you are experiencing interruptions in your Import
+
+/
+
+Export Operations
+
+,
+
+update your Certificate
+
+.
+
+How To Update
+
+Advance Integration Services Users (V2)
+
+If you are utilizing the
+
+Advance
+
+version of the
+
+Integration Service
+
+via the
+
+Option 2
+
+selection within your
+
+Integration Settings,
+
+no action is required as this version does not utilize the certificate.
+
+If you are utilizing Option 2
+
+,
+
+no action is required
+
+.
+
+Determining Which Integration Service is being Used
+
+Upgrade Options
+
+While you can continue utilizing the
+
+Legacy Integration Service (V1),
+
+it is highly recommended that you upgrade to the
+
+Advance Integration Service (V2)
+
+which no longer requires a
+
+Certificate
+
+to operate, has a significant number of performance enhancements, and can be utilized across multiple machines with only a single installation setup.
+
+If you are unable to utilize the newer Advance Integration Service (V2), you can continue to use the Legacy Integration Service (V1) for the time being; however, you will need to continue to update your Certificate each year.
+
+IMPORTANT:
+
+The Legacy Integration Service will begin phasing out of support and will no longer be receiving updates in the near future
+
+.
+
+Option 1 - Upgrade to the Advance Integration Service (V2)
+
+Recommended
+
+It is recommended that all users look into upgrading to the
+
+Advance Integration Service (V2)
+
+which will no longer require a yearly certificate upgrade.
+
+No Yearly Certificate Updates
+
+Single Install, Multi-Machine Usage
+
+Go-Forward Support
+
+Improved Performance
+
+Upgrading/Installing the Integration Service (V2)
+
+Option 2 - Update the Legacy Integration Service
+
+If you wish to continue utilizing the
+
+Legacy Integration Service (V1)
+
+you can perform an upgrade to the service by downloading the latest version, which will include the updated certificate along with improvements.
+
+Improvements by upgrading to latest version
+
+Certificate Will Update with Upgrade
+
+Certificate Will Expire August 5, 2025
+
+Upgrading the Legacy Integration Service (V1)
+
+Option 3 - Update Certificate with Certificate Tool
+
+If you wish to continue to utilize the
+
+Legacy Integration Service
+
+but
+
+do not
+
+wish to upgrade the Integration Service, you can utilize the
+
+Certificate Auto-Update Tool
+
+.
+
+NOTE:
+
+Depending on how old your Integration Service version is, you may be required to download the latest update
+
+.
+
+Upgrading the Certificate
+
+rev. 08/04/2025
+

@@ -1,0 +1,32 @@
+Webinar: Reporting in Transaction Manager
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14424357-webinar-reporting-in-transaction-manager
+
+About this Webinar
+
+This session covers the
+
+Reports
+
+feature Transaction Manager. It demonstrates how users can generate customizable reports by trading partner that will help track inbound and outbound EDI activity including purchase orders (850/875), invoices (810), and advance ship notices (856).
+
+The webinar also explains how generated reports can be filtered by date, integrated with Scheduler, exported to Excel or PDF, and used to identify duplicate transactions or unacknowledged documents.
+
+Additional Content
+
+Accessing reports
+
+Transaction Manager User Guide > Reports
+
+Session: Summer 2022
+
+rev: 4/01/26
+

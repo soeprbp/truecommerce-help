@@ -1,0 +1,32 @@
+Webinar: Scheduler How-Tos
+
+Product
+
+: Transaction Manager, Scheduler
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14464495-webinar-scheduler-how-tos
+
+About this Webinar
+
+The second session on Scheduler provides a more detailed walkthrough of how to set up events for importing, exporting, and sending transactions. It demonstrates best practices, configuration steps, common pitfalls, and differences between local and cloud Scheduler.
+
+Trading‑partner setup, scheduling strategies, integration service versions, reporting, and troubleshooting are also addressed in this session. See Q&A handout below.
+
+Additional Content
+
+Handout: Scheduler How-Tos Q&A
+
+Webinar: Using Scheduler
+
+Scheduler
+
+Transaction Manager User Guide > Scheduler
+
+Session: Winter 2023
+
+rev: 4/06/26
+

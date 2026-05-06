@@ -1,0 +1,24 @@
+Mapping Manager - @LOWER_CASE
+
+Product:
+
+Mapping Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6675807-mapping-manager-lower_case
+
+You can use the @LOWER_CASE function to convert any upper-cased characters to lower. If you need to do the opposite you can use the @UPPER_CASE function instead.
+
+@LOWER_CASE
+
+@LOWER_CASE(TOKEN)
+
+Examples
+
+@LOWER_CASE([T:Misc.Market Area])
+
+Original Data
+
+Result
+

@@ -1,0 +1,20 @@
+Nexternal: Pull Nexternal Product Info into Your WordPress Pages
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4740468-nexternal-pull-nexternal-product-info-into-your-wordpress-pages
+
+This plug-in allows you to easily publish products from your Nexternal store to your WordPress website. The plugin uses Nexternal's API to query for the latest product information including price, images and more.
+
+​
+
+The plug-in can display a single product, a custom-sized product grid, or a scrolling (horizontal or vertical) carousel of products.
+
+This plug-in was created by a third-party developer.  Although the notice on the WordPress plugins page says it has not been tested on the last few WordPress releases, it is used by several Nexternal clients and as far as we know it still works. If you have any questions or functionality issues, please contact the third-party developer directly.
+
+Learn more and download the plugin here.
+
+rev: 12/22/20
+

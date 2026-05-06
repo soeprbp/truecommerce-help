@@ -1,0 +1,172 @@
+TrueCommerce Accounts Receivable: Understanding the Statement Request
+
+Product
+
+(
+
+s
+
+): Foundry platform, Accounts Management, DiCentral
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/11872598-understanding-statement-request-in-truecommerce
+
+When TrueCommerce customers want to obtain a summary of their billing and payment activity with a company, they can request a Statement. Statements are especially useful for those customers that are
+
+not enrolled in autopay
+
+, as they rely on these documents to stay informed about payment history and outstanding balances.
+
+What Is a Statement?
+
+A statement is a snapshot of your accounts (as a TrueCommerce customer), showing all open invoices in a list. If you are requesting a detailed statement, it could show payments, credits, and invoices already paid for the requested period of time.  It helps you to track your financial activities, verify transactions, and identify any errors or unauthorized activities.
+
+A Statement Request involves asking for a statement of account, which provides a detailed list of all financial transactions between TrueCommerce and you over a specific period.
+
+A Statement often includes:
+
+Your
+
+Account information
+
+A
+
+record of payments
+
+already applied to your account
+
+Any
+
+Credit Memos
+
+issued (e.g., for returns or billing corrections)
+
+A list of
+
+unpaid bills/invoices
+
+that are still outstanding
+
+Statements serve as an important reference point for those who want to get a detailed picture of their account status, especially if they are managing payments manually rather than through automatic billing systems.
+
+Why Would You Request a Statement?
+
+At times, you may request a Statement for multiple reasons, such as:
+
+To
+
+review your current account balance
+
+and track pending or missed payments
+
+To
+
+verify the application of payments or credit memos
+
+For
+
+auditing
+
+,
+
+accounting
+
+,
+
+or tax preparation
+
+purposes
+
+As a
+
+reminder
+
+of outstanding balances before making a payment
+
+Where Can You View or Print a Statement?
+
+Foundry
+
+To view a detailed statement within the TrueCommerce Foundry platform, perform the steps explained, below.
+
+View Invoices
+
+Navigate to the Foundry
+
+Menu
+
+in the far-left panel.
+
+Select
+
+Account Management > Billing > Invoices
+
+.
+
+On the My Invoices page, set your criteria in the
+
+Search
+
+panel, then click the
+
+Search
+
+button to get the results.
+
+You can review and download your Invoices here.
+
+View Payment Information
+
+Navigate to the Foundry
+
+Menu
+
+in the far-left panel.
+
+Select
+
+Account Management > Billing > Payment Information
+
+.
+
+On the
+
+Payment Information
+
+screen, you can request to update your credit card information and ACH payment information.
+
+TIPS
+
+To learn more information about how to access and view an Invoice and Statement in Foundry, read this article:
+
+AMP: Accessing TrueCommerce Invoices and Statements
+
+.
+
+To request a copy of your TrueCommerce Statements, send an email to
+
+to
+
+TrueCommerce  Accounts Receivable
+
+.
+
+DiC Client Manager
+
+To request a copy of your DiCentral Statements, send an email to
+
+to
+
+TrueCommerce  Accounts Receivable
+
+.
+
+Summary
+
+Requesting a statement is a simple yet powerful way for customers to stay informed, organized, and in control of their payment activities. Whether it is for preparing a payment or reviewing account information, having a clear view of transaction history promotes transparency and trust between businesses and their clients.
+
+rev. 7/16/2025
+

@@ -1,0 +1,132 @@
+Webinar Series Overview
+
+About the Series
+
+The TrueCommerce webinar series was created in direct response to your queries about our products, services, and the solutions they provide. Topics range from introductory to advanced, focusing on specific functionality or challenges, to an assortment of tips, tricks, and time savers.
+
+Each one-hour episode is presented live by our subject matter experts, who will demonstrate products and services with examples and commentary. Participants are invited to ask lots of questions (in the meeting comments) and if they can't be answered during the presentation, Q & A follow up notes will be offered shortly after.
+
+Want to Sign Up?
+
+Live presentations are announced on a regular basis. Registered TC.net users will receive invitations by email with webinar topics and the dates they will be presented. You can sign up directly using the link provided. Upcoming webinars are also advertised in TrueCommerce University where you can check out the most recent titles and registration details.
+
+Webinar Recordings
+
+Links to webinar recordings are made available once the live sessions are completed.
+
+If you happened to miss a webinar you were interested in, simply look up the title in
+
+help.truecommerce.com
+
+to find the associated recording details. There are many recorded webinars to choose from—browse the complete list below:
+
+Reporting in Transaction Manager
+
+Partner Setup Table
+
+Item Setup Table
+
+Navigating Transaction Manager Transactions
+
+Using Scheduler
+
+Account Management Portal
+
+click to expand complete list
+
+Mapping Manager Part 1
+
+Troubleshooting Import/Export Errors
+
+Transaction Manager, Full Transaction Cycle
+
+Transaction Manager Labeling Utility
+
+Mapping Manager Part 2, Lookup Table Creation
+
+Transaction Manager Implementation Process
+
+Scheduler How-Tos
+
+Understanding Raw X12 EDI Data
+
+Advance Ship Notices Part 1
+
+Advance Ship Notices Part 2
+
+Mapping Manager Part 3
+
+Transaction Manager - Practical Overview
+
+POs & PO Acknowledgements (850s & 855s)
+
+Warehouse Shipping Orders & Warehouse Shipping Advice (940s & 945s) Part 1
+
+All About the Transactions Page, and More
+
+Reports Functionality & Inventory Report (846)
+
+Reading Raw EDI Data, EDIFACT
+
+Warehouse Shipping Orders & Warehouse Shipping Advice (940s & 945s) Part 2
+
+Reading Raw EDI Data, XML
+
+Labeling - Creating UCC labels and more
+
+EDI-Supply Chain Management Overview
+
+Entering, Adding, Confirming, and Deleting Orders
+
+Common ASN Errors and How to Fix Them
+
+The New TCU (TrueCommerce University)
+
+Common Issues Interpreting Raw EDI
+
+Transaction Import/Export Process between Foundry and ERPs
+
+EDI Document Rejections Part 1
+
+Auto-Creating PO Acknowledgements from Incoming POs
+
+Importing Items for a Trading Partner
+
+Webinar: EDI Document Rejections Part 2
+
+Webinar: Hiding Business System Plug-Ins (BSPs), EDI IDs, and Electronic Partner Plug-Ins (EPPs)
+
+Using Smartsheet to Manage and Track Implementation Projects
+
+Configuring the Preset Importing Option for Trading Partners
+
+Users, Roles, & Permissions
+
+Navigating TrueCommerce Support
+
+Transaction Search and Management Overview
+
+ASN Structure & Usage
+
+Account Management Portal Revisited
+
+Mapping Manager Basics
+
+Labelling Utility Revisited
+
+EDI Documents and Flow
+
+Spaces, Customization, Icons, and More
+
+Mapping Manager Advanced Functionality
+
+The New Trading Partner Portal
+
+See Also
+
+Webinar Series Catalog
+
+eLearning Resources
+
+rev. 4/5/26
+

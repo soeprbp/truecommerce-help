@@ -1,0 +1,38 @@
+Pack & Ship: INDEX OF HELP TOPICS
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5206984-pack-ship-index-of-help-topics
+
+(For easy access to this directory, save this article link as a "
+
+Quick Link
+
+" in Foundry.)
+
+SEARCH BY TOPIC:
+
+P&S for Newbies
+
+Configuration and Setup
+
+Miscellaneous Topics
+
+Shipment History
+
+Printers
+
+P&S and Transaction Manager
+
+Peripherals (Scanners, Labels, Scales)
+
+Quick Start for New P&S Implementations
+
+Carrier Maintenance
+
+rev: 1/5/22
+

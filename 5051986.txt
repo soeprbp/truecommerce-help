@@ -1,0 +1,12 @@
+Magento Integration Testing
+
+We’ve established your connection, now let’s talk about what happens during the testing phase.
+
+Request a batch of orders be sent from Magento to Transaction Manager.
+
+Work with your assigned Implementation Specialist to verify order data in Transaction Manager and prepare for export to the ERP.
+
+Verify order data is in the ERP following export.
+
+Communicate a go live date for production order flow.
+

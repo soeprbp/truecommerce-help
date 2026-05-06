@@ -1,0 +1,82 @@
+Transaction Manager: INDEX OF HELP TOPICS
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5196009-transaction-manager-index-of-help-topics
+
+(For easy access to this directory, save this article link as a "
+
+Quick Link
+
+" in Foundry.)
+
+SEARCH BY TOPIC:
+
+Acknowledging, Rejecting or Canceling Transactions
+
+Address List
+
+Advance Shipment Notices and Labels
+
+Billing
+
+Common Export/Import Errors
+
+Creating and Managing Transactions
+
+General Business and Transaction Manager FAQs
+
+Integration Basics
+
+Integration Service
+
+Item Catalog
+
+Packing Lists
+
+Partner List
+
+Releases
+
+Reporting
+
+Scheduler
+
+Shipping Module
+
+Support
+
+Trading Partner Specifics
+
+Transaction Search Function and Archiving
+
+Transactions Section (Inbox, Received, Outbox, Sent)
+
+User Management
+
+Warehouses
+
+X12 EDI and Raw Data
+
+Additionally, you can find more information in the
+
+Transaction Manager User Guide
+
+. Select the
+
+?
+
+Help
+
+dropdown menu on the Foundry action bar and then click
+
+User Guides > TrueCommerce Transaction Manager
+
+.
+
+rev: 11/14/23
+

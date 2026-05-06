@@ -1,0 +1,38 @@
+Webinar: Labeling - Creating UCC labels and more
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14499298-webinar-labeling-creating-ucc-labels-and-more
+
+About this Webinar
+
+This session explains how
+
+UCC‑128
+
+shipping labels are created and managed using EDI 856 Advance Ship Notices (ASNs). It demonstrates manual and automated methods for generating UCC labels, configuring containers and pack levels, and understanding how label data is driven by trading partner setup rather than the ASN alone. Key topics include pure vs. mixed cartons, automatic packing using item catalog “max quantity,” ship‑from and ship‑to address configuration, and label types (standard vs. pick‑and‑pack).
+
+The webinar covers common troubleshooting scenarios, best practices, and trading partner requirements and addresses questions from attendees on pallet vs. carton labeling, ERP involvement, and automation limits.
+
+Additional Content
+
+Handout: Creating UCC Labels Q&A
+
+Webinar: Transaction Manager Labeling Utility
+
+Webinar: Labelling Utility Revisited
+
+TCU Course: Transaction Manager ASN Training: Generating the UCC-128#
+
+Transaction Manager User Guide > Generating UCC-128 Numbers for Labeling
+
+Session: Summer 2023
+
+rev: 4/09/26
+

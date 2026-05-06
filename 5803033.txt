@@ -1,0 +1,46 @@
+Mapping Manager: Accessing Mapping Manager
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/5803033-mapping-manager-understanding-the-mapping-manager-menu
+
+After login, the home page for TrueCommerce Foundry displays with its navigation bar at left. Click the navigation icon to open the menu and view Mapping Manager.
+
+Click
+
+Mapping Manager
+
+.
+
+The initial
+
+Mapping Manager
+
+dropdown menu provides a link to your
+
+Projects
+
+page.
+
+Click
+
+Projects
+
+to select a project for editing and access the maps associated with your project's trading partners.
+
+Each project represents a business system plug-in (BSP) in Transaction Manager/Foundry and contains all of your trading partner information. Typically, an organization has only one project.
+
+See Also
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide
+
+rev 2/20/2025
+

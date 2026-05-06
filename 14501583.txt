@@ -1,0 +1,32 @@
+Webinar: Common ASN Errors and How to Fix Them
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14501583-webinar-common-asn-errors-and-how-to-fix-them
+
+About this Webinar
+
+This webinar focuses on common
+
+Advance Ship Notice (ASN)
+
+errors in Transaction Manager. It reviews ASN structures (standard vs. pallet) and how trading partner requirements determine which structure to use. There are multiple ways to create and update ASNs, including transaction turnaround, ERP integration, warehouse integrations (940/945), shipping modules, and third‑party shipping systems, where integration is considered the most efficient approach. Key topics in this session include missing or incorrect shipping data, use of item catalog settings to reduce errors, label generation options, and practical ways to fix and prevent errors.
+
+The Q&A segment addresses real‑world concerns such as multiple ASN structures, pallet and carton labeling requirements, printing multiple labels per page, integration and mapping issues, and troubleshooting translation errors.
+
+Additional Content
+
+Advance Shipment Notices (ASNs)
+
+Transaction Manager User Guide > Advance Ship Notices
+
+Session: Summer 2023
+
+rev: 4/09/26
+

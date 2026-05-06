@@ -1,0 +1,36 @@
+Webinar: Transaction Manager - Practical Overview
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14471940-webinar-transaction-manager-practical-overview
+
+About this Webinar
+
+This session provides an end‑to‑end overview of
+
+Transaction Manager
+
+, demonstrating how to work with EDI trading partners and transactions from setup through daily operations. It explains how users can manage partner lists, item catalogs, and address lists and use folders for organizing transactions. It also highlights the use of templates and automation to save time and reduce manual work (e.g., PO → 855) as well as status indicators, errors, and raw EDI data for troubleshooting common issues.
+
+The webinar concludes with practical tips on accounting, shipping, and how EDI teams can use Transaction Manager to stay compliant and streamline their daily operations. See Q&A handout below.
+
+Additional Content
+
+Handout: Transaction Manager Practical Overview Q&A
+
+Transaction Manager User Guide > Overview
+
+Transaction Manager User Guide > Transaction Status Indicators
+
+Transaction Manager Topics
+
+Session: Winter 2023
+
+rev: 4/07/26
+

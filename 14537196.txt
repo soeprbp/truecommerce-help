@@ -1,0 +1,38 @@
+Webinar: Transaction Import/Export Process between Foundry and ERPs
+
+Product
+
+: Transaction Manager, Mapping Manager, Integrations
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14537196-webinar-transaction-import-export-process-between-foundry-and-erps
+
+About this Webinar
+
+This webinar provides a high‑level overview of
+
+ERP integrations
+
+with the Foundry platform, explaining how inbound and outbound transactions flow between trading partners, Transaction Manager, and ERP Systems. Four core integration types are outlined (Flat File, Cloud Flat File, Local Framework, and Cloud Framework) with examples of how the different ERPs (Sage, NetSuite, SAP, QuickBooks, Dynamics, JD Edwards) fit into each model. A live walkthrough of
+
+Mapping Manager
+
+demonstrates how data is mapped between Transaction Manager and ERPs, covering data translation and transformation, and common use cases such as item, address, and unit‑of‑measure conversions.
+
+The session concludes with practical Q&A on ERP‑specific behavior, data manipulation limits, and best practices for working with TrueCommerce support.
+
+Additional Content
+
+Integration Basics
+
+Transaction Manager User Guide > Business Systems
+
+Webinar: Mapping Manager Part 1
+
+Session: Winter 2024
+
+rev: 4/10/26
+

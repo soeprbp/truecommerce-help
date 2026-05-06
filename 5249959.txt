@@ -1,0 +1,46 @@
+Product Manager: INDEX OF HELP TOPICS
+
+Product:
+
+Product Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5249959-product-manager-index-of-help-topics
+
+(For easy access to this directory, save this article link as a "
+
+Quick Link
+
+" in Foundry.)
+
+SEARCH BY TOPIC:
+
+Attributes
+
+Categories
+
+Configuring Microsoft Translation Service
+
+Descriptions
+
+Catalogs
+
+Checklist for a Successful Install
+
+Digital Asset Export Criteria
+
+Languages
+
+New Implementation Quick Start
+
+Overview Video
+
+Searching Products by Attributes and Variants
+
+Terminology
+
+Validations & Product Readiness
+
+rev: 1/7/22
+

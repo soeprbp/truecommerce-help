@@ -1,0 +1,18 @@
+Nexternal: Add a Product to Multiple Categories
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4468337-nexternal-add-a-product-to-multiple-categories
+
+You can put a product into multiple categories by editing the product. Once you are in edit mode on a product, scroll down to the product options section, add the number of additional categories in the additional categories field, and click next. Toward the bottom of page two, you can define those categories using the pulldowns.
+
+​
+
+If you want to modify many products at once, you can also do this with spreadsheets by going to Products / Import / Product Category Import.
+
+rev: 1/4/21
+

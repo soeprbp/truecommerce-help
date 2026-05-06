@@ -1,0 +1,48 @@
+Webinar: ASN Structure & Usage
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14623840-webinar-asn-structure-usage
+
+About this Webinar
+
+This presentation examines the structure and use of
+
+Advanced Ship Notices
+
+in Transaction Manager, focusing on helping users identify the correct ASN type for their trading partners. It covers the purpose of an ASN, how ASNs are created (via turnaround or import), and key rules such as creating multiple ASNs from a single PO or consolidating multiple POs into one ASN. A live demonstration walks through the three main
+
+ASN types
+
+—Pallet (Tier‑based), Carton (Pack‑based), and No‑Pack ASNs—and shows how to identify each by reviewing the
+
+hierarchy (HL loops)
+
+on the Shipment Detail tab rather than relying on document names alone.
+
+Concluding with practical Q&A, the webinar reinforces best practices for activating ASN document types, previewing templates, aligning ASN structure with actual warehouse packing methods, and coordinating internally to ensure accurate data.
+
+Additional Content
+
+TCU Course: ASN Training, Types and Structures
+
+Webinar: Advance Ship Notices Part 1
+
+Webinar: Advance Ship Notices Part 2
+
+Webinar: Common ASN Errors and How to Fix Them
+
+ASN Articles
+
+Transaction Manager User Guide > Creating an Advance Ship Notice
+
+Session: Summer 2024
+
+rev: 4/14/26
+

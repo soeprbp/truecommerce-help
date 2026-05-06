@@ -1,0 +1,46 @@
+Product Manager: eBay Listings Guide
+
+Product
+
+: Product Manager, eBay Listings
+
+Article link:
+
+http://help.truecommerce.com/en/articles/5812023-product-manager-ebay-listings-guide
+
+The following steps are required for listing products with eBay.
+
+Establish your store on eBay. Notify your TrueCommerce representative if you need any assistance.
+
+Establish Your eBay Store
+
+Ensure all of your products are properly loaded into Product Manager (PIM) in preparation for integration and channel setup.
+
+About Managing Your Products
+
+TrueCommerce creates the integration to populate your eBay store information and advises you when it is accomplished.
+
+Set up your eBay channel along with your validations and catalogs.
+
+eBay Channel Configuration
+
+TrueCommerce activates the integration, pulling down category, taxonomy, and item-specific required attribute information based on eBay categories.
+
+Upon successful integration, complete the data fields required for listing your products.
+
+eBay Data Fields
+
+Determine each product's
+
+readiness
+
+for publishing based on the eBay validation rules, data fields, and attributes you established earlier.
+
+About Validations and Product Readiness
+
+Manage listings once they are published to your eBay store.
+
+Publishing to eBay
+
+rev: 1/10/22
+

@@ -1,0 +1,32 @@
+Does TrueCommerce have a recommended browser?
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/2114634-does-truecommerce-have-a-recommended-browser
+
+Often times we receive some weird bugs and experiences within the TrueCommerce Foundry suite that is completely associated to the browser.
+
+To help improve the experience in our platform, we recommend that our users make use of the latest browsers available. The browsers we recommend are listed below.
+
+Google Chrome
+
+Microsoft Edge
+
+Mozilla Firefox
+
+Important Notes Regarding Internet Explorer
+
+On January 12th, 2016,
+
+Microsoft discontinued support of all Internet Explorer versions outside of Internet Explorer 11
+
+. Microsoft intends to discontinue Internet Explorer 11 in the near future, as well. Therefore, we highly recommend all of our users discontinue the use of Internet Explorer
+
+Upgrading to a modern browser will improve the performance and functionality of Transaction Manager and ensure compatibility with new functionality as it is released.
+
+​
+
+You may continue to use Internet Explorer 11. However, you may experience a performance decrease in Transaction Manager, such as slow loading pages and limited display of records.
+
+rev: 4/25/22
+

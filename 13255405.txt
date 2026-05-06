@@ -1,0 +1,120 @@
+TrueCommerce Billing: How Do I Update My Credit Card?
+
+Product
+
+: Foundry platform
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/13255405-truecommerce-billing-how-do-i-update-my-credit-card
+
+At times, it may be necessary to update your credit card information to ensure uninterrupted access to your services within the TrueCommerce Foundry platform. Whether your card has expired or been replaced, or if you simply want to switch to a different payment method, there is always a secure and straightforward way to submit updates.
+
+How to Update Your Credit Card Information
+
+Credit card information generated within the TrueCommerce Foundry platform can be easily updated with following simple steps.
+
+1. From the Foundry platform
+
+Menu
+
+, select
+
+Account Management
+
+>
+
+Billing
+
+>
+
+Payment Information
+
+. This will launch the workspace where you can update your credit card information.
+
+NOTE
+
+:
+
+Not seeing the
+
+Billing
+
+menu option? Chances are you just need your permissions adjusted. Your administrator will need to add the
+
+Billing
+
+permission to your account.
+
+2. Under the
+
+Credit Card
+
+section, click the
+
+Request Secure Form
+
+button.
+
+This will prompt an automated email to be sent to the email address associated with your account.
+
+3. Check your email for a link to the secure form where you can enter your updated credit card information.
+
+4. Once you access the form, carefully complete it with your new details and submit it as instructed.
+
+NOTE
+
+Should you wish to update your email address, navigate to
+
+Settings
+
+>
+
+My Profile
+
+>
+
+General
+
+.
+
+Always ensure you are accessing the secure form via the link provided in the email. This helps protect your sensitive payment information.
+
+TIP
+
+For detailed instructions, you can refer to the article below:
+
+TrueCommerce Accounts Receivable: Link to update your Credit Card information
+
+Why Updating Your Card Matters
+
+Submitting your new credit card information promptly and correctly ensures:
+
+1. Continuous Access to Services on the Foundry platform
+
+An active, approved payment method helps avoid interruptions to your subscription or delays in processing monthly charges.
+
+2. Accurate and Timely Billing
+
+Correct card information guarantees that invoices are generated on schedule and posted to your account without errors.
+
+3. Easier Expense Tracking
+
+With updated card details, your billing documents – including monthly statements and receipts – remain consistent and complete, making reporting and financial reconciliation much more efficient.
+
+4. Preventing Service Delays
+
+Outdated card information can lead to failed charges, suspended services, or delayed invoice delivery. Updating your details in advance helps avoid these issues entirely.
+
+Need Help with an Issue?
+
+If you're having trouble updating your credit card information, do not hesitate to contact the
+
+Billing Support
+
+team.
+
+rev: 12/16
+

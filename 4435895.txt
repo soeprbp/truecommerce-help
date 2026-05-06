@@ -1,0 +1,46 @@
+Pack & Ship: Adding More Features
+
+Now that you get the basics, how can you improve your Pack & Ship system?
+
+☑️
+
+Connect a scale
+
+- Set up a weigh scale at the packing station to work with Pack & Ship automatically
+
+☑️
+
+Connect a scanner
+
+- Set up a scanner at the packing station to work with Pack & Ship automatically
+
+☑️ Personalize Pack & Ship
+
+Change what you see on the shipping tile
+
+Change what you see on the packing tile
+
+Change what you see on the order tile
+
+Set up various defaults and preferences
+
+☑️ Add people to your system - Manage roles and users
+
+Other Requirements
+
+Here are some of the more advanced things you can do in Pack & Ship that might require you to consult with your TrueCommerce representative:
+
+Add GS1 label printing
+
+Set up trading partner compliance
+
+Set up shipping rules
+
+Define carrier-specific package types
+
+Lot or Serial Tracking Configuration
+
+Return to:
+
+Pack & Ship: Quick Start Overview
+

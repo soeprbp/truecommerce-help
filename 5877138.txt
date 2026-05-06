@@ -1,0 +1,46 @@
+Mapping Manager: Accessing Partner Maps
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/5877138-mapping-manager-accessing-partner-maps
+
+You can access the Partner Maps page by either clicking
+
+Maps
+
+in the Mapping Manager menu, or by clicking the
+
+Edit
+
+button on the Project Selection page for your Project. If the
+
+Partner Maps
+
+tab is not selected by default on the Maps - Template - Framework page, click it to view your Partner Maps.
+
+On the Maps page, the columns in the grid under the Partner Maps tab represent the associated trading Partner, the Map itself (for example, Invoice, Purchase Order, Standard ASN, and others), and the Map's format category (Import/Export) represented by Type.
+
+Click the vertical dots in the column heading to select columns to display or hide, use sorting options, or filter columns according to item value settings (Is equal to, Is not equal to, Starts with, Ends with, Contains, Does not contain, Is Empty, Is not empty, Is null, Is not null).
+
+See Also
+
+Adding Trading Partner Relationships to Maps
+
+Searching for a Partner or Map Name
+
+Partner Import/Export Definitions
+
+Partner Token Mapping
+
+Editing Partner Maps
+
+Mapping Manager Index of Help Topics
+
+rev: 2/11/22
+

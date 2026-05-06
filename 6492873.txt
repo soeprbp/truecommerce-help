@@ -1,0 +1,48 @@
+Environment - Local Admin Check
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6492873-environment-local-admin-check
+
+Open:
+
+cmd prompt
+
+enter:
+
+whoami
+
+enter:
+
+net localgroup administrators
+
+If the user returned by the
+
+whoami
+
+command is not in the list produced by the
+
+net localgroup administrators
+
+command - then you are not a local admin as far as TrueCommerce requires it.
+
+You'll need to work with your IT Department to provide this access, or switch to a user who is in the list - TrueCommerce is unable to assist with
+
+Domain
+
+or
+
+Network Administrator
+
+accounts.
+
+Note:
+
+TrueCommerce is not responsible for ensuring your environment is properly configured, that is the responsibility of your
+
+IT Department
+
+- as such TrueCommerce requires the elimination of any roles/permissions interfering to assist
+
+rev 8/22/22
+

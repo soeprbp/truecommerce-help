@@ -1,0 +1,34 @@
+Mapping Manager: Partner Import/Export Definitions
+
+Product: Mapping Manager
+
+Article link:
+
+http://help.truecommerce.com/en/articles/5909385-mapping-manager-partner-import-export-definitions
+
+Partner Import Definitions
+
+Import Definitions are used when importing data into Transaction Manager from your Project. An import definition assigns a Project field to a Transaction Manager field.
+
+Partner Export Definitions
+
+Export Definitions are used when exporting data from Transaction Manager to your Project. An export definition assigns a Transaction Manager field to one of your Project fields.
+
+See Also
+
+Accessing Partner Maps
+
+Adding Trading Partner Relationships to Maps
+
+Searching for a Partner or Map Name
+
+Partner Token Mapping
+
+Editing Partner Maps
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide > Maps > Partner Maps
+
+rev 2/20/2025
+

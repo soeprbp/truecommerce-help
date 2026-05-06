@@ -1,0 +1,90 @@
+Nexternal: Purchasing Groups (Customer Groups) Invitation Emails Overview
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4478354-nexternal-purchasing-groups-customer-groups-invitation-emails-overview
+
+Once Masters and Groups are created, Members must be added to the Groups. This can happen in one of a few ways. The merchant can modify the customer records in the OMS of those who are to be Members, either designating them as Members, or inviting them to be Members. Also, Masters can invite other customers to be Members, but unless they have access to the Nexternal Order Management System, they cannot designate them as Members. When a customer is invited to be a Group Member (subcustomer), the invitee may either accept or reject the invitation.
+
+This document focuses on the invitation emails initiated when a customer is invited to be a Group Member. (For more detailed information regarding creation of Masters, Groups and Members, please see the “
+
+Purchasing Group Overview
+
+".
+
+When you or a Master Customer invite another customer to become a Group Member (which automatically makes that person a Pending Member until they either accept or reject the invitation), an Invite E-Mail is sent to the invited customer. When that customer responds to the invitation, a Response E-Mail is sent to the Master Customer.
+
+Here is an example of the default invitation email:
+
+Here is an example of the default response email:
+
+Remember to send test Invite and Response emails to yourself, via the
+
+Send Test Invite E-Mail
+
+and
+
+Send Test Response E-Mail
+
+buttons in the OMS, to see exactly how these default emails will read in your system.
+
+You may customize both of these emails if you wish in the Invitation E-Mails section (Customers/Preferences/Customer Group Preferences). You may specify the
+
+Format
+
+,
+
+Subject
+
+, and
+
+Body
+
+of those emails in the fields provided. In the Subject and Body fields, you may include the following Personalization Terms, which are replaced with the corresponding value:
+
+• INVITE_FIRST_NAME: the First Name of the invited customer.
+
+• INVITE_LAST_NAME: the Last Name of the invited customer
+
+• IF_INVITE_HAS_COMPANY(A): includes A in the e-mail if the invited customer has a Company Name.
+
+• INVITE_COMPANY_NAME: the Company Name of the invited customer
+
+• INVITE_EMAIL: the E-Mail Address of the invited customer.
+
+• MASTER_FIRST_NAME: the Master Customer's First Name.
+
+• MASTER_LAST_NAME: the Master Customer's Last Name.
+
+• IF_MASTER_HAS_COMPANY(A): includes A in the e-mail if the Master Customer has a Company Name.
+
+• MASTER_COMPANY_NAME: the Master Customer's Company Name.
+
+• MASTER_EMAIL: the Master Customer's E-Mail Address.
+
+• ROLE: the role (Approver or Requisitioner) that the customer has been invited to take in the Group.
+
+• GROUP_NAME: the name of the Group that the customer has been invited to join.
+
+• ACCEPT_LINK: a link to accept the invitation; applies to the Invite E-Mail only.
+
+• DECLINE_LINK: a link to decline the invitation; applies to the Invite E-Mail only.
+
+• RESPONSE: the invited customer's response (Accepted or Declined) to the invitation; applies to the Response E-Mail only.
+
+Click for an
+
+Overview of the Purchasing Groups feature
+
+.
+
+To set up Purchasing Groups in your Nexternal OMS, please use Guided Tutorials called "Activate Purchasing Groups", parts 1, 2 and 3.
+
+(Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+rev. 2/17/21
+

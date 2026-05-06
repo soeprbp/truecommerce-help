@@ -1,0 +1,96 @@
+Account Management: Buy Add-Ons
+
+Product
+
+(
+
+s
+
+): Foundry platform, Account Management
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/5811915-amp-buy-add-ons
+
+If you are interested in expanding or adding to the TrueCommerce products you own, the
+
+Account Management > Buy Add-Ons
+
+feature within the
+
+Foundry
+
+platform is available for your convenience.
+
+To access the
+
+Buy Add-Ons
+
+section:
+
+Click the navigation
+
+Menu
+
+in the upper-left corner of the Foundry platform when you are logged in.
+
+From the options displayed, click
+
+Account Management
+
+(if it is not already expanded).
+
+Click
+
+Buy Add-Ons
+
+.
+
+NOTE
+
+:
+
+If you want to add new
+
+Add-ons
+
+,
+
+like
+
+Scheduler
+
+,
+
+Multi-Company
+
+,
+
+Concurrent User
+
+,
+
+and the like
+
+,
+
+you can reach out to your TrueCommerce Client Manager or click
+
+Contact Us
+
+at the top of the
+
+Buy Add-Ons
+
+page to fill out the request form
+
+.
+
+Additional Resources
+
+Account Management: Use Buy Add-Ons to Purchase Trading Partners
+
+rev: 5/30/25
+

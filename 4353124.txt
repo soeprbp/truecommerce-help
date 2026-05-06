@@ -1,0 +1,32 @@
+Nexternal: Integrate Amazon for Consolidated Fulfillment
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4353124-nexternal-integrate-amazon-for-consolidated-fulfillment
+
+Want to sell on Amazon and have your orders flow into Nexternal to fulfill Amazon orders along with Nexternal orders, all in one place? No problem!
+
+First, you'll need an
+
+Amazon account
+
+.
+
+If you've already set up your Amazon account and you're ready to set up the Nexternal/Amazon Integration in your Order Management System (OMS),
+
+download the Nexternal/Amazon Integration Setup Guide
+
+.
+
+Amazon integration can be performed by any Nexternal user with Administrator user access.
+
+If you need additional assistance with this please contact your Account Manager, or Customer Support, whose information you can find at the top of the Settings section in your Nexternal OMS.
+
+rev. 2/8/21
+
+​
+

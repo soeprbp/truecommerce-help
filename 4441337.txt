@@ -1,0 +1,14 @@
+Nexternal: Change the Default Address in Emails Sent via the Mail Wizard
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4441337-nexternal-change-the-default-address-in-emails-sent-via-the-mail-wizard
+
+This address can be changed permanently by updating your Billing Contact info in Settings / General Information in the Nexternal Order Management System.
+
+rev. 10/6/20
+

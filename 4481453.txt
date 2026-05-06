@@ -1,0 +1,32 @@
+Nexternal: Select Sovos ShipCompliant as your Sales Tax Rate Source
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4481453-nexternal-select-shipcompliant-as-your-sales-tax-rate-source
+
+To select Sovos ShipCompliant as your Sales Tax Rate Source, you will first need to open a
+
+Sovos ShipCompliant
+
+account (fees apply). Then follow these steps:
+
+First enable Sovos ShipCompliant in Nexternal (Settings / Compatible Software / Alcoholic Beverage Tools / ShipCompliant). For more information about Sovos ShipComplaint and a Downloadable Setup Guide, reference
+
+this article
+
+. Then navigate to Settings / Sales Tax / Third Party Sales Tax Provider, and pull down to ShipCompliant.
+
+​
+
+To get the rates you expect for each location, you will need to make sure that you have made the correct tax preference selections within Sovos ShipCompliant - please contact Sovos ShipCompliant with any questions relating to that.
+
+​
+
+Further, if a state requires that you charge tax on shipping as well as products, you will need to check the appropriate "TS" boxes within the Nexternal tax tables.
+
+rev. 9/20/22
+

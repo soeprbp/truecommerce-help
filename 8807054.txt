@@ -1,0 +1,70 @@
+Sage Intacct - [ERROR] You do not have permission for API operation READ_BY_QUERY on objects of type
+
+Product:
+
+Sage Intacct
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/8807054-sage-intacct-error-you-do-not-have-permission-for-api-operation-read_by_query-on-objects-of-type
+
+Error:
+
+You do not have permission for API operation READ_BY_QUERY on objects of type
+
+Issue:
+
+When attempting to perform an
+
+Import
+
+or an
+
+Export
+
+between Transaction Manager and Sage Intacct you are presented an error indicating you do not have permissions for
+
+API operation
+
+such as
+
+READ_BY_QUERY
+
+Reason:
+
+The user ID (located under
+
+Business System Settings → Company Configuration → Integration Options)
+
+set for
+
+Transaction Manager
+
+does not have the proper permissions within
+
+Sage Intacct
+
+to access/read/write that is required by the TrueCommerce integration
+
+Solution - Open Permissions for TrueCommerce User
+
+You'll need to have your
+
+Systems Administrator
+
+provide full permissions to the indicated user marked within your Integration Options to the module you are attempting to access
+
+Navigate (TM):
+
+Business System Settings → (Company) → Company Configuration → Integration Options
+
+Locate:
+
+User ID
+
+TrueCommerce is unable to assist with User Permissions and Roles inside Sage - please contact your System Administrator.
+
+Typically roles are configured under the Users → View Permissions and Roles option
+
+rev 1/11/2024
+

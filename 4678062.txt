@@ -1,0 +1,22 @@
+Nexternal: Set up the Recently Viewed Products Feature
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4678062-nexternal-set-up-the-recently-viewed-products-feature
+
+The Recently Viewed Products feature displays a running list of products on the product detail pages that the shopper has recently clicked on, making it easier for casual shoppers to find and purchase items in which they have shown interest in the past, or during the current shopping trip.
+
+To activate, navigate to Layout / Main Layout / Products / Use Recently Viewed Products. Configure the maximum number of Recently Viewed products that you wish to display on the page (we recommend a manageable number, like 8 or fewer) and the number of days the system will maintain the list of recently viewed products (maximum 30 days). The display label may also be customized.
+
+Note: This feature does not display in the Mobile Store.
+
+Step-by-step guidance can be found in the Guided Tutorials.
+
+(Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+rev: 2/10/21
+

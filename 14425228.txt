@@ -1,0 +1,34 @@
+Webinar:  Item Setup Table
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14425228-webinar-transaction-manager-item-setup
+
+About this Webinar
+
+This webinar covers item translation via the
+
+Item Catalog
+
+in Transaction Manager by demonstrating how to add or import items and how to correctly map partner item numbers to internal ERP numbers. It explains the primary item field, item overrides, how to export the catalog to CSV, and how to sync items with an ERP.
+
+The session also addresses common item translation errors, troubleshooting, and best practices.
+
+Additional Content
+
+Item Catalog Articles
+
+Webinar: Importing Items for a Trading Partner
+
+Transaction Manager User Guide > Item Catalog
+
+Session: Summer 2022
+
+rev: 4/01/26
+

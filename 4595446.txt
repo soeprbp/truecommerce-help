@@ -1,0 +1,8 @@
+Big Commerce Integration Testing
+
+We’ve established your connection, now let’s talk about what happens during the testing phase.
+
+The products provided in your BigCommerce export must be present in the marketplace during testing. If you plan on making changes to your products before the testing cycle, please make sure to provide the most recent product export before testing begins. This will ensure proper transmission of order, fulfillment, and inventory information throughout your integration.
+
+Orders must originate from the BigCommerce Webstore to successfully confirm desired results as the data is transmitted throughout your integration. This will allow for confirmation that required product and order data is present throughout the TrueCommerce Network.
+

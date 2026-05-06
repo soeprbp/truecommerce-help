@@ -1,0 +1,54 @@
+Pulse: INDEX OF HELP TOPICS
+
+Product:
+
+Pulse
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5247969-pulse-index-of-help-topics
+
+(For easy access to this directory, save this article link as a "
+
+Quick Link
+
+" in Foundry.)
+
+SEARCH BY TOPIC:
+
+Please check out these
+
+Pulse FAQ's
+
+for some general information
+
+Also, check out the several
+
+Guided Tutorials
+
+relating to Pulse, including:
+
+Welcome to Pulse
+
+Create a Dashboard
+
+Add a KPI to as Dashboard
+
+KPI Panel Settings
+
+Switch Dashboard from Private to Shared
+
+Change KPI Date Range
+
+Create a Pivot
+
+If you are licensed to use Pulse, these tutorials can be accessed under the Question Mark in the upper right of Foundry, under Guided Tutorials.
+
+Additionally, if you are licensed to use Pulse, you can find the
+
+complete Pulse User Guide
+
+under the ? in the upper right within Foundry - click Documentation, then Pulse.
+
+rev: 6/28/21
+

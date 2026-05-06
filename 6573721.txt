@@ -1,0 +1,36 @@
+Gentran Server - Restart Services
+
+Product:
+
+Gentran Server
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6573721-gentran-server-restart-services
+
+Sometimes you may run into issues with your Gentran system that TrueCommerce may advise restarting your services to correct - here is how
+
+Restarting Gentran Server Services
+
+Navigate:
+
+Services
+
+Restart:
+
+GENTRAN Audit Notification
+
+GENTRANExecutive
+
+GENTRANServerCommunications
+
+GENTRANServerMailbox
+
+IBM Resources
+
+Please refer to IBM's help page for additional information
+
+IBM Services Article
+
+rev 9/20/22
+

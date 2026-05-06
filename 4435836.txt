@@ -1,0 +1,48 @@
+Pack & Ship: Start Shipping
+
+At this point, you are ready to start shipping! You have two options: ship from an order or ship packages manually.
+
+Option 1: Ship packages from an order
+
+Select order from Add Orders fly out panel
+
+Pack items on the Package panel, and then enter
+
+weight
+
+and dimensions
+
+Select shipping option from
+
+Carriers
+
+Send shipment
+
+Option 2: Ship packages manually
+
+Assemble packages outside Pack & Ship
+
+Fill in Ship To addresses
+
+Fill in Shipping Options
+
+Enter Package
+
+weight
+
+and dimensions
+
+Select shipping option from
+
+Carriers
+
+Send shipment
+
+Next:
+
+Step 4: Your Shipments at a Glance
+
+Return to:
+
+Pack & Ship: Quick Start Overview
+

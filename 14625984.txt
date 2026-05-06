@@ -1,0 +1,38 @@
+Webinar: Mapping Manager Basics
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14625984-webinar-mapping-manager-basics
+
+About this Webinar
+
+This webinar demonstrates Mapping Manager functionality and how it is used for mapping and translating data between an ERP and Transaction Manager. It reviews how the application works, the types of integrations it supports (cloud/local flat file and framework), and how to identify the correct import document type before making changes.
+
+Users are shown, through practical use-case scenarios, how to resolve issues such as missing UPCs or vendor numbers, the end‑to‑end process of identifying the correct trading partner and document, locating source data in flat files or logs, applying token mappings, using built‑in functions to manipulate data, deploying changes safely, and validating results in Transaction Manager. See Q&A handout below.
+
+Additional Content
+
+Handout: Mapping Manager Basics Q&A
+
+Webinar: Mapping Manager Advanced Functionality
+
+Webinar: Mapping Manager Part 1
+
+Webinar: Mapping Manager Part 2
+
+Webinar: Mapping Manager Part 3
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide
+
+Session: Fall 2024
+
+rev: 4/14/26
+

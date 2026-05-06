@@ -1,0 +1,206 @@
+Product Manager: Attributes
+
+Product:
+
+Product Manager (PIM)
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5162141-product-manager-attributes
+
+Quick links to sections in this article:
+
+Create a new group
+
+Update an existing group
+
+Create a new attribute
+
+Update an existing attribute
+
+Delete an attribute
+
+Attributes
+
+We use attributes within PIM to add custom fields to hold various elements of your product data. Any attributes must be configured before you start importing and manually editing product data within PIM. You can create as many attributes as you need, there’s no limit.
+
+​
+
+​
+
+Note:
+
+It is highly recommended that attribute descriptions and their groups are agreed upon before creating within PIM. Once attributes have been mapped within your import and export templates, changing the description or the group of an attribute can adversely affect your import and export data and will require templates to be re-mapped.
+
+​
+
+To access this section, navigate to
+
+Unified Commerce > Product Manager > Taxonomy > Variants.
+
+The
+
+Attributes
+
+section should be highlighted in green.
+
+​
+
+Before configuring any attributes, an attribute group must be created. Groups will allow you to organize your attributes into sections when viewing and editing a product to avoid sifting through a long list.
+
+(
+
+top
+
+)
+
+Create a new group:
+
+Click
+
+Add New Group
+
+Specify the group name in the text box provided
+
+Click
+
+Save
+
+​
+
+(top)
+
+Update an existing group:
+
+1. Click the settings cog icon next to the group name.
+
+​
+
+2. Here you can update the group name, change the sort order of the attributes alphabetically, or manually change the sort order by drag and dropping the attribute into its new place via the ≡ icon. The order you specify here is the order the attributes will appear in when populated against a product or when adding a new attribute.
+
+3. Click the tick icon to save any changes, or the cross to revert/cancel any changes.
+
+4. You can delete an attribute group and all associated attributes by clicking
+
+Delete
+
+towards the bottom of the group box.
+
+(
+
+top
+
+)
+
+Create a new attribute:
+
+Click
+
+Create New Option
+
+within the new group created.
+
+Populate a
+
+Name
+
+and
+
+Description
+
+for the attribute. Attribute names should not contain a colon (:) as this would prevent you from being able to search on that attribute.
+
+Place a tick in the
+
+Important
+
+box if you want this attribute to appear within the
+
+Highlighted
+
+tab on a product page, as shown below.
+
+Select the type of data that will be stored within this attribute from the
+
+Type
+
+drop down options. The most common types for most implementations are:
+
+String
+
+Accepts alphanumeric data including special characters
+
+Integer
+
+Accepts whole numbers, with no decimal places.
+
+Decimal
+
+Accepts numbers up to 3 decimal places (i.e. for pricing, measurement data).
+
+Custom Source
+
+Allows an attribute to be fixed to a set list of options:
+
+Once selected, scroll down and click
+
+Add
+
+to configure the set values for this attribute.
+
+Populate
+
+Value
+
+and
+
+Display Value
+
+with the option you wish to configure
+
+Click
+
+Save
+
+. Repeat this process for as many options as you need.
+
+5. Click
+
+Save
+
+to create your new attribute.
+
+(
+
+top
+
+)
+
+Managing Attributes
+
+Update an existing attribute:
+
+Select the pencil icon next to the appropriate attribute.
+
+Make any required changes, click
+
+Save.
+
+Delete an attribute:
+
+Select the cross icon next to the appropriate attribute.
+
+A dialog box will appear to confirm this decision, click
+
+Delete.
+
+Note: Changing or deleting existing attributes that have been included in import or export definitions will compromise those processes and require remapping.
+
+(
+
+top
+
+)
+
+rev: 4/26/21
+

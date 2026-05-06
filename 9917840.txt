@@ -1,0 +1,188 @@
+Nordstrom Onboarding Process
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/9917840-nordstrom-onboarding-process
+
+Purpose
+
+This article provides an overview of the process of onboarding Nordstrom.
+
+Steps to begin the EDI Process
+
+When working with Nordstrom to become a new vendor, they will assign a compliance date for EDI. Nordstrom will then grant new vendors access to their Compliance site in addition to sending an email with compliance program details. It is important to review Nordstrom's Compliance site regularly to ensure your team is up-to-date with any information from Nordstrom.
+
+What is the Testing and Setup Process like?
+
+After becoming a Nordstrom vendor, they will provide details on how to set up EDI and how to register for testing utilizing the
+
+OpenText
+
+portal. Testing will utilize both the OpenText portal and Transaction Manager. Once your team has access to the portal, your assigned Implementation Specialist will help to guide you through the setup process.
+
+What are the Steps for Testing?
+
+Following are the steps within the OpentText portal and within Transaction Manager:
+
+Your team will download the EDI guidelines from the OpenText portal along with helpful onboarding material. Your organization should be familiar with this material.
+
+You will need to complete the Pricing Agreement on the OpenText portal.
+
+The test Purchase Orders (POs) can be downloaded from the OpenText portal. Your assigned Implementation Specialist will then send the POs to Transaction Manager.
+
+The test POs will be received within Transaction Manager. Open these test orders in Transaction Manager to review the information provided in conjunction with the Nordstrom Routing Guide. The address details should be evaluated in conjunction with the Nordstrom Routing Guide.
+
+Orders will be separated by Store location.
+
+Address details, such as Ship To, Distribution #, and Store # can be found under the
+
+Addresses
+
+tab.
+
+The Distribution Center # will also be listed under the
+
+Items
+
+tab for each item.
+
+The
+
+Main
+
+tab
+
+Pre-Mark
+
+field will indicate if the order is a Bulk Shipment (See
+
+NOTE
+
+in
+
+#6
+
+, below, for further details).
+
+Nordstrom recommends that you review their Routing Guide to be familiar with which Distribution Centers (DCs) will be utilized for each store.
+
+The Advance Shipping Notice (ASN) and Invoice will be tested. For orders that will ultimately ship to the same DC, these orders must be consolidated into one ASN and one Invoice.
+
+For Direct to Store Shipments, each store is a 'receiving location'; therefore, you must send a separate invoice for each store. This is noted in the documentation from Nordstrom.
+
+NOTE
+
+:
+
+If your company is shipping via
+
+UPS small package
+
+,
+
+there must be one
+
+Ship Notice
+
+and
+
+Invoice
+
+per
+
+UPS
+
+tracking number
+
+.
+
+If the order is a
+
+Bulk order
+
+,
+
+that will be denoted within the field titled
+
+Pre-Mark Indicator
+
+on the
+
+Main
+
+tab
+
+.
+
+If this field is populated with
+
+BULK
+
+,
+
+the multiple orders for this location must be consolidated into one
+
+ASN
+
+and one
+
+Invoice
+
+.
+
+To send compliant consolidated transactions, the
+
+Consolidated Transactions
+
+box must be checked within Transaction Manager. This setting is located under the
+
+Trading Partner
+
+menu.
+
+Following is a link to a TrueCommerce knowledge article that provides detailed instructions on how to complete this step, as well as how to consolidate multiple POs into one outbound transaction (i.e. ASN or Invoice):
+
+Transaction Manager: How to Create a Consolidated Transaction
+
+Once the ASN and Invoice test are completed within Transaction Manager, ensure they are in Test Mode prior to sending. Once sent, your assigned Implementation Specialist can upload the test files to the OpenText portal for validation.
+
+When all testing tasks are completed on the OpenText portal, Nordstrom will be notified. The Nordstrom team will then coordinate a go-live date with your team.
+
+Once your go-live date with Nordstrom has been established, ensure that the tested transactions are moved to
+
+Production Mode
+
+. If you have questions regarding the first live orders, contact the TrueCommerce Support team or your Implementation Specialist.
+
+IMPORTANT:
+
+Once in
+
+Production,
+
+your organization must ensure a full understanding of Nordstrom requirements
+
+.
+
+It is imperative that you frequently review Nordstrom
+
+'
+
+s documentation
+
+,
+
+which is provided on their Supplier site.
+
+rev. 3/13/25
+

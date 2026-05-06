@@ -1,0 +1,176 @@
+Nexternal: Create Quick Links to Nexternal Pages in Foundry
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5174503-nexternal-create-quick-links-to-nexternal-pages-in-foundry
+
+NOTICE: The instructions in this article apply only when creating Quick Links in Foundry to pages in the Nexternal Order Management System (OMS). If you are creating Quick Links to any other pages in Foundry, follow
+
+these directions
+
+instead.
+
+The fastest way to create a series of Quick Links to Nexternal platform pages within Foundry is to do so from the Quick Links Console:
+
+1. Click your user name on the top right corner of the header bar.
+
+2. Click the Settings menu from the drop-down options.
+
+3. Select
+
+Quick Links
+
+.
+
+4. The
+
+Quick Links
+
+console will appear.
+
+5. Click
+
++ Add New
+
+on the action bar.
+
+6. The
+
+New Quick Link
+
+page displays. Ensure that the
+
+Visible
+
+box is checked, and change the information in the three marked areas, following the instructions below:
+
+7.
+
+Name
+
+your Quick Link: Replace NexStore with a name that matches the title of the Nexternal OMS page you are linking to - Orders, Categories, Customers, etc.
+
+8. Click
+
+Change
+
+to select an icon. The available icons will display.
+
+9. Highlight an icon from the options available and click
+
+Choose
+
+to exit the
+
+Choose Icon
+
+dialog.
+
+Here are some suggestions that we think pretty well represent what each icon is for, however you are free to select whichever icons you wish. The icons displayed below are for the identified Quick Links. (This is just an example. You may not need all of these, and you may need to create some that are not shown here.):
+
+10. Fill in the corresponding
+
+External Website URL
+
+.
+
+Select from the following URL's for each Quick Link you choose to create (you will replace YOUR ACCOUNT NAME with your actual Nexternal account name. If you don't know your account name, please contact the TrueCommerce Representative whose information is at the top of the Settings section in your OMS. Remember to
+
+close all spaces in the URL you use
+
+(these have spaces in them to avoid invalid hyperlinks, but you need to remove the spaces):
+
+Orders:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/orders.aspx
+
+Categories:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/categories.aspx
+
+Products:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/products.aspx
+
+Vendors:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/vendors.aspx
+
+Subscriptions:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/subscriptions.aspx
+
+Customers:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/customers.aspx
+
+Coupons:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/coupons.aspx
+
+Gift Certificates:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/giftcert.aspx
+
+Reviews:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/reviews.aspx
+
+Questions:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/questions.aspx
+
+Affiliates:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/affiliates.aspx
+
+Users:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/users.aspx
+
+Articles:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/articles.aspx
+
+Settings:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/company.aspx
+
+Layout:
+
+https:// oms.nexternal.com/YOUR ACCOUNT NAME/ordermgmt/layout.aspx
+
+Training Center:
+
+https://ecommerce-blog.nexternal.com/nexternal-platform-training-center/
+
+11. Click
+
+Save
+
+on the action bar to commit your changes and exit the
+
+New Quick Link
+
+page.
+
+12. Repeat for as many Quick Links as you'd like to create.
+
+13. To change the order of your Quick Links in the left side menu, click the Reorder button in the action bar.
+
+14. Select the quick link you want to reorder.
+
+15. Drag the highlighted icon/link to the location you want in the quick links list.
+
+16. Click
+
+Save
+
+on the action bar to commit your changes.
+
+rev: 4/23/21
+

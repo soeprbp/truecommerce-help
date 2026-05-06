@@ -1,0 +1,26 @@
+Nexternal: Make the Most of Your Marketing with Campaign Tracking
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4739992-nexternal-make-the-most-of-your-marketing-with-campaign-tracking
+
+Please enjoy this informative 10-minute video to learn all about the Campaign Tracking feature in the Nexternal platform. It will quickly cover:
+
+What is Google Analytics
+
+How to integrate Google Analytics into your OMS
+
+Campaign URL Builder in Google Analytics
+
+A/B Testing
+
+Where to View Data on the Order
+
+How to Run a Campaign Source Report
+
+rev: 1/27/21
+

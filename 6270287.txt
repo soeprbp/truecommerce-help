@@ -1,0 +1,44 @@
+Mapping Manager: Configuring Partner to Partner Turnarounds in Transaction Manager
+
+Product
+
+(
+
+s
+
+): Mapping Manager, Transaction Manager, Foundry platform
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/6270287-mapping-manager-configuring-partner-to-partner-turnarounds-in-transaction-manager
+
+Once your Partner to Partner Turnaround mappings are configured by TrueCommerce, you can then configure trading partner transactions to use the Partner to Partner Turnaround maps. By default, all transactions for all trading partners use Native Turnaround logic until they are configured to use a Partner to Partner Turnaround map.
+
+To accomplish this, navigate to the Trading Partner Transaction Setup View (
+
+Trading Partner | Preferences | Transactions
+
+) for the trading partner to which you will be turning around documents (For example, if you were turning a Walmart 850 around to a Bed Bath & Beyond 856, you would access the Transaction Setup User Interface [UI] for Bed Bath & Beyond).
+
+Once the appropriate Transaction Setup has been selected, click the
+
+Turnaround
+
+tab and use the drop-down list function under the
+
+P2P Turnaround Document Type
+
+column to see the Partner to Partner Turnaround map for the necessary transactions. Partner to Partner Turnarounds will employ the enhanced turnaround logic defined in the selected Partner to Partner Turnaround map when using the Transaction Manager Partner to Partner Turnaround action.
+
+See Also
+
+Partner to Partner Turnaround Mapping
+
+Adjusting Settings Related to a Partner to Partner Turnaround Entity
+
+Native Turnaround vs. Partner to Partner Turnaround Maps
+
+Mapping Manager INDEX OF TOPICS
+

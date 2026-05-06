@@ -1,0 +1,74 @@
+TrueCommerce Webinar Series: Summer 2024
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager, Integrations, self-service tools
+
+Article link
+
+:
+
+http://help.truecommerce.com/en/articles/9596421-truecommerce-webinar-series-summer-2024
+
+The TrueCommerce Summer Webinar Series offers education on Transaction Searches  within Transaction Manager, Advance Shipping Notice (ASN) Raw EDI Structures and repeating HL Segments, and Application Advices (EDI 824s), plus everything about ANSI X12s (EDI 864s)! Links are provided to the recordings of each webinar, along with associated question and answer (Q&A) resources. Meanwhile, to register for any of these recorded sessions, click the corresponding registration links, below.
+
+Episode and Date
+
+Title
+
+Links
+
+Additional Content
+
+Episode 1
+
+July 24, 2024 @ 1 PM EST
+
+Transaction Manager: Search functions and how to search for Transactions and Acknowledgements
+
+Webinar Recording
+
+Search/Filtering Transactions
+
+Episode 2
+
+August 22, 2024 @ 1 PM EST
+
+Transaction Manager: ASN Raw EDI Structure and repeating HL Segments
+
+Webinar Recording
+
+Transaction Manager ASN Training: Types and Structures
+
+Episode 3
+
+September 26, 2024
+
+@ 1 PM EST
+
+Transaction Manager: All about EDI 824s and EDI 864s
+
+Webinar Recording
+
+PowerPoint
+
+EDI 824s & 864s Q&A
+
+EDI Dictionary
+
+OTI Segment
+
+TED Segment
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev. 1/25/26
+

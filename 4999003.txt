@@ -1,0 +1,28 @@
+WooCommerce Integration Quick Start
+
+Congratulations on purchasing your WooCommerce integration with TrueCommerce! We can get you up and running in these easy steps:
+
+1. Create API credentials
+
+How do I do that?
+
+2. Send us the credentials
+
+Click to fill out form
+
+3. Prepare your products for synchronization
+
+Validate Products
+
+4. Give us an export of your products
+
+How do I do that?
+
+5. Participate in testing
+
+Testing Scenarios
+
+🚀 Launch!
+
+Coordinate with your TrueCommerce representative and go live!
+

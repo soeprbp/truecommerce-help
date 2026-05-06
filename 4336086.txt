@@ -1,0 +1,34 @@
+Pack & Ship: Process Flow Overview
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4336086-pack-ship-process-flow-overview
+
+There are two methods to have order data sent to Pack & Ship for fulfillment when Transaction Manager is being used as part of a solution architecture. One of the two flows will likely apply to your Pack & Ship solution depending on what source is used for order data:
+
+ERP orders
+
+Raw EDI orders
+
+Below are two diagrams that outline each of the high level process flows illustrating how order data is sent, used, processed, and returned by a Pack & Ship solution.
+
+With ERP Integration
+
+Click
+
+here
+
+to download a PDF of this image.
+
+Without ERP Integration (Raw EDI)
+
+Click
+
+here
+
+to download a PDF of this image.
+

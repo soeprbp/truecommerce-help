@@ -1,0 +1,28 @@
+Transaction Manager: Is there a way to get the details of an Invoice exported into an Excel spreadsheet?
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4637176-transaction-manager-is-there-a-way-to-get-the-details-of-an-invoice-exported-into-an-excel-spreadsheet
+
+If you want to be able to export Invoice details to Excel, this can be accommodated via a custom export as part of our "Shipping Module".
+
+If you'd like a quote regarding the costs associated to have this functionality added, contact your Account Manager.
+
+Not sure who your Account Manager is? You can find out in the Account Management Portal within Foundry!
+
+Check out this article
+
+to find out how.
+
+Also, check out the Shipping Module tutorial under the Added Functionalities section of
+
+TrueCommerce University
+
+!
+
+rev: 7/30/21
+

@@ -1,0 +1,40 @@
+Webinar: Reading Raw EDI Data, EDIFACT
+
+Product
+
+: Transaction Manager, EDIFACT
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14488807-webinar-reading-raw-edi-data-edifact
+
+About this Webinar
+
+This is a follow up to the earlier webinar on raw X12 EDI data. In this session, users learn how to read and understand
+
+EDIFACT
+
+data. It explains what EDIFACT is, where it is commonly used, and how its structure is organized using envelopes, message headers and trailers, segments, elements, and delimiters. Additional topics include how to identify message types and versions, how multiple transactions are handled, and how to view EDIFACT both as raw data and in a more readable format in Transaction Manager.
+
+The Q&A segment helps clarify common questions around message structure, directories, and the differences between EDIFACT and other EDI standards. See Q&A handout below.
+
+Additional Content
+
+Handout: Reading Raw EDI Data, EDIFACT Q&A
+
+Webinar: Reading Raw EDI Data, XML
+
+Webinar: Understanding Raw X12 EDI Data
+
+Webinar: Common Issues Interpreting Raw EDI
+
+EDI Basics
+
+Transaction Manager User Guide > Viewing Transaction Details
+
+Session: Spring 2023
+
+rev: 4/08/26
+

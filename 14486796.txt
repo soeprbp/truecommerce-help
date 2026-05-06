@@ -1,0 +1,44 @@
+Webinar: Reports Functionality & Inventory Report (846)
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14486796-webinar-reports-functionality-inventory-report-846
+
+About this Webinar
+
+This session focuses on the
+
+EDI 846 Inventory Report
+
+and how it is managed in
+
+Transaction Manager
+
+. It explains the purpose of the 846 as a means to communicate inventory availability to trading partners and outlines common use cases. It also compares
+
+integrated
+
+and
+
+manual
+
+handling methods, with emphasis on ERP integration and automation for partners who require frequent inventory updates. The webinar discusses item catalog requirements, common issues such as item mismatches, inventory accuracy, CSV and NetSuite options, and approaches to inventory allocation and quantity adjustments.
+
+The Q&A segment reinforces best practices and highlights when to involve TrueCommerce support or implementation teams. See Q&A handout below.
+
+Additional Content
+
+Handout: Reports Functionality & Inventory Report (846) Q&A
+
+846 - Inventory Inquiry/Advice
+
+Session: Spring 2023
+
+rev: 4/08/26
+

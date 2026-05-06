@@ -1,0 +1,24 @@
+Nexternal Engage: Disconnect and ReConnect your Square Payment Processor in Engage POS
+
+Product: Nexternal, Engage POS
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4755742-nexternal-disconnect-and-reconnect-your-square-payment-processor-in-engage-pos
+
+You may use
+
+Global Payments Integrated (formerly OpenEdge) payment processing
+
+with decline minimizer (recommended) or Square payment processing in conjunction with your Engage Point of Sale system.
+
+If using Square, there may be times when you might need to disconnect and reconnect for the best operation.
+
+Download the
+
+directions here
+
+.
+
+rev: 1/13/21
+

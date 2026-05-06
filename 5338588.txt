@@ -1,0 +1,32 @@
+Foundry: Resetting a User's Password (Admin)
+
+Product:
+
+Foundry Platform
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5338588-resetting-a-user-s-password-admin
+
+User accounts are maintained via the Users page, which can only be accessed by those who have ‘administrator’ account credentials.
+
+From the Users page you can reset someone's password.
+
+Click your user name / profile picture on the top right corner of the Foundry page header.
+
+Select Settings > Security from the drop-down menu.
+
+Select Users and Roles from the drop-down menu to launch the Users and Roles page.
+
+Select the Users tile to open the Users start page.
+
+Select the user you want to modify and click Edit.
+
+6. In the Password section, click the pencil icon.
+
+7. Fill in the New Password and Confirm Password fields. If you want the user to be forced to change their password upon login, check the box for Force Password Change.
+
+8. Don't forget to click Submit to save your changes!
+
+rev: 6/16/21
+

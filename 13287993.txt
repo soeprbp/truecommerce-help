@@ -1,0 +1,36 @@
+Add-On Implementations: Trading Partner Implementation Timelines
+
+Implementers are frequently asked
+
+"How long will it take to implement my new Trading Partner?"
+
+TrueCommerce's goal is to complete your Trading Partner implementation, including Trading Partner testing and ERP integration,
+
+within approximately 2-4 weeks.
+
+However, timelines may vary depending on the Trading Partner requirements, dependencies, as well as your availability and readiness.
+
+Some Trading Partner compliance testing cases may not align perfectly with your internal business processes. This may require TrueCommerce and your organization to complete additional test cases before your organization can be approved for Production. There are also Trading Partners who do not require any testing and can immediately move your project into production.
+
+Key Points
+
+Typical Timeline:
+
+A few weeks for end-to-end testing.
+
+Variability:
+
+Some Trading Partners require less testing and move faster; others may have more complex requirements.
+
+Business Process Alignment:
+
+Your testing may need to be adapted to fit your organization’s business processes.
+
+No Testing Required:
+
+Some Trading Partners allow immediate transition to Production.
+
+Additional Information
+
+If you have questions about a specific Trading Partner or need more details about the implementation process, please contact your TrueCommerce Account Manager.
+

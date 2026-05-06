@@ -1,0 +1,138 @@
+TrueCommerce Accounts Receivable: Closing Customer Accounts
+
+Product
+
+: N/A (TrueCommerce Accounts Receivable information)
+
+Article Link
+
+:
+
+https://help.truecommerce.com/en/articles/12224726-closing-customer-accounts
+
+When customers notice that their account has been inactive for a long time or detect unusual activity, they may request to close their account, and it is a normal request. Whether it is due to internal restructuring, transitioning to a new provider, or a business change, it is important to handle the process correctly, professionally, and securely.
+
+This article explains the proper steps to follow when a
+
+customer wants to close their account
+
+.
+
+How to submit a Request to Close an Account - Customers
+
+For those customers that are considering closing their account, these best practices will assist with avoiding disruptions or complications.
+
+Step 1: Review Your Current Account Status
+
+Before submitting a request, do not forget to spend a few minutes reviewing your account, keeping the following questions in mind:
+
+Is the account still in use?
+
+Are any documents or transactions pending?
+
+Have you informed your internal teams or trading partners?
+
+Reviewing those points can help eliminate delays and ensure a smooth transition.
+
+Step 2: Prepare the Required Information
+
+You need to prepare some necessary information to help the company track your account, including:
+
+Your company name and Customer ID (if known)
+
+The email address associated with the account
+
+A reason for closure (e.g., no longer using the platform, moved to another provider)
+
+Confirmation that no active transactions are pending
+
+Step 3: Submit Your Closure Request
+
+Submit your email request to the Account Manager. Make sure to enter all the information from Step 2 to avoid unnecessary back-and-forth.
+
+Step 4: Await Confirmation
+
+After receiving the request, the TrueCommerce Support team will review it and may reach out for additional details. Once verified, they will:
+
+Confirm the closure
+
+Revoke access to your portal
+
+Provide any final documentation if needed
+
+How to handle a customer Request for closing their Account - Company
+
+Step 1: Acknowledge the Request Promptly
+
+When seeing a request to close the accounts from customers, you must respond promptly and professionally. Confirm that you have received their request and are going to guide them to process the next steps as soon as possible.
+
+Step 2: Confirm Account Details
+
+It is time to verify the following details before proceeding:
+
+Customer name and company
+
+Account ID or email associated with the account
+
+Authorized requester (ensure the person requesting is allowed to make such changes)
+
+Step 3: Review the Reason
+
+Customers will inevitably want to cancel their accounts and usually never know the correct procedure. Therefore, understanding the reason for closure can help improve service or eventually offer alternative solutions, such as:
+
+Temporary suspension instead of permanent closure
+
+Training or support to resolve usage issues
+
+Step 4: Confirm Final Steps with Customer
+
+After verifying that the reason is appropriate, do not forget to let the customer know what to expect next:
+
+Data export or system backups
+
+Timeline for deactivation
+
+Point of contact for further questions
+
+Step 5: Close the Account
+
+Once everything is confirmed:
+
+Submit the account closure request through the appropriate internal channel or ticketing system.
+
+Ensure all connections are disconnected.
+
+Disable user access and remove sensitive credentials.
+
+IMPORTANT
+
+: Never delete all data of the account until it has been confirmed with the customer and internal teams, especially for compliance reasons.
+
+Helpful Tips to Ensure a Smooth Account Closure
+
+Keep communication clear and accurate
+
+Always keep customers informed at every step of the process. Confirm when their request is approved once the closure is complete.
+
+Offer Assistance
+
+Some customers may be moving to a new solution — offer help in data migration or exit documentation.
+
+Set Expectations
+
+Let your customers know if there will be any downtime or follow-up actions required.
+
+Keep It Secure
+
+Immediately revoke credentials after closure confirmation to avoid unauthorized access.
+
+Maintain Professionalism
+
+Even when a customer leaves, there is no denying that a positive experience can leave the door open for future collaboration.
+
+Conclusion
+
+Closing an account should be handled with care and accuracy. Both customers and Support teams have roles to play in ensuring the process is smooth, secure, and professional. And by keeping these points in mind, you will not only protect your systems and data, but also maintain strong, respectful relationships — even as they come to an end.
+
+rev: 08/15/25
+

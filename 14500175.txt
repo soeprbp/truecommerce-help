@@ -1,0 +1,30 @@
+Webinar: Entering, Adding, Confirming, and Deleting Orders
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14500175-webinar-entering-adding-confirming-and-deleting-orders
+
+About this Webinar
+
+This session explains how to
+
+enter, process, verify, modify, and delete EDI purchase orders
+
+in Transaction Manager. It discusses the two primary processing methods—integrated (exporting orders to an ERP or business system) and non‑integrated/manual—and outlines the benefits and limitations of each. The webinar demonstrates how to track orders using transaction history and activity logs, and reviews how 855 purchase order acknowledgements are used to accept, reject, or backorder items.
+
+Other topics such as common errors, automation limits, and best practices are also discussed, followed by a practical Q&A.
+
+Additional Content
+
+850 - Purchase Order
+
+Session: Summer 2023
+
+rev: 4/09/26
+

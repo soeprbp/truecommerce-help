@@ -1,0 +1,34 @@
+Webinar: Using Smartsheet to Manage and Track Implementation Projects
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14552077-webinar-using-smartsheet-to-manage-and-track-implementation-projects
+
+About this Webinar
+
+This session demonstrates how
+
+Microsoft
+
+Smartsheet
+
+is used by TrueCommerce and customers as the primary project management tool for implementation projects. It positions the Smartsheet testing grid as a single source of truth for implementation scope, trading partners, EDI documents, testing priorities, statuses, ownership, and supporting documentation. It further demonstrates how teams can collaborate using real-time updates, comments with @mentions, attachments, reminders, and status tracking to stay aligned throughout the testing and integration process.
+
+Discussion topics include, multiple projects, access, and internal usage, reinforcing Smartsheet as a central coordination tool that improves visibility, accountability, and efficiency across the TrueCommerce implementation lifecycle. See Q&A handout below.
+
+Additional Content
+
+Handout: Using Smartsheet Q&A
+
+Webinar: Transaction Manager Implementation Process
+
+Session: Spring 2024
+
+rev: 4/10/26
+

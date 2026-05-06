@@ -1,0 +1,178 @@
+Sample File - XML - Invoice (Basic)
+
+Product:
+
+Integrations
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/11172806-file-sample-xml-invoice
+
+The below
+
+Sample File
+
+is a basic
+
+XML
+
+styled
+
+Invoice
+
+that includes
+
+Header
+
+,
+
+Address,
+
+and
+
+Item Details
+
+Download File
+
+<Invoice>
+
+<Header>
+
+<TradingPartner>Target</TradingPartner>
+
+<InvoiceNo>INV-14875</InvoiceNo>
+
+<Date>05/20/2099</Date>
+
+<PurchaseOrderNumber>PO-9871</PurchaseOrderNumber>
+
+<PurchaseOrderDate>5/18/2099</PurchaseOrderDate>
+
+<PaymentMethod>Collect</PaymentMethod>
+
+<Addresses>
+
+<ShipTo>
+
+<Name>TrueCommerce - Cranberry</Name>
+
+<Code>724</Code>
+
+<Address1>210 W. Kensinger Dr</Address1>
+
+<Address2>Suite 100</Address2>
+
+<Address3></Address3>
+
+<City>Cranberry TWP</City>
+
+<State>PA</State>
+
+<ZipCode>16066</ZipCode>
+
+<Country>United States</Country>
+
+</ShipTo>
+
+<BillTo>
+
+<Name>TrueCommerce - Columbus</Name>
+
+<Code>724</Code>
+
+<Address1>230 West Street</Address1>
+
+<Address2>Suite 550</Address2>
+
+<Address3></Address3>
+
+<City>Columbus</City>
+
+<State>OH</State>
+
+<ZipCode>43215</ZipCode>
+
+<Country>United States</Country>
+
+</BillTo>
+
+<DistributionCenter>
+
+<Name>TrueCommerce - Columbus</Name>
+
+<Code>724</Code>
+
+<Address1>230 West Street</Address1>
+
+<Address2>Suite 550</Address2>
+
+<Address3></Address3>
+
+<City>Columbus</City>
+
+<State>OH</State>
+
+<ZipCode>43215</ZipCode>
+
+<Country>United States</Country>
+
+</DistributionCenter>
+
+</Addresses>
+
+</Header>
+
+<Items>
+
+<Item>
+
+<ItemNo>MNT-DW 12PK</ItemNo>
+
+<Description>Mountain Dew - 12 Pack</Description>
+
+<Quantity>1</Quantity>
+
+<UnitPrice>4.99</UnitPrice>
+
+<UnitOfMeasure>Case</UnitOfMeasure>
+
+</Item>
+
+<Item>
+
+<ItemNo>DORT-NACH</ItemNo>
+
+<Description>Doritos - Nacho</Description>
+
+<Quantity>2</Quantity>
+
+<UnitPrice>3.49</UnitPrice>
+
+<UnitOfMeasure>Each</UnitOfMeasure>
+
+</Item>
+
+<Item>
+
+<ItemNo>SHIPPING</ItemNo>
+
+<Description>SHIPPING CHARGE</Description>
+
+<Quantity>1</Quantity>
+
+<UnitPrice>4.66</UnitPrice>
+
+<UnitOfMeasure>Each</UnitOfMeasure>
+
+</Item>
+
+</Items>
+
+</Invoice>
+
+rev 4/30/2025
+
+Attachment icon
+
+Invoice.xml
+

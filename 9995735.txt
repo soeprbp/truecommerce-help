@@ -1,0 +1,28 @@
+Starter Customer | How do I contact Support in Go-live phase?
+
+Product:
+
+Foundry platform, Transaction Manager.
+
+Article link:
+
+http://help.truecommerce.com/en/articles/9995735-starter-customer-how-do-i-contact-support-in-go-live-phase
+
+In this video, Starter Customers will discover:
+
+Two simple ways
+
+to reach Customer Support
+
+How to use
+
+Truedi
+
+- the True Commerce Bot, our built-in automated assistant available directly in Transaction Manager.
+
+Step-by step guidance for
+
+submitting a ticket.
+
+Don’t miss this quick guide on how to easily access support during your go-live phase!
+

@@ -1,0 +1,16 @@
+Product Manager: Quick Start Overview
+
+Congratulations on purchasing Product Manager! Here's an overview of what the process will look like.
+
+Choose an option below then we'll walk you through the rest of the steps.
+
+How are your products coming in?
+
+Product File
+
+Integrating with an ERP (coming soon)
+
+Receiving via EDI  (coming soon)
+
+rev: 1/12/22
+

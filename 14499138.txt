@@ -1,0 +1,38 @@
+Webinar: Reading Raw EDI Data, XML
+
+Product
+
+: Transaction Manager, EDIFACT
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14499138-webinar-reading-raw-edi-data-xml
+
+About this Webinar
+
+This third installment on raw EDI focuses on how
+
+XML
+
+is used in EDI transactions within Transaction Manager. Users are shown how ERP data is converted into XML, mapped through schemas, and translated into partner‑specific EDI formats. It also reviews the purpose and structure of XML in EDI, key components of the translation process, and how inbound and outbound files are viewed and managed in Transaction Manager.
+
+The Q&A segment addresses common questions about XML visibility, format conversion, testing vs. production, and troubleshooting data mapping issues.
+
+Additional Content
+
+Webinar: Common Issues Interpreting Raw EDI
+
+Webinar: Understanding Raw X12 EDI Data
+
+Webinar: Reading Raw X12 EDI Data. EDIFACT
+
+EDI Basics
+
+Transaction Manager User Guide > Viewing Transaction Details
+
+Session: Summer 2023
+
+rev: 4/09/26
+

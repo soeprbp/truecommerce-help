@@ -1,0 +1,38 @@
+Webinar: Labelling Utility Revisited
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14626278-webinar-labelling-utility-revisited
+
+About this Webinar
+
+This demo shows how organizations can generate compliant shipping labels directly from ASNs using this critical tool
+
+.
+
+It walks users through the end‑to‑end labeling workflow—from enabling labeling on an ASN, selecting Ship‑To type and label type, to printing and previewing labels—emphasizing that label formats, data requirements, and content are dictated by trading partner specifications. A key focus is placed on the creation and management of UCC‑128 numbers, including manual entry, automated generation options, and the operational risks of overwriting existing values if automation is misconfigured. The presentation also highlights best practices that reduce compliance risk and operational errors, such as maintaining accurate address lists, differentiating ship‑from locations, previewing labels before printing, and aligning label output with actual packing methods (cases vs. pallets, mixed vs. standard).
+
+The Q&A discussion reinforces key considerations, such as when mappings or support cases are required to add or remove label fields, how integrated ERP environments behave, and why coordination with trading partners is essential.
+
+Additional Content
+
+TCU Course: The Labeling Utility
+
+Webinar: Transaction Manager Labeling Utility
+
+Webinar: Labeling - Creating UCC labels and more
+
+Labelling Articles
+
+Transaction Manager User Guide > Labeling Setups and Controls
+
+Session: Fall 2024
+
+rev: 4/14/26
+

@@ -1,0 +1,26 @@
+Gentran Director/Server - Export Partner File
+
+Product: Gentran Director/Server
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6726537-gentran-director-server-export-partner-file
+
+Need to export your Trading Partner configuration so that TrueCommerce can assist in creating, modifying, or troubleshooting a map? Here's how!
+
+Exporting a Partner File (.PAR)
+
+Navigate:
+
+Partners
+
+Select:
+
+(Partner)
+
+Select:
+
+Export
+
+rev 11/10/22
+

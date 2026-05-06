@@ -1,0 +1,14 @@
+Does TrueCommerce utilize ANSI or ASC X12 EDI?
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4470165-do-you-utilize-ansi-or-asc-x12-edi
+
+TrueCommerce supports ANSI (ASC) X12 EDI. TrueCommerce also supports EDIFACT, and in some cases XML. If you're setting up with a new Trading Partner and have questions regarding the setup, contact your Account Manager.
+
+Not sure who your Account Manager is? The article below will show you how to find out who your Account Manager is within the Account Management Portal in Foundry:
+
+AMP: Account Manager
+
+rev: 8/3/21
+

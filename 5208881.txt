@@ -1,0 +1,46 @@
+Nexternal: Link to the "My Account" section Directly from Your Website Page
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5208881-nexternal-link-to-the-my-account-section-directly-from-your-website-page
+
+You can link to your online store from your website in a number of ways. Typically, merchants will provide one or more of the following links -
+
+to the storefront (use your storefront URL),
+
+to one or more specific category pages and/or product detail pages (use the URL's for the destination page(s) to which you'd like to link),
+
+to the login page (which goes to the storefront after login), or
+
+to the login page (which goes to the My Account page after login)
+
+For #4 above
+
+, you can use the link below, where "AccountName" is your abbreviated Nexternal account name. Your exact Nexternal account name can be found in your Order Management System (OMS)  at Settings / Edit General Information / Account Name.
+
+​
+
+http://www.nexternal.com/
+
+AccountName
+
+/login.aspx?Target=account.aspx
+
+For #3 above
+
+, use :
+
+https://store.nexternal.com/
+
+AccountName
+
+/login.aspx
+
+, where "AccountName" is your abbreviated Nexternal account name.
+
+rev: 5/14/21
+

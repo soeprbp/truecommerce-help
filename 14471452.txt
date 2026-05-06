@@ -1,0 +1,36 @@
+Webinar: Mapping Manager Part 3
+
+Product
+
+: Mapping Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14471452-webinar-mapping-manager-part-3
+
+About this Webinar
+
+Part 3 in our Mapping Manager series touches on more advanced topics, focusing on how customers can use the Tools tab, lookup tokens, line-item conversions, and formulas to customize EDI–ERP integrations. It explains when and why to apply line-item conversions on outbound transactions, how to build and troubleshoot formulas, and common causes of mapping errors. The webinar also clarifies customer access limits, audit tracking of changes, and when to involve integration specialists.
+
+Overall, it equips users with practical guidance to increase flexibility while maintaining integration stability. See Q&A handout below.
+
+Additional Content
+
+Handout: Mapping Manager Part 3 Q&A
+
+Webinar: Mapping Manager Part 1
+
+Webinar: Mapping Manager Part 2
+
+Webinar: Mapping Manager Basics
+
+Mapping Manager Lookups
+
+Mapping Manager User Guide
+
+Session: Winter 2023
+
+rev: 4/07/26
+

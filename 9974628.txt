@@ -1,0 +1,32 @@
+QuickBooks Enterprise - Supported Versions
+
+Product:
+
+QuickBooks Enterprise
+
+Article Link:
+
+Below is a list of the currently supported versions of
+
+QuickBooks Enterprise/Premier/Pro (On-Premise)
+
+that Transaction Manager is integrated with.
+
+Supported Versions
+
+QuickBooks Enterprise
+
+16.0 | 17.0 | 18.0 | 19.0 | 20.0 | 21.0| 22.0| 23.0| 24.0 (2024)
+
+QuickBooks Premier
+
+2016 | 2017 | 2018 | 2019 | 2020 | 2021| 2022| 2023| 2024
+
+QuickBooks Pro
+
+2016 | 2017 | 2018 | 2019 | 2020 | 2021| 2022 | 2023| 2024
+
+If you do not see your version listed above - please contact TrueCommerce Support prior to upgrading your system.
+
+rev 10/9/2024
+

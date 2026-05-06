@@ -1,0 +1,46 @@
+Pack & Ship: No Rates Returned Error
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/3514973-pack-ship-no-rates-returned-error
+
+One of the more commonly encountered errors in Pack & Ship is a pop up saying “No Rates Returned”. This can happen after clicking
+
+Ship It
+
+. This error comes from not clicking
+
+Get Rates
+
+.
+
+You'll find the
+
+Get Rates
+
+button right next to
+
+Ship It
+
+under the Carriers section!
+
+For more information about choosing a carrier, click
+
+here
+
+.
+
+Keep in mind, the following fields are required for Pack and Ship to work:
+
+A valid Ship To and Ship From address
+
+Package weight and dimensions
+
+Payment terms
+
+Carrier ship method
+

@@ -1,0 +1,54 @@
+Nexternal: Integrate Avalara for Enhanced Sales Tax Management
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4389148-nexternal-integrate-avalara-for-enhanced-sales-tax-management
+
+Who/What is Avalara?
+
+Avalara helps businesses get tax compliance right. Most merchants face demanding tax obligations imposed by state, local, and other taxing authorities around the world, and Avalara provides efficient and accurate solutions to manage those requirements. Avalara provides solutions for various transactional taxes.
+
+Avalara AvaTax helps thousands of customers accurately calculate sales and use taxes based on up-to-date tax data. AvaTax provides 580+ integrations with the most commonly-used business applications including ERP, POS, eCommerce, Billing, and CRM, to support quick deployment.
+
+AvaTax also supports connectivity to custom applications with a well-documented and robust developer toolkit. AvaTax’s cloud-based software is easy-to-use and fast-to-implement, ensuring a rapid return on investment.
+
+And best of all, once you sign up for Avalara's services, Avalara can be fully integrated with your Nexternal Order Management System (OMS). Here's how it works:
+
+The Avalara integration is used to query sales tax rates down to the street level. During the checkout process, Nexternal will query sales tax rates from Avalara and apply them to each line item as appropriate. After the order has been completed, the order will be imported into Avalara automatically for tax reporting purposes. Any updates to the order pertaining to the sales tax will also automatically be imported into Avalara.
+
+​
+
+Activate and Integrate Avalara
+
+First, you will need to activate and set up your Avalara account. To get started, please visit the
+
+Avalara website
+
+or call them toll-free at 877-780-4848.
+
+Once you have created your Avalara account, you are ready to integrate and activate it within the Nexternal OMS. To activate the Avalara integration, navigate in your Nexternal Order Management System (OMS) to Settings / Edit Compatible Software / Avalara, and enter your Account Number and License Key as defined by Avalara. Additionally, you will need to define a Company Code matching the Company Code you entered in the Avalara Admin Console. This field will be used to differentiate orders coming from your Nexternal account from orders that may be imported from other tools.
+
+If you wish to use Avalara's tax reporting services (in addition to using their tax rates), checking the "Use Avalara Tax Reporting" option will enable Nexternal to pass tax-related order data to Avalara throughout the life cycle of the order. This includes order creation, updates to tax-related order data, and status updates such as returning or canceling the order.
+
+​
+
+The Web Service URL can be used to define the URL that Nexternal will use to query sales tax rates, import orders, and validate addresses. We recommend keeping the default setting unless instructed otherwise by a representative of either Nexternal or Avalara. The ability to set a non-default Web Service URL is only available as a way to fall back on a backup Avalara Web Service in the event that the default Avalara Web Service is not functioning correctly. If such an event occurs and the default Avalara Web Service starts returning errors, the OMS will automatically use the Nexternal default Sales Tax Provider until Avalara is functioning again or a new Web Service URL is defined. At any point, you may manually enable or disable the Avalara integration on the Sales Tax screen by selecting Use Default from the Third Party Sales Tax Provider field (Settings/Sales Tax/Third Party Sales Tax Provider).
+
+​
+
+Notes:
+
+After entering the Account Number and License Key, the integration is not enabled until you select Avalara as a Third Party Sales Tax Provider in your OMS (Settings/Sales Tax/Third Party Sales Tax Provider).
+
+In order to get the most accurate sales tax rates possible, Nexternal recommends contacting Avalara to make sure that your sales tax tables are set up correctly and accurately.
+
+You may optionally define a Tax Code for each product (Products/Product Detail/Tax Code) to assist you in setting up sales tax tables in Avalara.
+
+For information on Customer Usage Type, navigate to Customers / Types, Edit Customer & Activity Types screen in your OMS:
+
+rev: 10/31/22
+

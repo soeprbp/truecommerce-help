@@ -1,0 +1,42 @@
+Foundry Platform: Setting Your Security Questions
+
+Product:
+
+All
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5250365-foundry-platform-setting-your-security-questions
+
+If configured, you must provide answers to security questions. For example, if you forgot your TrueCommerce Foundry password and request to reset it, you will be asked a security question before the system allows you to
+
+reset your password
+
+.
+
+The
+
+Security Questions menu is where you define the correct answers you want for the questions selected.
+
+To set security questions:
+
+1. Click on your user name in the top right corner of the header bar.
+
+​
+
+2. Select
+
+My Profile.
+
+​
+
+3. Select Security Questions.
+
+​
+
+Type in your answers for the questions listed. The text you enter here will be used as the correct answers when you are asked the corresponding security questions.
+
+Click Save.
+
+rev: 1/5/22
+

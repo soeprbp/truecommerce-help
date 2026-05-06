@@ -1,0 +1,24 @@
+Magento Integration: Provide an Export of Your Products
+
+1. Log into Magento Admin.
+
+2. Navigate to Menu > System > Import/Export > Export
+
+3. Declare the following in Export Settings section:
+
+Entity Type = Products
+
+Accept Default File format ‘CSV’
+
+4. An attributes list will appear at the bottom of your screen.
+
+5. This list is used to exclude attributes from appearing in your export.
+
+6. If there are product attributes you wish to exclude from the export, you may do so by clicking the checkbox to the left of any attribute.
+
+7. TrueCommerce requires the Title and SKU of Master Products and Variants. Any product information you are willing to provide will be helpful in streamlining your integration.
+
+8. Click Continue.
+
+9. The CSV will be generated. Please send this information to your TrueCommerce consultant.
+

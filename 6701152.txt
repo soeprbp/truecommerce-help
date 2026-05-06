@@ -1,0 +1,40 @@
+Mapping Manager - @DATEADD() Function
+
+Product:
+
+Mapping Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6701152-mapping-manager-dateadd-function
+
+@DATEADD(Token,DaysToAdd,SkipWeekend)
+
+Token: Date Token to modify
+
+DaysToAdd: How many +/- days to Add/Subtract from Date Token
+
+SkipWeekends: 1 skips weekends. 0 (or omit) to not skip weekends
+
+return: Modified Date
+
+Modifies a given Date by adding or subtracting days to it. The option to skip weekends where 1 to skip weekends. 0 (or omit) to indicate weekends are not skipped
+
+Examples
+
+Add 3 days to current date
+
+@DATEADD([T:SPECIAL_TOKEN_CURRENT_DATE],3)
+
+Subtract 1 day from Requested Delivery
+
+@DATEADD([T:DATE_REQUESTED_DELIVERY],-1)
+
+See Also
+
+Other Mapping Manager Articles
+
+Mapping Manager User Guide > Maps > Map Editing
+
+rev 2/20/2025
+

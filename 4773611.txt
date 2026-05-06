@@ -1,0 +1,38 @@
+Nexternal: Coupons Overview
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4773611-nexternal-coupons-overview
+
+Coupons can be very powerful marketing tools, and the Nexternal platform provides robust coupon capabilities that provide opportunities for merchants to be creative and effective marketers.
+
+We recommend that all Nexternal merchants who might ever want to use coupons, take the
+
+Guided Tutorial called "Coupon Setup Page Tour".
+
+(Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.)
+
+This tutorial will not only explain how to use the coupon functionality, it will provide ideas for the kinds of creative promotions you can offer with this tool.
+
+Other
+
+Guided Tutorials
+
+that will take you through coupon set up step by step include:
+
+*Create a Coupon for a Product Discount
+
+*Create a “Buy1 Get1 Free” Coupon for a Product
+
+*Create a Free Shipping Coupon
+
+*Create a Flat Rate Shipping Coupon
+
+Again, Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation
+
+rev: 1/6/21
+

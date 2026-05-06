@@ -1,0 +1,26 @@
+Pack & Ship: Reprint Shipping Documentation
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5898669-pack-ship-reprint-shipping-documentation
+
+It may be necessary to re-print shipping labels, packing slips, or other shipping documentation for completed shipments in Pack & Ship. The
+
+first process
+
+below shows how to re-print shipping labels and the
+
+second process
+
+shows how to re-print packing slips, bill of ladings, or UCC128 labels (GS1 labels).
+
+Reprint Shipping Labels:
+
+Reprint ASN Labels/Packing Slip/Bill of Lading:
+
+rev: 1/18/22
+

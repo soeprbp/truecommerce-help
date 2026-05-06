@@ -1,0 +1,64 @@
+Transaction Manager: Integrated Transaction Saved Searches
+
+Product:
+
+Transaction Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5254328-transaction-manager-integrated-transaction-saved-searches
+
+This brief article will explain how to delete and edit saved searches in the Integrated Transaction Search.
+
+Go to your
+
+Outbox
+
+.
+
+Click
+
+Import
+
+in the
+
+Action Bar
+
+.
+
+Switch the
+
+Mode
+
+in the
+
+Action Bar
+
+from View
+
+to Edit
+
+.
+
+Select the
+
+Saved Search
+
+you wish to edit or delete.
+
+Troubleshooting Notes:
+
+You can only edit or delete a Saved Search if the event is successful. If you run the search and it fails or times out, you either need to a)
+
+switch to
+
+Edit Mode
+
+and modify the criteria before doing the search or b)
+
+go back to the Outbox
+
+, click Import and then switch to Edit Mode.
+
+rev: 5/20/21
+

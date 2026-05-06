@@ -1,0 +1,16 @@
+Nexternal: Buy One Get One Free (or discounted) Coupons
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5368908-nexternal-buy-one-get-one-free-or-discounted-coupons
+
+Click on the link for Guided Tutorials and search for "Buy one, get one free." Follow that tutorial and you will be able to set up a "buy one get one, free, half off, or whatever discount you wish on the "get one".
+
+Guided Tutorials are accessed separately from the Support Center in Foundry, through the link to Guided Tutorials in the system navigation under the question mark at the top. In the legacy standalone version of Nexternal they can be accessed through the Guided Tutorials link in the left navigation.
+
+rev: 6/28/21
+

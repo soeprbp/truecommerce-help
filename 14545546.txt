@@ -1,0 +1,36 @@
+Webinar: Importing Items for a Trading Partner
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14545546-webinar-importing-items-for-a-trading-partner
+
+About this Webinar
+
+This session covers how to properly set up and manage the
+
+Item Catalog
+
+in Transaction Manager. The presentation explains how to choose and configure the primary item field (such as UPC or SKU), how item data is automatically added, and how users can manually add, delete, export, import, and update items via CSV. Emphasis is placed on avoiding duplicate primary item values, maintaining item translations for ERP integrations, and exporting the Item Catalog before using the Clear function, since catalogs are not backed up.
+
+The webinar concludes by addressing common catalog and CSV-related questions. See Q&A handout below.
+
+Additional Content
+
+Handout: Importing Items for a Trading Partner Q&A
+
+Webinar: Item Setup Table
+
+Item Catalog Articles
+
+Transaction Manager User Guide > Item Catalog
+
+Session: Winter 2024
+
+rev: 4/10/26
+

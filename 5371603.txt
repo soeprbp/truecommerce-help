@@ -1,0 +1,16 @@
+Nexternal: Change Desktop Cart Style from Always Onscreen to Collapsible, or Vice Versa
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5371603-nexternal-change-desktop-cart-style-from-always-onscreen-to-collapsible-or-vice-versa
+
+There is no setting in the Order Management System (OMS) to toggle from always onscreen cart to collapsible cart or vice versa. Rather, this is in the layout code and will require work from our design engineering team. It's not usually a big job, but it takes a developer.
+
+To make this or other layout design changes, please contact your Account Manager or Support as applicable (contact information can be found at the top of the Settings section in your OMS) for help.
+
+rev. 6/29/21
+

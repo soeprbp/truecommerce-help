@@ -1,0 +1,28 @@
+Webinar: EDI-Supply Chain Management Overview
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14499583-webinar-edi-supply-chain-management-overview
+
+About this Webinar
+
+This session delivers a practical, role-based overview of Transaction Manager, illustrating how it is used day‑to‑day by customers to view, process, and manage EDI transactions. The core of the webinar focuses on how different users navigate and work within the application, discussing topics such as the transactions inbox, trading partners, business system configuration, reporting, system activity logs, and administration. It demonstrates how to configure columns, search and filter transactions, create outbound documents (ASNs, invoices, acknowledgements), and manage users, roles, and permissions. Common use cases for sales, customer service, warehouse, order processing, and accounting teams are provided, along with best practices for automation, reporting, and troubleshooting.
+
+The webinar concludes with attendee Q&A addressing user access, reporting, document handling, and trading partner setup.
+
+Additional Content
+
+EDI Basics
+
+Transaction Manager User Guide > Viewing Transaction Details
+
+Session: Summer 2023
+
+rev: 4/09/26
+

@@ -1,0 +1,38 @@
+Webinar: Transaction Manager Labeling Utility
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14462514-transaction-manager-labeling-utility
+
+About this Webinar
+
+This session covers the TrueCommerce
+
+Labeling Utility
+
+, describing how to prepare an ASN for label printing, including selecting ship‑to and label types, populating UCC‑128 numbers, and ensuring address types match so labels print correctly. It walks users through how to configure label settings in Foundry, set up UCC‑128 generation, manage ship‑from addresses, and use the web‑based labeling tool to generate and print labels.
+
+The webinar addresses common issues such as label limits, missing options, mixed cartons, and automated workflows. See Q&A handout below.
+
+Additional Content
+
+Handout: Labelling Utility Q&A
+
+Webinar: Labeling - Creating UCC labels and more
+
+Webinar: Labelling Utility Revisited
+
+Labelling Articles
+
+Transaction Manager User Guide > Labeling Setups and Controls
+
+Session: Fall 2022
+
+rev: 4/06/26
+

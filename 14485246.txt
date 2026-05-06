@@ -1,0 +1,36 @@
+Webinar: All About the Transactions Page, and More
+
+Product:
+
+Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14485246-webinar-all-about-the-transactions-page-and-more
+
+About this Webinar
+
+This session delivers a comprehensive overview of Transaction Manager, focusing on how customers manage inbound and outbound EDI documents through the
+
+Transactions
+
+page. It covers the purpose of each folder (Inbox, Received, Outbox, Sent, Archived, and Deleted), document editing rules, transaction turnarounds, search and tracking tools, subfolders, templates, and audit history.
+
+Additional topics include integration activity, error troubleshooting, system logs, document retention, test vs. production modes, ERP integrations, and common troubleshooting scenarios, giving users practical guidance for managing EDI efficiently and accurately. See Q&A handout below.
+
+Additional Content
+
+Handout: All About the Transactions Page Q&A
+
+Webinar: Navigating Transaction Manager Transactions
+
+Webinar: Transaction Manager, Full Transaction Cycle
+
+Transaction Manager User Guide > Working with Transactions
+
+Session: Spring 2023
+
+rev: 4/09/26
+

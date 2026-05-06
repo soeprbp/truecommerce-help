@@ -1,0 +1,88 @@
+TrueCommerce Webinar Series: Spring 2024
+
+Product
+
+(
+
+s
+
+): Foundry platform, Transaction Manager, Integrations, Self-Service Tools
+
+Article link:
+
+http://help.truecommerce.com/en/articles/9085743-truecommerce-webinar-series-spring-2024
+
+The TrueCommerce Spring Webinar Series offers insights into Trading Partner Settings and Processes within Transaction Manager, using a SmartSheet and Testing Grid for the TrueCommerce Implementation process, and more! Links are provided to the recordings of each webinar, along with associated self-service resources. To register for any of these webinars, click the corresponding registration links, below.
+
+Episode and Date
+
+Title
+
+Links
+
+Additional Content
+
+Episode 1
+
+April 11, 2024 @ 1 PM EST
+
+Transaction Manager: Trading Partner - Hiding and Redisplaying Business System Plug-Ins (BSPs), EDI IDs, and Trading Partner Plug-Ins
+
+Webinar Recording
+
+Hiding and Redisplaying the Trading Partner Q&A
+
+Episode 2
+
+May 9, 2024 @ 1 PM EST
+
+Implementations: SmartSheets and how to use the Testing Grid in relation to Implementations
+
+Webinar Recording
+
+SmartSheets and how to use the Testing Grid Q&A
+
+Episode 3
+
+May 23, 2024
+
+@ 1 PM EST
+
+Foundry platform: User Accounts - Adding New Users, updating User information, Permissions, and Roles
+
+Webinar Recording
+
+Adding & Updating New Users, Permissions, and Roles Q&A
+
+Episode 4
+
+June 6, 2024
+
+@ 1 PM EST
+
+Trading Partner: Configuring the Preset Importing Option
+
+Webinar Recording
+
+Configuring the Import Document Type
+
+Episode 5, June 13, 2024 @ 1 PM EST
+
+Navigating TrueCommerce Support: Creating a Case... and more!
+
+Webinar Recording
+
+AMP: Submit and Manage Support Tickets
+
+Where can I view Support cases?
+
+How do I contact Support or create a case?
+
+See Also
+
+Webinar Series Overview
+
+Webinar Series: Complete Catalog
+
+rev. 1/25/26
+

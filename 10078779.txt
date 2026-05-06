@@ -1,0 +1,48 @@
+Starter Customer | Implementation Process for Integrated Customers
+
+Product:
+
+Foundry platform, Transaction Manager.
+
+Article link:
+
+http://help.truecommerce.com/en/articles/10078779-starter-customer-implementation-process-for-integrated-customers
+
+This video is tailored specifically for Starter Customers using
+
+QuickBooks
+
+and
+
+NetSuite.
+
+In this video, you will discover:
+
+The
+
+4 main phases
+
+of the Implementation Process: Initiate, Build, Test, Go - live.
+
+The importance of
+
+data validation
+
+and
+
+collaboration
+
+during the testing phase to avoid potential setbacks and ensure seamless integration.
+
+What actions to take
+
+if you have any questions post-hypercare.
+
+Definitions of
+
+scope changes
+
+and elements affected.
+
+Make sure to watch it closely to understand the full process and to be fully prepared for each phase.
+

@@ -1,0 +1,40 @@
+Gentran Server - Searching for Transactions
+
+Product:
+
+Gentran Server
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/6564338-gentran-server-searching-for-transactions
+
+If you need to find a document you can search within Gentran Server you can do so
+
+Note:
+
+If you are using Gentran
+
+Director
+
+you will not have the option to search and will have to look through your interchange manually.
+
+Searching Transactions
+
+Navigate:
+
+Select the binoculars
+
+Fill Out:
+
+Document Name with your transaction #
+
+Document Data:
+
+Shows raw EDI
+
+Interchange Data:
+
+Brings up transaction within the Interchange
+
+rev 9/21/22
+

@@ -1,0 +1,38 @@
+Webinar: Hiding Business System Plug-Ins (BSPs), EDI IDs, and Electronic Partner Plug-Ins (EPPs)
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14550317-webinar-hiding-business-system-plug-ins-bsps-edi-ids-and-electronic-partner-plug-ins-epps
+
+About this Webinar
+
+This session explains how to hide and redisplay
+
+BSPs, EDI IDs,
+
+and
+
+EPPs
+
+in Transaction Manager to keep the interface clean and manageable. It discusses why these elements cannot be deleted, how hiding helps keep the system organized, and where to find the required setting that enables/disables the hiding option. A live demonstration walks through hiding at three levels—Trading Partners, entire EDI IDs, and full Business Systems—highlighting key considerations, including how hidden partners may still be able to send billable transactions and must be contacted directly for the activity to stop.
+
+The webinar also addresses how to recover hidden items, why full lists may disappear when the setting is enabled, and why hiding must be managed individually rather than in bulk at the trading partner level. See Q&A handout below.
+
+Additional Content
+
+Handout: Hiding EPPs, EDI IDs, and BSPs Q&A
+
+Hiding Trading Partner Plugins, EDI IDs, and Business System Plugins
+
+Session: Spring 2024
+
+rev: 4/10/26
+
+​
+

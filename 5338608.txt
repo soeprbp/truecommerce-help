@@ -1,0 +1,32 @@
+Foundry: Unlocking a User (Admin)
+
+Product:
+
+Foundry Platform
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5338608-foundry-platform-unlocking-a-user-admin
+
+As administrator, you have the ability to ‘unlock’ a user that has been locked out due to too many failed login attempts. Account lock out settings are maintained under Foundry identity claims.
+
+From the Users page you can unlock a user.
+
+Click your user name / profile picture on the top right corner of the Foundry page header.
+
+Select Settings > Security from the drop-down menu.
+
+Select Users and Roles from the drop-down menu to launch the Users and Roles page.
+
+Select the Users tile to open the Users start page.
+
+Select the user you want to modify.
+
+Click the Unlock User button.
+
+Click Submit.
+
+The user will then be able to log in once again.
+
+rev: 6/16/21
+

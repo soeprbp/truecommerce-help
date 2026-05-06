@@ -1,0 +1,34 @@
+AMP: Update Credit Card and Billing Information
+
+Product:
+
+Account Management Portal/Foundry
+
+Article Link:
+
+https://help.truecommerce.com/en/articles/2973331-amp-update-credit-card-and-billing-information
+
+Within the Account Management Portal inside of the Foundry platform, you can review and download your TrueCommerce invoices.
+
+Simply expand the menu in Foundry then navigate to
+
+Account Management
+
+, click
+
+Billing
+
+and select the applicable section
+
+.
+
+The following options are available:
+
+Related documentation:
+
+AMP: Accessing the TrueCommerce Invoice
+
+Who do I contact for billing questions and issues?
+
+rev: 5/31/22
+

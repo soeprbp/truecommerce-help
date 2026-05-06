@@ -1,0 +1,64 @@
+Account Management > Buy Add-Ons: Add-On Portal Search
+
+Product
+
+(
+
+s
+
+): Foundry platform, Account Management, Add-On Portal
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/12548379-add-on-portal-search
+
+Upon successful launch of the Add-On Portal from the
+
+Account Management >
+
+Buy Add-Ons
+
+feature within the TrueCommerce Foundry platform
+
+Menu
+
+, you will see a search bar is available in the upper-right corner of the page (highlighted in the screenshot, below).
+
+We recommend entering the
+
+Trading Partner ID
+
+(for example, ISA05 on Purchase Order mapping specifications) as the ideal method for performing your search. This is the ID your trading partner has indicated for you to trade against.
+
+You can also search by
+
+Trading Partner Name
+
+.
+
+IMPORTANT
+
+:
+
+Be aware that many trading partners will have multiple results based on their name, as they can have several different trade accounts due to different divisions and localities
+
+.
+
+Type in the
+
+Trading Partner ID
+
+(without the qualifier) or the
+
+Trading Partner Name
+
+, then click the magnifying glass button on the far right of the search field or click the
+
+enter
+
+key on your computer keyboard to view the results list.
+
+rev. 11/7/2025
+

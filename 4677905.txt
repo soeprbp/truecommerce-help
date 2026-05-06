@@ -1,0 +1,32 @@
+Pack & Ship: Closing a Manifest
+
+Product:
+
+Pack & Ship
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4677905-pack-ship-closing-a-manifest
+
+A manifest may be required when you have a large number of packages to be picked up by the same carrier. This allows the carrier to accept all your packages at once by end of day close without the need to scan each label individually.
+
+To generate a daily manifest:
+
+Select Pack & Ship > Close Carriers via the Foundry Menu.
+
+Highlight a carrier record for the current shipment date.
+
+Click Close Manifest on the Close Carriers action bar.
+
+A popup message will indicate that the manifest is printed and that the shipment is now closed for the day, for the carrier selected.
+
+You might want to have your own custom end of day summary.  If you would like to purchase this feature, please contact your TrueCommerce representative.
+
+For more information about Pack & Ship printer setup, click one of the articles below:
+
+http://help.truecommerce.com/en/articles/4423822-pack-ship-add-or-modify-a-printer
+
+http://help.truecommerce.com/en/articles/3955222-pack-ship-configure-a-print-station
+
+​
+

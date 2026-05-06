@@ -1,0 +1,362 @@
+TrueCommerce Billing: How Do I Check My Subscription?
+
+Product
+
+: Foundry platform
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/13254784-truecommerce-billing-how-do-i-check-my-subscription
+
+If you want a quick and reliable way to verify the services you are subscribed to on the TrueCommerce Foundry platform, the
+
+Alerts Subscriptions
+
+page is the best place to start. This page gives you a clear, real-time view of all active alerts tied to your account, and each alert corresponds directly to a subscription or module you are currently using.
+
+Understanding Legacy Subscription Billing
+
+Legacy subscriptions begin billing
+
+on the date of sign-off
+
+, not on the first of the following month. That means
+
+Billing starts the day that the billing terms in the contract specify that billing starts.
+
+Invoices are issued
+
+at the end of each month
+
+.
+
+Your first invoice includes prorated charges from the sign-off date through the end of that month.
+
+Example
+
+You signed off on
+
+November 15
+
+:
+
+Your
+
+November 30 invoice
+
+will include
+
+16 days
+
+of service (Nov 15–Nov 30).
+
+When your subscription renews for another 12 months next November, you will receive
+
+two prorated invoices
+
+on November 30:
+
+One for the
+
+final 14 days
+
+of the current subscription
+
+One for the
+
+first 16 days
+
+of the new subscription
+
+Renewal Notifications
+
+Customers receive automated reminders of
+
+90, 60, and 30 days
+
+before the renewal date.
+
+Account Suspension or Deactivation
+
+If the account becomes suspended or deactivated at any time during the subscription period, the remaining balance of the subscription term will be invoiced.
+
+Understanding Packaged Subscription Billing
+
+Packaged (PKG) subscriptions follow a different billing schedule:
+
+Billing begins on the
+
+1st of the month after sign-off
+
+Exceptions apply if the subscription was deferred based on agreed terms
+
+Example
+
+You signed off on
+
+November 15
+
+:
+
+Billing begins on
+
+December 1
+
+Your first invoice will reflect the full month of December
+
+Checking Your Subscription through the Alerts Subscriptions Page
+
+You can subscribe to receive alert notifications based on certain data results or critical events in TrueCommerce applications. This functionality in Foundry allows you to set up the criteria for event-triggered alerts and determine how you want the notifications to be received: on-screen control, text message, or e-mail.
+
+Alerts are set up and maintained using the
+
+Alerts Subscriptions
+
+page, which contains tabs for
+
+All Alerts
+
+(tenant wide alerts), and
+
+My Alerts
+
+(user specific alerts).
+
+Accessing the Alerts Subscriptions page
+
+1. Click your username on the top right corner of the Foundry user interface.
+
+2. Click
+
+Settings.
+
+3. Select
+
+Alert Subscriptions
+
+to launch the
+
+Alert Subscriptions
+
+page.
+
+The
+
+Alert Subscriptions
+
+page displays.
+
+Field Definitions – Alert Subscriptions
+
+Field
+
+Definition
+
+1.     Alert Notification control
+
+Click to view notifications indicated by the numeric red marker.
+
+2.     All Alerts/My Alerts tab
+
+Select to view global or user-specific alert subscriptions.
+
+3.     Alert tiles
+
+Select to view global or user-specific alert subscriptions.
+
+Creating a new Alert Subscription
+
+1. From the
+
+Alert Subscriptions Page
+
+, select
+
+New Subscription
+
+on the alerts control bar to launch the
+
+New Alert Subscription
+
+editor.
+
+The editor walks you through the tabbed
+
+General
+
+,
+
+Filters
+
+,
+
+Parameters
+
+,
+
+Content
+
+, and
+
+Summary
+
+panels for defining a new alert subscription.
+
+​
+
+2. Complete each 'statement' under the
+
+General
+
+tab to establish how the alert will be delivered to the user, the application in which the alert has been triggered, and the specific event within the application that causes the alert. The remaining panels in the
+
+New Alert Subscription
+
+editor are based on the fields completed here. Note that
+
+General
+
+panel details cannot be changed once the alert has been created.
+
+Note:
+
+Field options in this panel are cascading, which means that the option you select in one field may change the list of options available in subsequent fields.
+
+Field
+
+Definition
+
+I want to alert to …
+
+Mandatory.
+
+Drop-down list of alert
+
+actions
+
+to choose from, including show an on-screen notification, send an email, and send an SMS message. Note that the
+
+Parameters
+
+panel is required to accomplish the action selected in this field, as indicated in the next step. Workflows and SQL script options require system administrator access.
+
+Generate an Alert in …
+
+Mandatory.
+
+Drop-down list of installed
+
+applications
+
+. The application you select here determines the options available in subsequent fields.
+
+When the
+
+Dropdown list of
+
+alertable events
+
+associated with the application selected in the previous field.
+
+Use Template
+
+Checkbox to switch the next field from the default '
+
+Has been
+
+' to '
+
+Use
+
+Templates
+
+'.
+
+Has been
+
+or
+
+Templates
+
+Mandatory.
+
+Drop-down list of options to complete the ‘
+
+When the
+
+’ statement, either '
+
+Has been
+
+' to '
+
+Use
+
+Templates
+
+' depending on the selection in the previous check box.
+
+NOTE
+
+Pulse Only.
+
+Choosing to generate an alert in
+
+Pulse
+
+adds custom options to the dropdown list of alertable events. These events are configured via 'Alert KPIs' that are specific to Pulse. Ensure that the same KPI event is selected under '
+
+Has Been
+
+' to complete the ‘
+
+When the
+
+’ statement before advancing to subsequent tabs.
+
+3. Click
+
+Next
+
+to advance to:
+
+Filters tab to add alert filters.
+
+Parameters tab to set parameters for the select alert action.
+
+Content tab to include the message content that is to accompany the alert.
+
+TIP
+
+To learn how to configure the
+
+Filters
+
+,
+
+Parameters
+
+, and
+
+Content
+
+tabs, you can refer to the
+
+TrueCommerce Foundry Platform
+
+When the Alerts Page Isn’t Enough
+
+If you need access to the Foundry platform or have any issue of accessing the Alerts Subscriptions page, feel free to contact your
+
+Account Representative
+
+for a comprehensive subscription summary.
+
+Summary
+
+The Alerts Subscriptions page gives you a fast, self-service way to understand your active TrueCommerce services without waiting for invoice cycles or support confirmations.
+
+rev: 12/16
+

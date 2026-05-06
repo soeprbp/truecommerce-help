@@ -1,0 +1,34 @@
+Transaction Manager: Assign an Alias name to Company/Business EDI IDs
+
+Product:
+
+Transaction Manager
+
+From the Foundry main menu, select
+
+Transaction Manager > Business System
+
+.
+
+​
+
+Click on the ID(s) for which you would like to assign a name:
+
+​
+
+In the Company EDI Setup, assign the desired EDI Alias name and then click
+
+Save.
+
+​
+
+You now have an easier way to identify and distinguish between different IDs.
+
+​
+
+See Also
+
+Transaction Manager User Guide > Business System
+
+rev: 11/22/23
+

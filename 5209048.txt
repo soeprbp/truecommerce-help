@@ -1,0 +1,20 @@
+Nexternal: Set "Stealth Postage" as the Default for USPS Shipping Labels
+
+Product:
+
+Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/5209048-nexternal-set-stealth-postage-as-the-default-for-usps-shipping-labels
+
+The Stealth Postage option prevents the postage amount from appearing on Endicia Labels associated with USPS shipping. This option is useful if you wish to hide the actual amount of postage paid from customers, thus preventing disputes about potential overcharging.
+
+To set up Stealth Postage, Navigate to Settings / Compatible software / Online Shipping Tools / Preferences / Endicia Shipping / Stealth Postage.
+
+Note:
+
+USPS Insurance may not be used in conjunction with Stealth Postage, but you may use Endicia insurance.
+
+12/16/22
+

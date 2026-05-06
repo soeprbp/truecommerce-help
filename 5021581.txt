@@ -1,0 +1,32 @@
+Amazon Integration: Provide an Export of Your Products
+
+Log into your Amazon sellers account.
+
+Navigate to the Inventory tab and select Inventory Reports.
+
+Select the Active Listings Report from drop-down menu.
+
+Click the Request Report button. Note: Reports can take up to 45 minutes to generate.
+
+When the Report Status shows "Ready," Under Check Report Status & Download, click Download.
+
+Save the file to your computer.
+
+Open the file in a spreadsheet editor.
+
+We require the seller-SKU as well as the item-name. Your implementation specialist may request additional fields to help ensure your business needs are being addressed.
+
+Send the Spreadsheet containing product information to your implementation specialist.
+
+Column Header
+
+Field Name in TrueCommerce
+
+seller-SKU
+
+SKU
+
+item-name
+
+ProductCode
+

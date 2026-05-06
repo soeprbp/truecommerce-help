@@ -1,0 +1,22 @@
+[11/18/20225] Cloudflare Global Network Issues
+
+Cloudflare has reported
+
+Global Network Issues
+
+which may affect some services such as help.truecommerce.com not being available.
+
+This issue is being addressed by Cloudflare and TrueCommerce is closely monitoring the problem.
+
+You can stay up to date on the issue by visiting Cloudflare's status page:
+
+https://www.cloudflarestatus.com/
+
+Update: 11/18/2025
+
+This issue is resolved according to Cloudflare
+
+Potential Impact
+
+Your WooCommerce and Magento Integrations may experience delays in Receiving Orders or Processing Shipments
+

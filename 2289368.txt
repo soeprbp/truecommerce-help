@@ -1,0 +1,64 @@
+Support Center
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/2289368-introduction-to-the-support-center
+
+NOTE
+
+: All support cases are managed via the
+
+Account Management Portal
+
+(
+
+AMP
+
+).
+
+The
+
+Support Center
+
+within the Foundry platform is the "front door" for customers seeking help. Within the Support Center, you can seek assistance in "real time".
+
+Accessing Support Center
+
+The TrueCommerce Support Center can be launched in Foundry by clicking the magnifying glass on the bottom right corner of the page.
+
+​
+
+It is also the first option when you select the
+
+?
+
+Help
+
+dropdown menu on the header bar, as shown below.
+
+Understanding what is inside our Support Center
+
+When you launch the Support Center, you'll be presented with a few options. If you have a question for our Support team, clicking
+
+Ask a question
+
+will take you through some basic prompts to help you find the answer you need, utilizing the articles within our Help Center.
+
+We also embedded our
+
+Help Articles
+
+as a live help document search within our product. This database is growing as we speak, so if you have topics you really want to find answers to, just let us know!
+
+Live Status Monitor
+
+is also included to help you see if we're experiencing any system issues, if there have been or are currently any outages, and check on scheduled maintenance.
+
+See Also
+
+How do I contact Support or Create a Case?
+
+AMP: Submit and Manage Support Cases
+
+rev: 10/23/24
+

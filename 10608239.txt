@@ -1,0 +1,92 @@
+TrueCommerce Foundry Training
+
+Product:
+
+Foundry | Transaction Manager | Mapping Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/10608239-truecommerce-foundry-training
+
+Looking for some additional training over the
+
+Foundry Platform
+
+and its applications such as
+
+Transaction Manager, Mapping Manager, Pulse,
+
+and
+
+more?
+
+We provide a suite of ways for you to learn about our platform and its systems all within our
+
+Self-Service & eLearning ecosystem.
+
+Built In Guided Tutorials
+
+Our
+
+Guided Tutorials
+
+provide step-by-step navigation guides built directly into the
+
+Foundry Platform.
+
+The great thing about guided tutorials is that they walk you through completing the steps you are not sure on how to complete. When you’ve finished following the steps, you have finished completing the task you needed to complete! If you only need to do a task once every few months, guided tutorials are a great way to accomplish that task quickly and efficiently each time.
+
+You can find and use guided tutorials simply click on the
+
+question mark
+
+(?)
+
+in the top right corner of Foundry and then choose “Guided Tutorials”. You can search for tasks like adding a container to an ASN, add or edit items on your item catalog, how to copy a transaction from the sent folder to the outbox, and many more.
+
+Help Articles
+
+Looking for more detailed instructions? Check out TrueCommerce's extensive library of comprehensive
+
+Help Articles
+
+Help Articles
+
+Topics cover Transaction Manager, Business System Integrations, X12 EDI and more! Here you will find articles providing How-Tos, Configuration Settings, Troubleshooting Guides, and even Error Message breakdowns complete with solutions!
+
+Simply access our
+
+Help Articles
+
+or select the question mark (?) and select
+
+Help Articles
+
+and search for the topic or article you are looking for.
+
+TrueCommerce University (TCU)
+
+Looking for a full fledge training session complete with a course outline, video walk throughs, breakdowns, and quizzes? The
+
+TrueCommerce University
+
+has a wealth of information in it encapsulated into online courses built by our dedicated
+
+eLearning Team
+
+providing you with a rich re-watchable always available source on everything TrueCommerce.
+
+Simply select the question mark
+
+(?)
+
+and select
+
+University
+
+!
+
+Once you are signed up and logged in, you will be able to search for topics like ASNs, what is EDI, how do I import/export, and many other topics. Start taking courses and earning badges to become a pro at EDI!
+
+rev 2/20/2025
+

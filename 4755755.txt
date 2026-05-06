@@ -1,0 +1,14 @@
+Nexternal: VinNOW Point of Sale Integration Setup Guide
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4755755-nexternal-vinnow-point-of-sale-integration-setup-guide
+
+Download directions here
+
+to set up the connection between the Nexternal platform and VinNOW Point of Sale.
+
+rev: 12/29/20
+

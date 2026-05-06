@@ -1,0 +1,116 @@
+Product Manager: Digital Asset Export Criteria
+
+Product:
+
+Product Manager
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4961630-product-manager-digital-asset-export-criteria
+
+You might have different image requirements for various online stores.  You may have different images you want to send to eBay vs. Amazon.
+
+For example, Amazon might require a certain sized image or they might require that an image have a white background.  In that case, you need to be able to indicate which image should be exported to which channel.
+
+Or you might want to display different images based on season or holiday: a sock that has a beach background in the summer but a snow background in the winter.
+
+With this item criteria feature in Product Manager, you can tag an item based on
+
+two different pieces of criteria
+
+.  Then you could have the system look for items based on these criteria.
+
+So, how does it work?
+
+First, you need to set up a Property Type.
+
+Menu > Product Manager > Digital Assets > Assets Type > Assets Property Type
+
+Click +Add.
+
+Enter a Name.
+
+Click Save.
+
+Next, you would pull up the item/image and add your tags and properties.
+
+Menu > Product Manager > Products
+
+Locate your item and click Edit.
+
+Click Edit in the Digital Assets section.
+
+Select an image and click View.
+
+Click the Details button in the right panel.
+
+Click in the Tags field and add your terms.  You might see a list of previously-used tags or you can add your own. If you add a term that is new, the system will prompt you to add the new tag.  Click Add New Tag.
+
+Click in the Properties section and click +Add.
+
+Choose a Property Type (instructions
+
+above
+
+).  Type your term in the Value field.  If you add a term that is new, the system will prompt you to add the new property.  Click Add New Property.
+
+Click Save in the Properties panel.
+
+Click Save at the bottom of the Details panel.  If you're unable to see the Save button, click to expand the screen, as shown in the image below.
+
+Here's a short video to show these steps in action!
+
+Exporting - Single Property
+
+After you've added tags and properties, the next important step is to add those terms to the export definition.  The export will only pull the appropriate image when these things are true.  It allows you more flexibility and control over what goes where – and when.
+
+This would be applied to any image export where you wanted to use the tags/property value.
+
+[myproperty=whatever you want&Tags=sampletags]
+
+Additional tag values can be added but would require all tag values to be present for the image to be selected.
+
+So
+
+myproperty
+
+would be:
+
+Channel = Google
+
+Tags
+
+could be:
+
+Tags=Cell, Phone
+
+Put it all together and what you see below in bold would pull the first image stored as long as it has channel of Google and tags of Cell AND Phone:
+
+@Image.Image 1@[Channel=Google&Tags=Cell,Phone]
+
+Exporting - Multiple Properties
+
+Let's say you have a property that you use for which direction the image is facing. Let’s call that Property “Image View”.
+
+List of values in a property do not have to be hard coded anywhere (they appear once you type them and show up moving forward like tags do). Lets assume we have used the following values for Image View:
+
+Front
+
+Back
+
+Right Side
+
+Left Side
+
+We already know the Channel could be eBay, Shopify, Amazon, etc.  And we know the Seasons might be Spring, Summer, Fall, Winter.
+
+So we could now use the property to indicate which image we pull based on the direction it is facing. So now, couple that with Channel or Seasons and let’s say this:
+
+You can have a pair of shoes that contain the Seasons Property, Channel Property, and Image View Property. So you could specify on an image export that you only want the Summer image (cause it has a sunny background), meant for eBay (because the eBay image is a high resolution version), that shows the right side view of the shoes.
+
+In this example, it would look like this when it's all put together:
+
+@Image.Image 1@[Seasons=Summer&Channel=eBay&Image View=Right Side&Tags=Socks]
+
+rev: 3/10/21
+

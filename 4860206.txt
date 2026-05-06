@@ -1,0 +1,12 @@
+Product Manager Overview
+
+Product:
+
+Product Manager
+
+Article link:
+
+http://help.truecommerce.com/en/articles/4860206-product-manager-overview
+
+A PIM workflow basically consists of sourcing content from multiple sources, validating and consolidating the data against existing content assets, enriching the content with various attributes and publishing the “syndicated” content to internal and external systems.
+

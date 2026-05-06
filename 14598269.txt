@@ -1,0 +1,30 @@
+Webinar: Configuring the Preset Importing Option for Trading Partners
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14598269-webinar-configuring-the-preset-importing-option-for-trading-partners
+
+About this Webinar
+
+This presentation highlights how proper preset configuration in Transaction Manager is essential to reliable EDI transaction processing. It focuses on three high‑impact areas—
+
+import document types, export file naming, and partner list configuration
+
+—that frequently cause errors when misconfigured. The webinar reinforces that most transaction failures are operational rather than system‑related and can be prevented through correct setup at the trading partner level, particularly during implementation and ongoing maintenance. It also explains where these settings live, typical issues caused by misconfiguration, and best practices for managing trading partners, flat‑file exports, and business system codes.
+
+Leaders are encouraged to ensure their teams understand these configurations, leverage built‑in support tools and training resources, and engage TrueCommerce Support proactively to maintain efficient, error‑free transactions across partners.
+
+Additional Content
+
+Transaction Manager User Guide > Configuring the Preset Importing Option
+
+Session: Spring 2024
+
+rev: 4/13/26
+

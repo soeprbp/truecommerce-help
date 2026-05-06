@@ -1,0 +1,22 @@
+Best Buy Canada Integration Quick Start
+
+Congratulations on purchasing your integration with TrueCommerce! We can get you up and running in these easy steps:
+
+1. Provide your credentials
+
+Please provide your implementation specialist the username and password of the primary Mirakl account holder in a secure email. If you prefer, we can set up a screen share session during which you can enter the credentials yourself and we’ll guide you through the process of establishing the connection. Notify your implementation specialist if you plan on enabling fulfillments and inventory.
+
+2. Prepare your products for synchronization
+
+Validate Products
+
+3. Participate in testing
+
+We've established your connection. Now it's time to begin sending orders. Notify your implementation specialist that you are ready for your first batch of orders. Your implementation specialist will assist in confirming order flow to the ERP. If you plan on enabling fulfillments and inventory, your implementation specialist will also assist in building shipment and inventory files for transmission back to the channel.
+
+🚀 Launch!
+
+Coordinate with your TrueCommerce representative and go live!
+
+rev: 6/11/21
+

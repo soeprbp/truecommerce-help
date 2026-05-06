@@ -1,0 +1,14 @@
+Nexternal: Limit Shipping Coupon Application to Select Products
+
+Product: Nexternal
+
+Article Link:
+
+http://help.truecommerce.com/en/articles/4755719-nexternal-limit-shipping-coupon-application-to-select-products
+
+Merchants may limit the products to which a free or discounted shipping coupon can be applied in their online stores (e.g., Free Shipping on the Logo Merchandise category). While shipping discounts may be applied without a coupon (with shipping overrides and product overrides), clients may instead apply the discount with a coupon, taking advantage of all the characteristics that coupons offer (e.g., quick setup, activation timeframes, marketing distribution of the coupon code, coupon reporting, etc.). Note that the Coupon Type must be "Discount To" for this promotion to apply.
+
+To activate, set up your coupon normally with the following three key settings: Coupon Type to "Discount To", Coupon Application to "Shipping", and Product Application to your chosen product(s) or category(ies).
+
+rev: 12/29/20
+

@@ -1,0 +1,58 @@
+Nexternal: PCI Compliance Certification
+
+Product:
+
+Nexternal
+
+Article link:
+
+http://help.truecommerce.com/en/articles/4480610-nexternal-pci-compliance-certification
+
+TrueCommerce/Nexternal is a certified PCI service level 1 provider (the highest level there is). This allows us to be listed on the
+
+Visa
+
+website (search for “Nexternal”). This certification is expensive and requires us to go through multiple annual security audits. At the end of each year’s rigorous testing and audit, we are awarded an Attestation of Compliance (AOC) by our PCI approved security assessor, SecurityMetrics.
+
+Click here for the current AOC
+
+.
+
+IMPORTANT
+
+:
+
+Regarding
+
+DATE OF VALIDATION
+
+-
+
+The cover page and footer of the
+
+AOC
+
+reflects August 2024. This date represents the latest version date of the PCI council specific form, which is currently
+
+4.0.1
+
+and which was released August 2024.
+
+This is not the date of our compliance.
+
+Rather, the compliance data that is entered into the form is current, and you can see the signature date on page
+
+12.
+
+Further, you can see the date through which the certification is valid on the
+
+Visa
+
+website (search for
+
+“Nexternal”
+
+).
+
+rev. 1/6/25
+

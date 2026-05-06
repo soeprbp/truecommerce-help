@@ -1,0 +1,34 @@
+Sage 50 - [ERROR] Error connecting to Peachtree: Unknown Error
+
+Product:
+
+Sage 50 (PeachTree)
+
+Error:
+
+Error connecting to Peachtree: Unknown Error
+
+Article Link:
+
+https://help.truecommerce.com/en/articles/12834438-sage-50-error-error-connecting-to-peachtree-unknown-error
+
+Issue:
+
+When attempting to Export or Import to/from Sage 50 (PeachTree) you receive the following error:
+
+'Error connecting to Peachtree: Unknown Error'
+
+.
+
+Reason:
+
+Sage 50 (PeachTree) interrupted the process before Transaction Manager could complete. Usually due to a Prompt in Sage 50 requesting confirmation
+
+Solution - Dismiss Dialogue Box in Sage and Try Again
+
+Check to see if a Dialogue Prompt has appeared within Sage 50 and select the appropriate answer based on your Business Process needs relevant to your company. Once complete - attempt to Export or Import from Transaction Manager again.
+
+Example Prompt
+
+rev 11/13/2025
+

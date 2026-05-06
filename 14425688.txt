@@ -1,0 +1,34 @@
+Webinar: Using Scheduler
+
+Product
+
+: Transaction Manager
+
+Article link
+
+:
+
+https://help.truecommerce.com/en/articles/14425688-webinar-using-scheduler
+
+About this Webinar
+
+This session introduces the TrueCommerce
+
+Scheduler
+
+addon, an automated tool for Transaction Manager that runs imports, exports, sends, and reports on a defined schedule. The webinar demonstrates how to activate the product, create schedules, set recurrence patterns, and configure notifications. It also walks through the troubleshooting steps for adjusting run times, restarting services, and identifying transaction errors.
+
+Attendee Q&A addresses customer questions regarding limitations, best practices, cloud‑based differences, and how to verify whether scheduled jobs have run successfully.
+
+Additional Content
+
+Scheduler
+
+Transaction Manager User Guide > Scheduler
+
+Webinar: Scheduler How-Tos
+
+Session: Summer 2022
+
+rev: 4/01/26
+
